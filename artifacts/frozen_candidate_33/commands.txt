@@ -1,0 +1,22 @@
+Candidate 33 freeze and reproducibility commands
+Date: 2026-07-25
+Working directory: C:\Users\samri\cod\HoneyWell
+
+Freeze selected artifacts:
+PowerShell Copy-Item commands copied the selected Isolation Forest, GRU,
+calibrated Random Forest classifier, model configs, classifier feature list,
+and observed entity/peer/global profiles into artifacts\frozen_candidate_33.
+
+Exact metric reproduction and raw prediction persistence:
+$env:PYTHONPATH='src'; python scripts/verify_frozen_candidate_33.py
+Result: PASS; VLD and CLD accepted metrics matched at absolute tolerance 1e-12.
+
+Complete regression suite:
+$env:PYTHONPATH='src'; pytest -q tests --junitxml=artifacts/frozen_candidate_33/regression_tests.xml
+Result: 37 passed, 0 failed, 0 errors, 2 warnings in 8.75 seconds.
+
+Manifest refresh after regression evidence:
+$env:PYTHONPATH='src'; python scripts/verify_frozen_candidate_33.py
+
+No HLD generation, scoring, threshold selection, or evaluation command was run
+during this freeze and reproducibility sequence.

@@ -1,0 +1,12 @@
+{
+  "threshold": 0.2635161065039635,
+  "unknown_precision": 0.08892617449664429,
+  "unknown_recall": 0.6309523809523809,
+  "unknown_f1": 0.15588235294117644,
+  "false_unknown_rate_normal": 0.0020496003279360524,
+  "known_attack_routed_unknown_rate": 0.8209219858156028,
+  "tp": 53.0,
+  "fp": 543.0,
+  "tn": 39053.0,
+  "fn": 31.0
+}

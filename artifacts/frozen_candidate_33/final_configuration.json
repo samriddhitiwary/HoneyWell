@@ -1,0 +1,65 @@
+{
+  "candidate": 33,
+  "status": "frozen",
+  "selection_population": "VLD",
+  "independent_robustness_population": "CLD",
+  "hld_accessed": false,
+  "sequence_model": {
+    "candidate": "gru_04",
+    "input_dim": 21,
+    "sequence_length": 30,
+    "hidden_dim": 32,
+    "num_layers": 1,
+    "dropout": 0.15,
+    "loss_type": "weighted_bce",
+    "balanced_sampling": false,
+    "learning_rate": 0.001,
+    "epochs_completed": 8,
+    "initialization_and_training_seed": 1004
+  },
+  "attack_classifier": {
+    "candidate": "classifier_01",
+    "family": "random_forest",
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample",
+    "training_seed": 2001,
+    "calibration": "sigmoid",
+    "calibration_population": "CHR-val"
+  },
+  "isolation_forest": {
+    "n_estimators": 200,
+    "contamination": 0.02,
+    "random_state": 42,
+    "training_population": "CHR-train normal only"
+  },
+  "fusion": {
+    "family": "validation-optimized linear with calibrated classifier override",
+    "cold_start_factor": 0.5,
+    "classifier_override_scale": 0.6,
+    "weights": {
+      "rules_score": 0.0841447180261953,
+      "stat_score": 0.018719188658189986,
+      "iforest_score": 0.2784235854533952,
+      "gru_score": 0.2731673219950727,
+      "graph_score": 0.041668117256688356,
+      "sensitivity_score": 0.18380292200005374,
+      "attack_probability": 0.12007414661040493
+    },
+    "classifier_category_cutoffs": {
+      "device_spoofing": 0.99,
+      "impossible_travel": 0.5,
+      "lateral_movement": 0.5,
+      "low_and_slow_exfiltration": 0.5
+    },
+    "balanced_threshold": 0.613598223446537
+  },
+  "random_seeds": {
+    "data_generation": 42,
+    "VLD": 515,
+    "CLD": 606,
+    "fusion_search": 20260725
+  }
+}

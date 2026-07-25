@@ -1,0 +1,5 @@
+entity_category,profile_source,events,entities,mean_profile_confidence
+unseen,global,8,3,0.2
+unseen,peer,74,31,0.5
+probationary,probationary,376,34,0.46675531914893614
+established,entity,7289,28,0.95

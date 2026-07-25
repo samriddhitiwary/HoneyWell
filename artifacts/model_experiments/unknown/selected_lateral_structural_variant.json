@@ -1,0 +1,12 @@
+{
+  "confidence_cutoff": 0.3,
+  "graph_degree_growth_support_limit": 3.0,
+  "unknown_precision": 0.0,
+  "unknown_recall": 0.0,
+  "unknown_f1": 0.0,
+  "false_unknown_rate_normal": 0.0,
+  "known_attack_routed_unknown_rate": 0.0,
+  "tp": 0.0,
+  "fp": 0.0,
+  "fn": 22.0
+}

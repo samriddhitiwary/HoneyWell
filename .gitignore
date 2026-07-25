@@ -1,0 +1,40 @@
+# Python compilation
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Databases & local stores
+*.db
+*.sqlite
+data/processed/
+data/ground_truth/
+data/raw/*.csv
+data/raw/*.json
+!data/raw/entity_profiles.json
+!data/raw/dataset_stats.json
+
+# Model Stores
+models_store/*.joblib
+models_store/*.pth
+
+# OS
+.DS_Store
+
+# Distribution package
+dist/
+build/
+*.egg-info/
+
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+tmp/
+

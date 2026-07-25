@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models_store:/app/models_store
+    environment:
+      - ENV_MODE=production
+      - DATABASE_URL=sqlite:///data/cyversec.db
+    command: uvicorn cyversec.api.main:app --host 0.0.0.0 --port 8000
+
+  dashboard:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - API_URL=http://api:8000
+    command: streamlit run src/cyversec/dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    depends_on:
+      - api

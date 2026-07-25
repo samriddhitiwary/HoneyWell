@@ -1,0 +1,5 @@
+drift_stage,support,measured_fpr,attack_recall,quarantined_traits,observations_until_promotion,malicious_traits_promoted
+stable_before_change,902,0.017738359201773836,,0,,0
+immediately_after_legitimate_shift,20,0.0,,1,,0
+after_approved_safe_adaptation,12,0.0,,0,10,0
+attack_during_or_after_drift,36,,0.4444444444444444,1,,0

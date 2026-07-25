@@ -1,0 +1,10 @@
+selection_dataset: chronological_validation
+objective: 0.4*PR-AUC + 0.3*F1 + 0.3*Recall@Top1%
+fpr_ceiling: 0.01
+weights:
+  rules: 0.05
+  statistical: 0.05
+  isolation_forest: 0.05
+  sequence: 0.75
+  graph: 0.05
+  resource_criticality: 0.05

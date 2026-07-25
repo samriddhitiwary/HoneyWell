@@ -1,0 +1,52 @@
+{
+  "VLD": {
+    "precision": 0.75,
+    "recall": 0.9074074074074074,
+    "f1": 0.8212290502793296,
+    "pr_auc": 0.8741069404758617,
+    "roc_auc": 0.9879535373318252,
+    "fpr": 0.005021520803443328,
+    "campaign_recall": 0.88,
+    "top1_precision": 0.97,
+    "top1_recall": 0.5987654320987654,
+    "minimum_malicious_class_recall": 0.7,
+    "tp": 147,
+    "fp": 49,
+    "tn": 9709,
+    "fn": 15,
+    "per_class_recall": {
+      "brute_force": 1.0,
+      "credential_misuse": 1.0,
+      "credential_stuffing": 1.0,
+      "device_spoofing": 0.85,
+      "impossible_travel": 0.7,
+      "lateral_movement": 0.7272727272727273,
+      "low_and_slow_exfiltration": 1.0
+    }
+  },
+  "CLD": {
+    "precision": 0.9215686274509803,
+    "recall": 0.9096774193548387,
+    "f1": 0.9155844155844156,
+    "pr_auc": 0.9402826177983401,
+    "roc_auc": 0.9954609509083032,
+    "fpr": 0.002039775624681285,
+    "campaign_recall": 0.92,
+    "top1_precision": 1.0,
+    "top1_recall": 0.3935483870967742,
+    "minimum_malicious_class_recall": 0.65,
+    "tp": 141,
+    "fp": 12,
+    "tn": 5871,
+    "fn": 14,
+    "per_class_recall": {
+      "brute_force": 0.9642857142857143,
+      "credential_misuse": 1.0,
+      "credential_stuffing": 1.0,
+      "device_spoofing": 1.0,
+      "impossible_travel": 0.7,
+      "lateral_movement": 0.65,
+      "low_and_slow_exfiltration": 1.0
+    }
+  }
+}

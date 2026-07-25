@@ -1,0 +1,2 @@
+"tests","failures","errors","skipped","passed","time_seconds","command"
+"37","0","0","0","37","7.028","python -B -m pytest tests -p no:cacheprovider -q --junitxml=reports/tables/test_results.xml"

@@ -1,0 +1,59 @@
+project_name: CyVerSec
+version: 1.0.0
+environment: development
+
+data_generation:
+  num_users: 300
+  num_service_accounts: 60
+  num_edge_devices: 200
+  num_resources: 100
+  duration_days: 30
+  target_events: 100000
+  anomaly_rate: 0.015
+  random_seed: 42
+  fast_mode: false
+
+split:
+  train_ratio: 0.60
+  val_ratio: 0.20
+  test_ratio: 0.20
+
+models:
+  isolation_forest:
+    n_estimators: 100
+    contamination: 0.02
+    random_state: 42
+  gru:
+    sequence_length: 10
+    embedding_dim: 8
+    hidden_dim: 16
+    num_layers: 1
+    epochs: 3
+    batch_size: 64
+    learning_rate: 0.001
+    weight_decay: 1e-5
+    patience: 3
+  classifier:
+    n_estimators: 100
+    max_depth: 6
+    learning_rate: 0.1
+    random_state: 42
+
+detection:
+  profile_update_threshold: 35
+  anomaly_decision_threshold: 0.5
+  risk_fusion:
+    weights:
+      rules: 0.20
+      statistical: 0.20
+      isolation_forest: 0.20
+      sequence: 0.20
+      graph: 0.10
+      resource_criticality: 0.10
+
+explainability:
+  shap_background_samples: 100
+  generate_shap_for_alerts_only: true
+
+database:
+  url: "sqlite:///cyversec.db"

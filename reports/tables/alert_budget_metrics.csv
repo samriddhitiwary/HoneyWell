@@ -1,0 +1,4 @@
+alert_budget_fraction,event_alerts,true_positives,false_positives,precision,recall,attack_categories_surfaced,critical_attack_events_missed,malicious_campaigns_surfaced,eligible_malicious_campaigns,true_campaign_recall
+0.005,45,34,11,0.7555555555555555,0.21794871794871795,brute_force|credential_misuse|credential_stuffing|impossible_travel|low_and_slow_exfiltration,100,18,75,0.24
+0.01,90,52,38,0.5777777777777777,0.3333333333333333,brute_force|credential_misuse|credential_stuffing|impossible_travel|low_and_slow_exfiltration,82,28,75,0.37333333333333335
+0.02,179,74,105,0.4134078212290503,0.47435897435897434,brute_force|credential_misuse|credential_stuffing|impossible_travel|lateral_movement|low_and_slow_exfiltration,62,35,75,0.4666666666666667

@@ -1,0 +1,4362 @@
+{
+  "CHR-USR-000": {
+    "entity_id": "CHR-USR-000",
+    "entity_type": "user",
+    "department": "Engineering",
+    "role": "Software Engineer",
+    "login_hour_mean": 9.468476199307963,
+    "login_hour_std": 1.8489913400861093,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-000-0",
+        "fingerprint": "FP-CHR-47378190",
+        "os": "Windows 11",
+        "mac_hash": "96da1dac72ff5d2a386ecbe06b65a6a48b8148f6b38a088ca65ed389b74d0fb1"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 46926.80899768591,
+    "std_bytes": 30000.0,
+    "mean_duration": 10836.437151303076,
+    "access_frequency_per_day": 10.159335837184567,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-001": {
+    "entity_id": "CHR-USR-001",
+    "entity_type": "user",
+    "department": "Operations",
+    "role": "SCADA Operator",
+    "login_hour_mean": 12.64865893346909,
+    "login_hour_std": 2.304342137182051,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-001-0",
+        "fingerprint": "FP-CHR-93cd59bf",
+        "os": "Windows 11",
+        "mac_hash": "5c941cf0dc98d2c1e2acf72f9e574f7aa0ee89aed453dd324b0dbb418d5288f1"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 131674.56935454495,
+    "std_bytes": 30000.0,
+    "mean_duration": 3286.593193593432,
+    "access_frequency_per_day": 10.472482684551263,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-002": {
+    "entity_id": "CHR-USR-002",
+    "entity_type": "user",
+    "department": "Operations",
+    "role": "Plant Manager",
+    "login_hour_mean": 10.047535153857439,
+    "login_hour_std": 1.90046673307367,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Chennai",
+        "lat": 13.0827,
+        "lon": 80.2707
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-002-0",
+        "fingerprint": "FP-CHR-ece66fa2",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "fd5166e6451b4cf36123fdf77656af7229d4beef3eabedcbbaa80dd488bd6407"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 16962.48704623463,
+    "std_bytes": 30000.0,
+    "mean_duration": 610.5466508925787,
+    "access_frequency_per_day": 18.697041862783173,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-003": {
+    "entity_id": "CHR-USR-003",
+    "entity_type": "user",
+    "department": "IT",
+    "role": "IT Specialist",
+    "login_hour_mean": 10.57338940399239,
+    "login_hour_std": 2.48315799794232,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-003-0",
+        "fingerprint": "FP-CHR-bf3c4c06",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "434308bc89fa6a688fb5d27bbeb799193f22faf823bed01d43cf2fde24933b83"
+      },
+      {
+        "device_id": "CHR-DEV-USR-003-1",
+        "fingerprint": "FP-CHR-2369b584",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "ff5e9ff0ff50bde4382567b85cabcc97663f1c97956269f0e5d7b8756dadd6c7"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 5983.8768608680675,
+    "std_bytes": 30000.0,
+    "mean_duration": 7240.431112127782,
+    "access_frequency_per_day": 12.402737523344467,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-004": {
+    "entity_id": "CHR-USR-004",
+    "entity_type": "user",
+    "department": "Engineering",
+    "role": "Software Engineer",
+    "login_hour_mean": 9.764206596741305,
+    "login_hour_std": 1.7399730025836755,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-004-0",
+        "fingerprint": "FP-CHR-8da0365b",
+        "os": "Windows 11",
+        "mac_hash": "f89897b9405cacec877409a977d21e02ff01cf99988c24c961b1cd2262801c45"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 91908.21536272645,
+    "std_bytes": 30000.0,
+    "mean_duration": 4432.500222136525,
+    "access_frequency_per_day": 15.831380919648662,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-005": {
+    "entity_id": "CHR-USR-005",
+    "entity_type": "user",
+    "department": "Executive",
+    "role": "VP Engineering",
+    "login_hour_mean": 13.859440494350572,
+    "login_hour_std": 2.642943298578097,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Chennai",
+        "lat": 13.0827,
+        "lon": 80.2707
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-005-0",
+        "fingerprint": "FP-CHR-295b4715",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "c333e8615fb8d16c2720797d32ebd6899be578c781f631d4a39231a7d777a477"
+      },
+      {
+        "device_id": "CHR-DEV-USR-005-1",
+        "fingerprint": "FP-CHR-7d154385",
+        "os": "Windows 11",
+        "mac_hash": "52fbe43b99546eb400257ad1eb2263dd87c5421eec24a3c5c754108ff4188f3f"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 2079.9307999138623,
+    "std_bytes": 30000.0,
+    "mean_duration": 12612.806910569923,
+    "access_frequency_per_day": 17.24034880130133,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-006": {
+    "entity_id": "CHR-USR-006",
+    "entity_type": "user",
+    "department": "IT",
+    "role": "System Administrator",
+    "login_hour_mean": 9.641957322498815,
+    "login_hour_std": 2.212923567148097,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-006-0",
+        "fingerprint": "FP-CHR-c1590f53",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "8a0f4efbedcd465e36386821f6e07cc06c52c49f9b49bd26df57c59a8715a103"
+      },
+      {
+        "device_id": "CHR-DEV-USR-006-1",
+        "fingerprint": "FP-CHR-5f987c71",
+        "os": "macOS Sonoma",
+        "mac_hash": "a65e688eabf3ad39fec21bbe66245bfa4fcca39ab683d2e6337ea2dfb09b2a5c"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 178642.9543354675,
+    "std_bytes": 30000.0,
+    "mean_duration": 859.2754508962091,
+    "access_frequency_per_day": 18.494211269644182,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-007": {
+    "entity_id": "CHR-USR-007",
+    "entity_type": "user",
+    "department": "Finance",
+    "role": "Accountant",
+    "login_hour_mean": 10.23952806833004,
+    "login_hour_std": 1.5960388444895175,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-007-0",
+        "fingerprint": "FP-CHR-114125c6",
+        "os": "Windows 11",
+        "mac_hash": "3a9bedd40f1259e0a18ff6b6b535106e122c9a5601d7425638602ab696a402f2"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 20067.898874966337,
+    "std_bytes": 30000.0,
+    "mean_duration": 729.4011221961254,
+    "access_frequency_per_day": 16.7692913643613,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-008": {
+    "entity_id": "CHR-USR-008",
+    "entity_type": "user",
+    "department": "Finance",
+    "role": "Accountant",
+    "login_hour_mean": 9.47162898245941,
+    "login_hour_std": 2.4884741242719945,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Atlanta",
+        "lat": 33.749,
+        "lon": -84.388
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-008-0",
+        "fingerprint": "FP-CHR-a56c0941",
+        "os": "Windows 11",
+        "mac_hash": "fbf24050a748dbcfac619e630dde29a6baa4b71add2467ac778eedb3693dffbc"
+      },
+      {
+        "device_id": "CHR-DEV-USR-008-1",
+        "fingerprint": "FP-CHR-310c0c00",
+        "os": "Windows 11",
+        "mac_hash": "3fa7f1041bf90e27dc96925eccf3a17156dc8907ba6c34ab6712303a0f844fef"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 36275.37294604771,
+    "std_bytes": 30000.0,
+    "mean_duration": 2678.140191099076,
+    "access_frequency_per_day": 14.782173409977831,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-009": {
+    "entity_id": "CHR-USR-009",
+    "entity_type": "user",
+    "department": "IT",
+    "role": "System Administrator",
+    "login_hour_mean": 13.844981286423756,
+    "login_hour_std": 2.889550474512191,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Houston",
+        "lat": 29.7604,
+        "lon": -95.3698
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-009-0",
+        "fingerprint": "FP-CHR-2a25a888",
+        "os": "macOS Sonoma",
+        "mac_hash": "0f02bad0e7067ef466aa9385dd59ba7136b824817b3a4e3e7c52fa17680ac07a"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 56553.70667803367,
+    "std_bytes": 30000.0,
+    "mean_duration": 1239.2027731941894,
+    "access_frequency_per_day": 5.032330675271396,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-010": {
+    "entity_id": "CHR-USR-010",
+    "entity_type": "user",
+    "department": "Finance",
+    "role": "Finance Analyst",
+    "login_hour_mean": 13.632590367796666,
+    "login_hour_std": 2.677694035191182,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-010-0",
+        "fingerprint": "FP-CHR-7c967f79",
+        "os": "Windows 11",
+        "mac_hash": "b7e99acaa97065e18e46d534c88a618efed4057dbb026576f512c4c3b253d218"
+      },
+      {
+        "device_id": "CHR-DEV-USR-010-1",
+        "fingerprint": "FP-CHR-0f9aea4b",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "8acd4e10bc594585944528c00ef8c2d6f7fd564637bb3eec4bf50b52309d258c"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 94637.08738997988,
+    "std_bytes": 30000.0,
+    "mean_duration": 540.8443034184193,
+    "access_frequency_per_day": 6.019412950636358,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-011": {
+    "entity_id": "CHR-USR-011",
+    "entity_type": "user",
+    "department": "HR",
+    "role": "Recruiter",
+    "login_hour_mean": 9.599433069735621,
+    "login_hour_std": 2.8354309711941563,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Houston",
+        "lat": 29.7604,
+        "lon": -95.3698
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-011-0",
+        "fingerprint": "FP-CHR-ef48e8d5",
+        "os": "macOS Sonoma",
+        "mac_hash": "50fd9d3f85d5169590b2b633956b8c0ca8499b926b5252e314fcdd549e8fc965"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 34551.551200240225,
+    "std_bytes": 30000.0,
+    "mean_duration": 1642.5979855950493,
+    "access_frequency_per_day": 11.874282839278791,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-012": {
+    "entity_id": "CHR-USR-012",
+    "entity_type": "user",
+    "department": "IT",
+    "role": "System Administrator",
+    "login_hour_mean": 9.366303605498166,
+    "login_hour_std": 1.8197314684005605,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-012-0",
+        "fingerprint": "FP-CHR-286218b8",
+        "os": "macOS Sonoma",
+        "mac_hash": "48f4ef125e9953d23e896c64e117dac3119c4ea3e18050815958a499eeea163e"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 60893.4687859775,
+    "std_bytes": 30000.0,
+    "mean_duration": 5536.569639711283,
+    "access_frequency_per_day": 17.506174319597108,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-013": {
+    "entity_id": "CHR-USR-013",
+    "entity_type": "user",
+    "department": "Executive",
+    "role": "VP Engineering",
+    "login_hour_mean": 12.05838882862975,
+    "login_hour_std": 2.9808495954472565,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-013-0",
+        "fingerprint": "FP-CHR-e3c43657",
+        "os": "Windows 11",
+        "mac_hash": "1d8cbbac43b409ef2260e70fe0ccedc5f05db76e1a84a51aa9d3d7c7ee87905e"
+      },
+      {
+        "device_id": "CHR-DEV-USR-013-1",
+        "fingerprint": "FP-CHR-57c700aa",
+        "os": "Windows 11",
+        "mac_hash": "b7b56ea735ebd32d9ad620ab48212ddb45b89cd927cb6f2a8da01097be0f051b"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 22273.586212869028,
+    "std_bytes": 30000.0,
+    "mean_duration": 2599.30495811926,
+    "access_frequency_per_day": 10.003348079076321,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-014": {
+    "entity_id": "CHR-USR-014",
+    "entity_type": "user",
+    "department": "HR",
+    "role": "HR Director",
+    "login_hour_mean": 13.89898976914418,
+    "login_hour_std": 1.7423729644108292,
+    "allowed_locations": [
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-014-0",
+        "fingerprint": "FP-CHR-26286bfb",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "e767dceab0e6a969e21342b0f1eedba313432e611ca3c4480279b6a68f9797b0"
+      },
+      {
+        "device_id": "CHR-DEV-USR-014-1",
+        "fingerprint": "FP-CHR-0ab54bde",
+        "os": "macOS Sonoma",
+        "mac_hash": "20a045026e06809725e979778d7248e2951f58d05e84f058d5a804eb093923de"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 89750.47213097605,
+    "std_bytes": 30000.0,
+    "mean_duration": 171.22985912307075,
+    "access_frequency_per_day": 18.12069085311637,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-015": {
+    "entity_id": "CHR-USR-015",
+    "entity_type": "user",
+    "department": "IT",
+    "role": "IT Specialist",
+    "login_hour_mean": 9.772766691661023,
+    "login_hour_std": 2.8948215235405117,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-015-0",
+        "fingerprint": "FP-CHR-ee49f329",
+        "os": "macOS Sonoma",
+        "mac_hash": "c84a7b28550a1b46ecab3301bc8f7d292dea94930658663a698c206fe1a47e10"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 93533.30206496101,
+    "std_bytes": 30000.0,
+    "mean_duration": 673.0605071186991,
+    "access_frequency_per_day": 17.033527084057084,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-016": {
+    "entity_id": "CHR-USR-016",
+    "entity_type": "user",
+    "department": "Executive",
+    "role": "CEO",
+    "login_hour_mean": 10.33402854797236,
+    "login_hour_std": 2.6810617637032066,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Chennai",
+        "lat": 13.0827,
+        "lon": 80.2707
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-016-0",
+        "fingerprint": "FP-CHR-75d66ed4",
+        "os": "macOS Sonoma",
+        "mac_hash": "eb1fa9f2d10bd1d03317347038f16a81787f2425dbccc47709e9db0adf465290"
+      },
+      {
+        "device_id": "CHR-DEV-USR-016-1",
+        "fingerprint": "FP-CHR-3170f437",
+        "os": "macOS Sonoma",
+        "mac_hash": "a8f7ef5a060edf5b391184973a43b2badf0f06cbcb9bc326d20eac174e20fd1a"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 6726.393087930424,
+    "std_bytes": 30000.0,
+    "mean_duration": 10705.27605662495,
+    "access_frequency_per_day": 6.730126277771413,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-017": {
+    "entity_id": "CHR-USR-017",
+    "entity_type": "user",
+    "department": "Operations",
+    "role": "SCADA Operator",
+    "login_hour_mean": 11.90294866869354,
+    "login_hour_std": 2.975325859324631,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-017-0",
+        "fingerprint": "FP-CHR-fbf6e16f",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "9b3080d56fb78271504d281fc9535b63ba81edd9587ef3446f3f920c98b8e4cc"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 337063.0342461172,
+    "std_bytes": 30000.0,
+    "mean_duration": 5948.3936621263565,
+    "access_frequency_per_day": 16.055565402354503,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-018": {
+    "entity_id": "CHR-USR-018",
+    "entity_type": "user",
+    "department": "HR",
+    "role": "Recruiter",
+    "login_hour_mean": 11.156486998124935,
+    "login_hour_std": 2.9233117289569712,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Atlanta",
+        "lat": 33.749,
+        "lon": -84.388
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-018-0",
+        "fingerprint": "FP-CHR-aab97e49",
+        "os": "macOS Sonoma",
+        "mac_hash": "4f2d479681d2c7de4ce1eb90e6697833b841d0a01fe771d6d9178793a9d3c2e6"
+      },
+      {
+        "device_id": "CHR-DEV-USR-018-1",
+        "fingerprint": "FP-CHR-aa38d0a1",
+        "os": "macOS Sonoma",
+        "mac_hash": "6ba25efe311c6eb62095eef68dedf9fb4bb00f20b27c40266703b6365380b904"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 36328.78599687583,
+    "std_bytes": 30000.0,
+    "mean_duration": 369.99833400902247,
+    "access_frequency_per_day": 14.820584355546075,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-019": {
+    "entity_id": "CHR-USR-019",
+    "entity_type": "user",
+    "department": "Finance",
+    "role": "Finance Analyst",
+    "login_hour_mean": 11.210798996524037,
+    "login_hour_std": 1.8205521014836505,
+    "allowed_locations": [
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-019-0",
+        "fingerprint": "FP-CHR-17e8392a",
+        "os": "Windows 11",
+        "mac_hash": "55cee5db9e87e04ca2086977a9f2533683f4a9a948a639d015b52908a8aa7158"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 115275.07630986617,
+    "std_bytes": 30000.0,
+    "mean_duration": 2088.327033307434,
+    "access_frequency_per_day": 14.446480711065705,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-020": {
+    "entity_id": "CHR-USR-020",
+    "entity_type": "user",
+    "department": "HR",
+    "role": "HR Director",
+    "login_hour_mean": 12.481771252452525,
+    "login_hour_std": 2.2415657535156557,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Houston",
+        "lat": 29.7604,
+        "lon": -95.3698
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-020-0",
+        "fingerprint": "FP-CHR-1b494e15",
+        "os": "macOS Sonoma",
+        "mac_hash": "e2add909c521bf2ddc45d539c03f3538e4855aa1016b6287b00805cca7f36ae9"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 13015.223395444864,
+    "std_bytes": 30000.0,
+    "mean_duration": 2460.7700212829404,
+    "access_frequency_per_day": 12.96697828783383,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-021": {
+    "entity_id": "CHR-USR-021",
+    "entity_type": "user",
+    "department": "IT",
+    "role": "IT Specialist",
+    "login_hour_mean": 10.586489787326737,
+    "login_hour_std": 2.6328750203336693,
+    "allowed_locations": [
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-021-0",
+        "fingerprint": "FP-CHR-79844388",
+        "os": "macOS Sonoma",
+        "mac_hash": "dc8aee30be6033f728be9288e5af6e39722764e68c41561be827a1b9d4a02e53"
+      },
+      {
+        "device_id": "CHR-DEV-USR-021-1",
+        "fingerprint": "FP-CHR-8573e793",
+        "os": "macOS Sonoma",
+        "mac_hash": "c715b2b9c40c5d9146fde062a33dc7afd701410d3f4b1a70c074718e425a609f"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 3499.3721443479085,
+    "std_bytes": 30000.0,
+    "mean_duration": 8641.522394614885,
+    "access_frequency_per_day": 14.401226554726719,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-022": {
+    "entity_id": "CHR-USR-022",
+    "entity_type": "user",
+    "department": "Operations",
+    "role": "Plant Manager",
+    "login_hour_mean": 9.387416769323679,
+    "login_hour_std": 1.9285922262947288,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-022-0",
+        "fingerprint": "FP-CHR-b1a6b1f1",
+        "os": "Windows 11",
+        "mac_hash": "620e99d33b33f3d8269cd696236c7b8714a0bccb8a476a87e49d681d51d87c64"
+      },
+      {
+        "device_id": "CHR-DEV-USR-022-1",
+        "fingerprint": "FP-CHR-6a702e2f",
+        "os": "Windows 11",
+        "mac_hash": "7746d0ba8ae8905b54b4a48268586eba6a34c85410714d5136c59dacb4d7e28e"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 29945.77768406861,
+    "std_bytes": 30000.0,
+    "mean_duration": 3910.520874833929,
+    "access_frequency_per_day": 10.27638204007737,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-023": {
+    "entity_id": "CHR-USR-023",
+    "entity_type": "user",
+    "department": "Finance",
+    "role": "Finance Analyst",
+    "login_hour_mean": 11.691102838051158,
+    "login_hour_std": 2.6019510911345365,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Houston",
+        "lat": 29.7604,
+        "lon": -95.3698
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-023-0",
+        "fingerprint": "FP-CHR-addc3e13",
+        "os": "macOS Sonoma",
+        "mac_hash": "ab3b4d37560c95ee638c254c076e2bba7c5308bf6f92f25e45df16b6382c043f"
+      },
+      {
+        "device_id": "CHR-DEV-USR-023-1",
+        "fingerprint": "FP-CHR-88bc539c",
+        "os": "Windows 11",
+        "mac_hash": "9f4c3b79fb10987f20ac3703eb67146a77a6e17cd72b61082a405f12b963f37f"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 37354.65816576237,
+    "std_bytes": 30000.0,
+    "mean_duration": 2642.799225273223,
+    "access_frequency_per_day": 11.820489875247233,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-024": {
+    "entity_id": "CHR-USR-024",
+    "entity_type": "user",
+    "department": "Operations",
+    "role": "Plant Manager",
+    "login_hour_mean": 10.39128307819403,
+    "login_hour_std": 2.9268061797908427,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-024-0",
+        "fingerprint": "FP-CHR-f3b1025b",
+        "os": "macOS Sonoma",
+        "mac_hash": "fff9f5850d557b618a175dfebfc00dc804f64d867866076514f7ce8dd5bcb8d0"
+      },
+      {
+        "device_id": "CHR-DEV-USR-024-1",
+        "fingerprint": "FP-CHR-07f194f9",
+        "os": "Windows 11",
+        "mac_hash": "c1156d6d0a4e5b70a6d964a3f510ab53c7fee39f1190f938a66fd7f739669fa7"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 79122.37979817975,
+    "std_bytes": 30000.0,
+    "mean_duration": 735.7989582284607,
+    "access_frequency_per_day": 7.516837150517034,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-025": {
+    "entity_id": "CHR-USR-025",
+    "entity_type": "user",
+    "department": "IT",
+    "role": "IT Specialist",
+    "login_hour_mean": 12.591786142980041,
+    "login_hour_std": 2.666687829263149,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-025-0",
+        "fingerprint": "FP-CHR-f54ad0a2",
+        "os": "macOS Sonoma",
+        "mac_hash": "e87466d7ad66a1bd93676a024fdc6e1bedcb8cb60692dc639424aed51bac5c15"
+      },
+      {
+        "device_id": "CHR-DEV-USR-025-1",
+        "fingerprint": "FP-CHR-a092f52a",
+        "os": "Windows 11",
+        "mac_hash": "d4a057a7b0cc1b3b9793b9b41374814632c5bd89b70b3420f1043785658b2523"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 349280.7132736226,
+    "std_bytes": 30000.0,
+    "mean_duration": 5372.083357697306,
+    "access_frequency_per_day": 6.528519581689648,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-026": {
+    "entity_id": "CHR-USR-026",
+    "entity_type": "user",
+    "department": "Operations",
+    "role": "Field Technician",
+    "login_hour_mean": 12.002058074084221,
+    "login_hour_std": 1.6815825976009726,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-026-0",
+        "fingerprint": "FP-CHR-033d2bce",
+        "os": "macOS Sonoma",
+        "mac_hash": "575aed2ca5c5650c8186a57611a726095eddbbbfa95976636daa2e688861fe18"
+      },
+      {
+        "device_id": "CHR-DEV-USR-026-1",
+        "fingerprint": "FP-CHR-d4262982",
+        "os": "macOS Sonoma",
+        "mac_hash": "e43e4288a2b5b4985cb85aedf5f62c976efb63b11b0498637d7ddbedd284476c"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 280509.44192915823,
+    "std_bytes": 30000.0,
+    "mean_duration": 8107.747191123108,
+    "access_frequency_per_day": 15.965393214576833,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-027": {
+    "entity_id": "CHR-USR-027",
+    "entity_type": "user",
+    "department": "Operations",
+    "role": "Plant Manager",
+    "login_hour_mean": 13.258565800096658,
+    "login_hour_std": 2.7460965283359053,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Chennai",
+        "lat": 13.0827,
+        "lon": 80.2707
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-027-0",
+        "fingerprint": "FP-CHR-6105716b",
+        "os": "macOS Sonoma",
+        "mac_hash": "ab0e664e9c3eb2d591e1aa9676f72255c01f36bf3e6dd58b7367c28de1b294de"
+      },
+      {
+        "device_id": "CHR-DEV-USR-027-1",
+        "fingerprint": "FP-CHR-cc3ebdde",
+        "os": "macOS Sonoma",
+        "mac_hash": "5ad5cf06364d7c877cd0129d2e8d0e87533420e6d9d80b8d7e8adee70758e201"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 91105.4412383275,
+    "std_bytes": 30000.0,
+    "mean_duration": 9177.96736536986,
+    "access_frequency_per_day": 16.372469802236996,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-028": {
+    "entity_id": "CHR-USR-028",
+    "entity_type": "user",
+    "department": "Executive",
+    "role": "VP Engineering",
+    "login_hour_mean": 12.229514498704761,
+    "login_hour_std": 2.2362320026178795,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-028-0",
+        "fingerprint": "FP-CHR-5e781fd7",
+        "os": "macOS Sonoma",
+        "mac_hash": "94e0d3baa9f948b24e6384bb3e493f43b118f68d6786d50638ba8abc4b5305e5"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 9265.545895311563,
+    "std_bytes": 30000.0,
+    "mean_duration": 785.2849006725628,
+    "access_frequency_per_day": 9.733219160089797,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-USR-029": {
+    "entity_id": "CHR-USR-029",
+    "entity_type": "user",
+    "department": "Executive",
+    "role": "VP Sales",
+    "login_hour_mean": 13.754387801967173,
+    "login_hour_std": 2.5352453312108274,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Houston",
+        "lat": 29.7604,
+        "lon": -95.3698
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-029-0",
+        "fingerprint": "FP-CHR-98c7472a",
+        "os": "macOS Sonoma",
+        "mac_hash": "864e9a13c29cfc0cfa02eaec96ef2ad6b97e670346c8adfe7bf47042bd1531c8"
+      }
+    ],
+    "allowed_auth_methods": [
+      "saml_sso",
+      "password_mfa"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 4628.196568683195,
+    "std_bytes": 30000.0,
+    "mean_duration": 1416.7155124911126,
+    "access_frequency_per_day": 9.382049668291664,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "logout"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "source_ip_prefix": "10.40.10",
+    "command_namespace": "chr"
+  },
+  "CHR-SVC-000": {
+    "entity_id": "CHR-SVC-000",
+    "entity_type": "service_account",
+    "department": "IT",
+    "role": "Automation Pipeline",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-SVC-000-0",
+        "fingerprint": "FP-CHR-48ca7651",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "92f5df7b0323d342df6a8f931a432f0a7daa39f0c0b6fce2de53790aa34b6cf6"
+      }
+    ],
+    "allowed_auth_methods": [
+      "ssh_key",
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      }
+    ],
+    "mean_bytes": 492130.2917942186,
+    "std_bytes": 100000.0,
+    "mean_duration": 18.99362659252954,
+    "access_frequency_per_day": 77.65455055851226,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "execute"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.98,
+    "source_ip_prefix": "10.40.20",
+    "command_namespace": "chr"
+  },
+  "CHR-SVC-001": {
+    "entity_id": "CHR-SVC-001",
+    "entity_type": "service_account",
+    "department": "IT",
+    "role": "Automation Pipeline",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-SVC-001-0",
+        "fingerprint": "FP-CHR-7de31a51",
+        "os": "RHEL 9",
+        "mac_hash": "6694c34310ba58e3d2762bdc1d34d08e7a4c75d4dc99e04cf0e98b3b40a26c60"
+      }
+    ],
+    "allowed_auth_methods": [
+      "ssh_key",
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      }
+    ],
+    "mean_bytes": 1764557.8652409338,
+    "std_bytes": 100000.0,
+    "mean_duration": 26.47361997179221,
+    "access_frequency_per_day": 171.67131144125713,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "execute"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.98,
+    "source_ip_prefix": "10.40.20",
+    "command_namespace": "chr"
+  },
+  "CHR-SVC-002": {
+    "entity_id": "CHR-SVC-002",
+    "entity_type": "service_account",
+    "department": "IT",
+    "role": "Automation Pipeline",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-SVC-002-0",
+        "fingerprint": "FP-CHR-989bc4da",
+        "os": "Windows Server 2022",
+        "mac_hash": "9b37a22b6a8a616fc3b290d08edddfcd1e52d7703f897142fe716b1415ce6a66"
+      }
+    ],
+    "allowed_auth_methods": [
+      "ssh_key",
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 329802.8401342492,
+    "std_bytes": 100000.0,
+    "mean_duration": 46.94442499246476,
+    "access_frequency_per_day": 117.57716973331314,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "execute"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.98,
+    "source_ip_prefix": "10.40.20",
+    "command_namespace": "chr"
+  },
+  "CHR-SVC-003": {
+    "entity_id": "CHR-SVC-003",
+    "entity_type": "service_account",
+    "department": "IT",
+    "role": "Automation Pipeline",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-SVC-003-0",
+        "fingerprint": "FP-CHR-0f6b40d0",
+        "os": "Windows Server 2022",
+        "mac_hash": "9efba58b9191b3634e2d66456dc7cac7fd72b05096a9954fdc33e1f94c1f55ab"
+      }
+    ],
+    "allowed_auth_methods": [
+      "ssh_key",
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      }
+    ],
+    "mean_bytes": 151898.14782062886,
+    "std_bytes": 100000.0,
+    "mean_duration": 97.22901574648387,
+    "access_frequency_per_day": 143.82725456099047,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "execute"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.98,
+    "source_ip_prefix": "10.40.20",
+    "command_namespace": "chr"
+  },
+  "CHR-SVC-004": {
+    "entity_id": "CHR-SVC-004",
+    "entity_type": "service_account",
+    "department": "IT",
+    "role": "Automation Pipeline",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-SVC-004-0",
+        "fingerprint": "FP-CHR-00af5b3a",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "2812859a1337739e8d4f5d272c7f0b793d67cde92834e4c014c8b3b4a911d192"
+      }
+    ],
+    "allowed_auth_methods": [
+      "ssh_key",
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 77475.868811309,
+    "std_bytes": 100000.0,
+    "mean_duration": 260.0487803752392,
+    "access_frequency_per_day": 54.89597830713864,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "execute"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.98,
+    "source_ip_prefix": "10.40.20",
+    "command_namespace": "chr"
+  },
+  "CHR-SVC-005": {
+    "entity_id": "CHR-SVC-005",
+    "entity_type": "service_account",
+    "department": "IT",
+    "role": "Automation Pipeline",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-SVC-005-0",
+        "fingerprint": "FP-CHR-ec856f37",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "3bc1a987aff8754d1238d630743b65a2dc0f2fcfb3f6fe0d48603b32b4fb0eb9"
+      }
+    ],
+    "allowed_auth_methods": [
+      "ssh_key",
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 1479483.7762415113,
+    "std_bytes": 100000.0,
+    "mean_duration": 13.292366430353157,
+    "access_frequency_per_day": 131.6843568065868,
+    "typical_actions": [
+      "login",
+      "read",
+      "write",
+      "execute"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.98,
+    "source_ip_prefix": "10.40.20",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-000": {
+    "entity_id": "CHR-EDG-000",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-000-0",
+        "fingerprint": "FP-CHR-4ebfa5c3",
+        "os": "VxWorks 7",
+        "mac_hash": "cae9b4a72a79ea680f44704f1247ea4e246998e8d39e198b44007d5ae88da719"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 276.87101879677374,
+    "std_bytes": 10000.0,
+    "mean_duration": 3041.8141994750267,
+    "access_frequency_per_day": 39.958308882784934,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-001": {
+    "entity_id": "CHR-EDG-001",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-001-0",
+        "fingerprint": "FP-CHR-45b1ed25",
+        "os": "VxWorks 7",
+        "mac_hash": "f1533ae8670acc5cb321bf214dd8eb85b04d337677fc97031fd5a423706c5c56"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 61354.795369352236,
+    "std_bytes": 10000.0,
+    "mean_duration": 2350.193235818398,
+    "access_frequency_per_day": 31.59926250392056,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-002": {
+    "entity_id": "CHR-EDG-002",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-002-0",
+        "fingerprint": "FP-CHR-40181c6e",
+        "os": "FreeRTOS v10",
+        "mac_hash": "9a8cfa3c5283aac7bc0a6a5d6e996e3ee3b137fc0a3450fc9918ee461497d658"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 73760.72630217567,
+    "std_bytes": 10000.0,
+    "mean_duration": 138.47267792483342,
+    "access_frequency_per_day": 13.653075465239407,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-003": {
+    "entity_id": "CHR-EDG-003",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-003-0",
+        "fingerprint": "FP-CHR-c19ad58c",
+        "os": "FreeRTOS v10",
+        "mac_hash": "c35b1c8c0a4c9f7f9384ec2b44feacaed248a9a7ac1aa554c3c75611ffe3fa49"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 22194.633620811623,
+    "std_bytes": 10000.0,
+    "mean_duration": 221.67018828800937,
+    "access_frequency_per_day": 28.82003293006534,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-004": {
+    "entity_id": "CHR-EDG-004",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-004-0",
+        "fingerprint": "FP-CHR-7de1bdfe",
+        "os": "FreeRTOS v10",
+        "mac_hash": "d0725b5ca28140446f96288295d82980ff37d19c2e76128b473544f9ea83bf00"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 99426.47858291114,
+    "std_bytes": 10000.0,
+    "mean_duration": 1757.3421450822734,
+    "access_frequency_per_day": 28.80041579841407,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-005": {
+    "entity_id": "CHR-EDG-005",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-005-0",
+        "fingerprint": "FP-CHR-b194990b",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "6961929e546e035a292bd156db9465701ac70ec0ab8ddeb45230dfbd5553b2fe"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 20090.94006256505,
+    "std_bytes": 10000.0,
+    "mean_duration": 118.2025184486092,
+    "access_frequency_per_day": 21.52871181445823,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-006": {
+    "entity_id": "CHR-EDG-006",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-006-0",
+        "fingerprint": "FP-CHR-52c21221",
+        "os": "FreeRTOS v10",
+        "mac_hash": "409d360250843242168b1625746f78910964fbbf8cd321b0c2b01cfdd045dd1c"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 18624.417520517687,
+    "std_bytes": 10000.0,
+    "mean_duration": 707.9655837314364,
+    "access_frequency_per_day": 48.807389072343085,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-007": {
+    "entity_id": "CHR-EDG-007",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-007-0",
+        "fingerprint": "FP-CHR-764414fd",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "8ae769edde8ede0ba85c6e4a004b6fabfcf56188d32e6dcd83bc9478dd6ac7b8"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 65393.78919788704,
+    "std_bytes": 10000.0,
+    "mean_duration": 1826.800846066836,
+    "access_frequency_per_day": 12.168163415069145,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-008": {
+    "entity_id": "CHR-EDG-008",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Atlanta",
+        "lat": 33.749,
+        "lon": -84.388
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-008-0",
+        "fingerprint": "FP-CHR-445dcc38",
+        "os": "VxWorks 7",
+        "mac_hash": "341c64940d366dfcc28ebd7071299889a01ac9927f9d3e64c1a6423b9f64eeed"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 109112.59562007574,
+    "std_bytes": 10000.0,
+    "mean_duration": 1150.3190400773576,
+    "access_frequency_per_day": 15.24052915801786,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-009": {
+    "entity_id": "CHR-EDG-009",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-009-0",
+        "fingerprint": "FP-CHR-9bdf0377",
+        "os": "FreeRTOS v10",
+        "mac_hash": "a14923c2f920264c0763fcd01f15c7b67c16128db2c08394e17f29e170286046"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 6368.619680775095,
+    "std_bytes": 10000.0,
+    "mean_duration": 2248.4274197698787,
+    "access_frequency_per_day": 38.391313004010364,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-010": {
+    "entity_id": "CHR-EDG-010",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-010-0",
+        "fingerprint": "FP-CHR-e9b5c5cf",
+        "os": "FreeRTOS v10",
+        "mac_hash": "d7665cdafe0490593985fb6217dc8eff687213f98d60593603802b708d03c91e"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 71519.63765384321,
+    "std_bytes": 10000.0,
+    "mean_duration": 1482.9974907944918,
+    "access_frequency_per_day": 28.457915767151334,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-011": {
+    "entity_id": "CHR-EDG-011",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Chennai",
+        "lat": 13.0827,
+        "lon": 80.2707
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-011-0",
+        "fingerprint": "FP-CHR-b495db4e",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "82456fb44ab7706eb77350caeec259dc7f95897c276aa6ced50755d9a5d04d53"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 73694.49833606822,
+    "std_bytes": 10000.0,
+    "mean_duration": 1225.4665167185003,
+    "access_frequency_per_day": 26.619613717414122,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-012": {
+    "entity_id": "CHR-EDG-012",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-012-0",
+        "fingerprint": "FP-CHR-ebff8d15",
+        "os": "VxWorks 7",
+        "mac_hash": "30cbd7556232b17a250741818d1fb54074eff5453e65260378e3654bfaf14ff0"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 36983.941938863354,
+    "std_bytes": 10000.0,
+    "mean_duration": 1004.0655490351692,
+    "access_frequency_per_day": 30.32963566371576,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-013": {
+    "entity_id": "CHR-EDG-013",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-013-0",
+        "fingerprint": "FP-CHR-ef2ae713",
+        "os": "VxWorks 7",
+        "mac_hash": "570210496a39aaa6dabac50dca3dd859c5ce099c46b8265911df12d7dd30de89"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 1287.3886995056864,
+    "std_bytes": 10000.0,
+    "mean_duration": 205.5013833453585,
+    "access_frequency_per_day": 20.686906522676193,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-014": {
+    "entity_id": "CHR-EDG-014",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-014-0",
+        "fingerprint": "FP-CHR-7d5911c6",
+        "os": "FreeRTOS v10",
+        "mac_hash": "a8f1e091ffb8102d9475dbc996418cedd664d2644c6e27ffb9de7a3a486822b9"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 1596.6840646526912,
+    "std_bytes": 10000.0,
+    "mean_duration": 1821.113191669589,
+    "access_frequency_per_day": 27.861895721727777,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-015": {
+    "entity_id": "CHR-EDG-015",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-015-0",
+        "fingerprint": "FP-CHR-5260001e",
+        "os": "FreeRTOS v10",
+        "mac_hash": "eecf67d2749176f46090d6978b1e3b9dc34b9fbb8d4a75b8551ac8ea585a0afa"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 18869.835439754992,
+    "std_bytes": 10000.0,
+    "mean_duration": 1278.786918841542,
+    "access_frequency_per_day": 49.23098525330377,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-016": {
+    "entity_id": "CHR-EDG-016",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Houston",
+        "lat": 29.7604,
+        "lon": -95.3698
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-016-0",
+        "fingerprint": "FP-CHR-bea4ff31",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "517400f80b2c782a69288e92c68a152fdb23aa8c3bcabf85620a60ac9261549d"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 119063.27649229877,
+    "std_bytes": 10000.0,
+    "mean_duration": 516.129881369937,
+    "access_frequency_per_day": 38.209115241000106,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-017": {
+    "entity_id": "CHR-EDG-017",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-017-0",
+        "fingerprint": "FP-CHR-7ecddbaf",
+        "os": "FreeRTOS v10",
+        "mac_hash": "26f05fcffb16e5dba6eab79ed21c82f8cada4f80a9e782d4fd08b32c62d60e93"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 26414.09874413363,
+    "std_bytes": 10000.0,
+    "mean_duration": 2535.74846556945,
+    "access_frequency_per_day": 15.049850792375548,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-018": {
+    "entity_id": "CHR-EDG-018",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Atlanta",
+        "lat": 33.749,
+        "lon": -84.388
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-018-0",
+        "fingerprint": "FP-CHR-74f93d17",
+        "os": "FreeRTOS v10",
+        "mac_hash": "e912b4bf86a4bae41986b4b270b7e868d85480f0dfcaf0b719b17e80dea4ae17"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 12990.2578458697,
+    "std_bytes": 10000.0,
+    "mean_duration": 144.18770139031744,
+    "access_frequency_per_day": 38.8977531028257,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  },
+  "CHR-EDG-019": {
+    "entity_id": "CHR-EDG-019",
+    "entity_type": "device",
+    "department": "Operations",
+    "role": "Edge Sensor",
+    "login_hour_mean": 12.0,
+    "login_hour_std": 7.0,
+    "allowed_locations": [
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      }
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-019-0",
+        "fingerprint": "FP-CHR-43d88870",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "f81dbaa1c8120a8e783089301327f1bc2784378ff84f16b3a79fbfafdef57689"
+      }
+    ],
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "mean_bytes": 17107.015194352854,
+    "std_bytes": 10000.0,
+    "mean_duration": 316.4550453001131,
+    "access_frequency_per_day": 34.93037602087992,
+    "typical_actions": [
+      "read",
+      "write"
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.99,
+    "source_ip_prefix": "10.40.30",
+    "command_namespace": "chr"
+  }
+}

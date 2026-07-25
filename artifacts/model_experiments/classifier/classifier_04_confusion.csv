@@ -1,0 +1,9 @@
+,brute_force,credential_misuse,credential_stuffing,device_spoofing,impossible_travel,lateral_movement,low_and_slow_exfiltration,normal
+brute_force,27,0,1,0,0,0,0,0
+credential_misuse,0,2,0,18,0,0,0,0
+credential_stuffing,1,0,29,0,0,0,0,0
+device_spoofing,0,0,0,13,7,0,0,0
+impossible_travel,0,0,0,0,10,0,0,10
+lateral_movement,0,0,0,1,6,5,0,10
+low_and_slow_exfiltration,0,0,0,0,0,0,22,0
+normal,21,0,4,54,2495,0,0,7184

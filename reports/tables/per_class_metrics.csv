@@ -1,0 +1,9 @@
+category,precision,recall,f1,support
+brute_force,1.0,0.9615384615384616,0.9803921568627451,26
+credential_misuse,1.0,1.0,1.0,20
+credential_stuffing,1.0,1.0,1.0,26
+device_spoofing,0.0,0.0,0.0,20
+impossible_travel,1.0,0.05,0.09523809523809523,20
+lateral_movement,0.0,0.0,0.0,24
+low_and_slow_exfiltration,1.0,1.0,1.0,20
+normal,0.9927618185930784,1.0,0.9963677639046538,8778

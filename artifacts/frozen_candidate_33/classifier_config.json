@@ -1,0 +1,19 @@
+{
+  "candidate": "classifier_01",
+  "family": "random_forest",
+  "n_estimators": 300,
+  "max_depth": null,
+  "min_samples_leaf": 1,
+  "max_features": "sqrt",
+  "class_weight": "balanced_subsample",
+  "macro_f1": 0.7426137692905033,
+  "attack_macro_recall": 0.7941558441558441,
+  "zero_recall_attack_classes": 0,
+  "recall_brute_force": 1.0,
+  "recall_credential_misuse": 0.9,
+  "recall_credential_stuffing": 1.0,
+  "recall_device_spoofing": 0.65,
+  "recall_impossible_travel": 0.6,
+  "recall_lateral_movement": 0.4090909090909091,
+  "recall_low_and_slow_exfiltration": 1.0
+}

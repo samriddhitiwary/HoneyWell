@@ -1,0 +1,11 @@
+check,chronological_unique,holdout_unique,overlap_count,acceptable_overlap,passed,notes
+entity_id_overlap,56,56,0,0,True,
+campaign_id_overlap,237,79,0,0,True,
+device_id_overlap,132,91,0,0,True,
+device_fingerprint_overlap,281,139,0,0,True,
+source_ip_overlap,994,785,0,0,True,
+resource_overlap,24,25,0,0,True,Exact resource identifiers; semantic resource types are evaluated separately.
+command_sequence_overlap,48,48,0,0,True,
+resource_type_semantic_overlap,11,11,11,11,True,Expected enterprise schema overlap; identifiers remain disjoint.
+strict_time_train_before_val,,,0,0,True,2026-07-07T23:59:28.205238 < 2026-07-08T00:01:07.720711
+strict_time_val_before_test,,,0,0,True,2026-07-14T23:59:25.133299 < 2026-07-15T00:01:12.659968

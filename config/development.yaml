@@ -1,0 +1,17 @@
+# Development settings for quick iterations and testing
+environment: development
+
+data_generation:
+  num_users: 30
+  num_service_accounts: 6
+  num_edge_devices: 20
+  num_resources: 10
+  duration_days: 5
+  target_events: 5000
+  anomaly_rate: 0.03
+  fast_mode: true
+
+models:
+  gru:
+    epochs: 1
+    batch_size: 32

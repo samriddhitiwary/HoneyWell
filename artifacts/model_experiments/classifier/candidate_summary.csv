@@ -1,0 +1,5 @@
+candidate,family,n_estimators,max_depth,min_samples_leaf,max_features,class_weight,macro_f1,attack_macro_recall,zero_recall_attack_classes,recall_brute_force,recall_credential_misuse,recall_credential_stuffing,recall_device_spoofing,recall_impossible_travel,recall_lateral_movement,recall_low_and_slow_exfiltration
+classifier_01,random_forest,300,,1,sqrt,balanced_subsample,0.7426137692905033,0.7941558441558441,0,1.0,0.9,1.0,0.65,0.6,0.4090909090909091,1.0
+classifier_03,random_forest,400,,2,0.7,balanced,0.6824129533385033,0.7025974025974026,0,1.0,0.85,1.0,0.65,0.1,0.3181818181818182,1.0
+classifier_04,extra_trees,400,,1,0.7,balanced,0.5324963017501547,0.6297464440321583,0,0.9642857142857143,0.1,0.9666666666666667,0.65,0.5,0.22727272727272727,1.0
+classifier_02,random_forest,400,18.0,1,0.7,balanced_subsample,0.5038729000136826,0.4954545454545454,2,1.0,0.0,1.0,0.65,0.0,0.09090909090909091,0.7272727272727273
