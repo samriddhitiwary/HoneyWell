@@ -1,0 +1,337 @@
+{
+  "candidate": 33,
+  "evaluation_population": "HLD",
+  "evaluation_type": "single untouched independent evaluation",
+  "hld_based_tuning_performed": false,
+  "binary_detection": {
+    "support": 8934,
+    "positive_support": 156,
+    "precision": 0.685,
+    "recall": 0.8782051282051282,
+    "f1": 0.7696629213483147,
+    "fpr": 0.007177033492822967,
+    "false_negative_rate": 0.12179487179487179,
+    "accuracy": 0.9908215804790688,
+    "balanced_accuracy": 0.9355140473561526,
+    "mcc": 0.7712064605123641,
+    "tp": 137,
+    "fp": 63,
+    "tn": 8715,
+    "fn": 19,
+    "alerts_per_10000": 223.8638907544213,
+    "pr_auc": 0.8362180687520536,
+    "roc_auc": 0.97051778630726
+  },
+  "analyst_budget": [
+    {
+      "budget_fraction": 0.005,
+      "budget_percent": 0.5,
+      "alerts": 45,
+      "true_positives": 44,
+      "false_positives": 1,
+      "precision": 0.9777777777777777,
+      "recall": 0.28205128205128205
+    },
+    {
+      "budget_fraction": 0.01,
+      "budget_percent": 1.0,
+      "alerts": 90,
+      "true_positives": 86,
+      "false_positives": 4,
+      "precision": 0.9555555555555556,
+      "recall": 0.5512820512820513
+    },
+    {
+      "budget_fraction": 0.02,
+      "budget_percent": 2.0,
+      "alerts": 179,
+      "true_positives": 132,
+      "false_positives": 47,
+      "precision": 0.7374301675977654,
+      "recall": 0.8461538461538461
+    }
+  ],
+  "campaign_metrics": {
+    "campaign_precision": 0.6546762589928058,
+    "campaign_recall": 0.8266666666666667,
+    "malicious_campaigns_total": 75,
+    "malicious_campaigns_surfaced": 62,
+    "raw_alert_count": 200,
+    "correlated_alert_group_count": 139,
+    "duplicate_alert_reduction_count": 61,
+    "duplicate_alert_reduction": 0.305,
+    "campaign_precision_definition": "Predicted correlation groups containing at least one malicious event divided by all predicted correlation groups."
+  },
+  "attack_category_metrics": [
+    {
+      "category": "brute_force",
+      "support": 26,
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.9600000000000001,
+      "tp": 24,
+      "fp": 0,
+      "tn": 8908,
+      "fn": 2,
+      "binary_detection_tp": 25,
+      "binary_detection_fn": 1,
+      "binary_detection_recall": 0.9615384615384616
+    },
+    {
+      "category": "credential_misuse",
+      "support": 20,
+      "precision": 1.0,
+      "recall": 0.85,
+      "f1": 0.9189189189189189,
+      "tp": 17,
+      "fp": 0,
+      "tn": 8914,
+      "fn": 3,
+      "binary_detection_tp": 20,
+      "binary_detection_fn": 0,
+      "binary_detection_recall": 1.0
+    },
+    {
+      "category": "credential_stuffing",
+      "support": 26,
+      "precision": 0.9629629629629629,
+      "recall": 1.0,
+      "f1": 0.9811320754716981,
+      "tp": 26,
+      "fp": 1,
+      "tn": 8907,
+      "fn": 0,
+      "binary_detection_tp": 26,
+      "binary_detection_fn": 0,
+      "binary_detection_recall": 1.0
+    },
+    {
+      "category": "device_spoofing",
+      "support": 20,
+      "precision": 0.5263157894736842,
+      "recall": 1.0,
+      "f1": 0.6896551724137931,
+      "tp": 20,
+      "fp": 18,
+      "tn": 8896,
+      "fn": 0,
+      "binary_detection_tp": 20,
+      "binary_detection_fn": 0,
+      "binary_detection_recall": 1.0
+    },
+    {
+      "category": "impossible_travel",
+      "support": 20,
+      "precision": 0.10416666666666667,
+      "recall": 0.25,
+      "f1": 0.14705882352941177,
+      "tp": 5,
+      "fp": 43,
+      "tn": 8871,
+      "fn": 15,
+      "binary_detection_tp": 7,
+      "binary_detection_fn": 13,
+      "binary_detection_recall": 0.35
+    },
+    {
+      "category": "lateral_movement",
+      "support": 24,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "tp": 6,
+      "fp": 0,
+      "tn": 8910,
+      "fn": 18,
+      "binary_detection_tp": 19,
+      "binary_detection_fn": 5,
+      "binary_detection_recall": 0.7916666666666666
+    },
+    {
+      "category": "low_and_slow_exfiltration",
+      "support": 20,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561,
+      "tp": 20,
+      "fp": 1,
+      "tn": 8913,
+      "fn": 0,
+      "binary_detection_tp": 20,
+      "binary_detection_fn": 0,
+      "binary_detection_recall": 1.0
+    }
+  ],
+  "profile_stage_and_source_metrics": [
+    {
+      "dimension": "profile_stage",
+      "group": "new",
+      "support": 8934,
+      "positive_support": 156,
+      "precision": 0.685,
+      "recall": 0.8782051282051282,
+      "f1": 0.7696629213483147,
+      "fpr": 0.007177033492822967,
+      "tp": 137,
+      "fp": 63,
+      "tn": 8715,
+      "fn": 19
+    },
+    {
+      "dimension": "profile_stage",
+      "group": "probationary",
+      "support": 0,
+      "positive_support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": null,
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0
+    },
+    {
+      "dimension": "profile_stage",
+      "group": "established",
+      "support": 0,
+      "positive_support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": null,
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0
+    },
+    {
+      "dimension": "profile_source",
+      "group": "entity",
+      "support": 0,
+      "positive_support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": null,
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0
+    },
+    {
+      "dimension": "profile_source",
+      "group": "peer",
+      "support": 8833,
+      "positive_support": 128,
+      "precision": 0.6440677966101694,
+      "recall": 0.890625,
+      "f1": 0.7475409836065573,
+      "fpr": 0.007237219988512349,
+      "tp": 114,
+      "fp": 63,
+      "tn": 8642,
+      "fn": 14
+    },
+    {
+      "dimension": "profile_source",
+      "group": "global",
+      "support": 101,
+      "positive_support": 28,
+      "precision": 1.0,
+      "recall": 0.8214285714285714,
+      "f1": 0.9019607843137255,
+      "fpr": 0.0,
+      "tp": 23,
+      "fp": 0,
+      "tn": 73,
+      "fn": 5
+    }
+  ],
+  "unknown_routing": {
+    "unknown_support": 0,
+    "unknown_precision": 0.0,
+    "unknown_recall": 0.0,
+    "unknown_f1": 0.0,
+    "false_unknown_rate_on_normal_events": 0.001367053998632946,
+    "known_attacks_routed_unknown": 7,
+    "known_attack_routed_unknown_rate": 0.04487179487179487,
+    "tp": 0,
+    "fp": 19,
+    "tn": 8915,
+    "fn": 0,
+    "held_out_structural_variant": {
+      "support": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "binary_detection_recall": 0.0,
+      "categories": []
+    },
+    "routing_definition": "A binary alert whose frozen calibrated classifier predicts normal is routed as suspicious_unknown; no HLD-derived routing threshold is used."
+  },
+  "comparison": [
+    {
+      "metric": "precision",
+      "VLD": 0.75,
+      "CLD": 0.9215686274509803,
+      "HLD": 0.685,
+      "HLD_vs_VLD": -0.06499999999999995
+    },
+    {
+      "metric": "recall",
+      "VLD": 0.9074074074074074,
+      "CLD": 0.9096774193548387,
+      "HLD": 0.8782051282051282,
+      "HLD_vs_VLD": -0.029202279202279247
+    },
+    {
+      "metric": "f1",
+      "VLD": 0.8212290502793296,
+      "CLD": 0.9155844155844156,
+      "HLD": 0.7696629213483147,
+      "HLD_vs_VLD": -0.051566128931014865
+    },
+    {
+      "metric": "pr_auc",
+      "VLD": 0.8741069404758617,
+      "CLD": 0.9402826177983401,
+      "HLD": 0.8362180687520536,
+      "HLD_vs_VLD": -0.03788887172380806
+    },
+    {
+      "metric": "roc_auc",
+      "VLD": 0.9879535373318252,
+      "CLD": 0.9954609509083032,
+      "HLD": 0.97051778630726,
+      "HLD_vs_VLD": -0.017435751024565183
+    },
+    {
+      "metric": "fpr",
+      "VLD": 0.005021520803443328,
+      "CLD": 0.002039775624681285,
+      "HLD": 0.007177033492822967,
+      "HLD_vs_VLD": 0.0021555126893796385
+    },
+    {
+      "metric": "campaign_recall",
+      "VLD": 0.88,
+      "CLD": 0.92,
+      "HLD": 0.8266666666666667,
+      "HLD_vs_VLD": -0.053333333333333344
+    },
+    {
+      "metric": "top1_recall",
+      "VLD": 0.5987654320987654,
+      "CLD": 0.3935483870967742,
+      "HLD": 0.5512820512820513,
+      "HLD_vs_VLD": -0.047483380816714105
+    }
+  ],
+  "generalization_classification": "moderate degradation",
+  "classification_rules": {
+    "strong_generalization": "HLD F1 >= 0.80 and no major class recall below 50%.",
+    "moderate_degradation": "HLD F1 between 0.70 and 0.80 or one major class below 50%.",
+    "severe_degradation": "HLD F1 below 0.70, FPR above 2%, or any major class at zero recall."
+  }
+}

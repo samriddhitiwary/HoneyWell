@@ -1,0 +1,794 @@
+{
+  "device": {
+    "entity_id": "GLOBAL-device",
+    "entity_type": "device",
+    "role": "Edge Sensor",
+    "department": "Operations",
+    "observation_count": 4169,
+    "login_hour_mean": 12.111153753897815,
+    "login_hour_std": 6.9809645388398875,
+    "mean_bytes": 38732.49045911323,
+    "std_bytes": 37104.28568654982,
+    "mean_duration": 1226.2707424139867,
+    "access_frequency_per_day": 595.9127699096941,
+    "allowed_auth_methods": [
+      "cert"
+    ],
+    "allowed_protocols": [
+      "CoAP",
+      "MQTT",
+      "Modbus"
+    ],
+    "typical_actions": [
+      "login",
+      "read",
+      "write"
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-EDG-001-0",
+        "fingerprint": "FP-CHR-45b1ed25",
+        "os": "VxWorks 7",
+        "mac_hash": "f1533ae8670acc5cb321bf214dd8eb85b04d337677fc97031fd5a423706c5c56"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-000-0",
+        "fingerprint": "FP-CHR-4ebfa5c3",
+        "os": "VxWorks 7",
+        "mac_hash": "cae9b4a72a79ea680f44704f1247ea4e246998e8d39e198b44007d5ae88da719"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-019-0",
+        "fingerprint": "FP-CHR-43d88870",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "f81dbaa1c8120a8e783089301327f1bc2784378ff84f16b3a79fbfafdef57689"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-016-0",
+        "fingerprint": "FP-CHR-bea4ff31",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "517400f80b2c782a69288e92c68a152fdb23aa8c3bcabf85620a60ac9261549d"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-017-0",
+        "fingerprint": "FP-CHR-7ecddbaf",
+        "os": "FreeRTOS v10",
+        "mac_hash": "26f05fcffb16e5dba6eab79ed21c82f8cada4f80a9e782d4fd08b32c62d60e93"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-006-0",
+        "fingerprint": "FP-CHR-52c21221",
+        "os": "FreeRTOS v10",
+        "mac_hash": "409d360250843242168b1625746f78910964fbbf8cd321b0c2b01cfdd045dd1c"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-009-0",
+        "fingerprint": "FP-CHR-9bdf0377",
+        "os": "FreeRTOS v10",
+        "mac_hash": "a14923c2f920264c0763fcd01f15c7b67c16128db2c08394e17f29e170286046"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-004-0",
+        "fingerprint": "FP-CHR-7de1bdfe",
+        "os": "FreeRTOS v10",
+        "mac_hash": "d0725b5ca28140446f96288295d82980ff37d19c2e76128b473544f9ea83bf00"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-014-0",
+        "fingerprint": "FP-CHR-7d5911c6",
+        "os": "FreeRTOS v10",
+        "mac_hash": "a8f1e091ffb8102d9475dbc996418cedd664d2644c6e27ffb9de7a3a486822b9"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-007-0",
+        "fingerprint": "FP-CHR-764414fd",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "8ae769edde8ede0ba85c6e4a004b6fabfcf56188d32e6dcd83bc9478dd6ac7b8"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-013-0",
+        "fingerprint": "FP-CHR-ef2ae713",
+        "os": "VxWorks 7",
+        "mac_hash": "570210496a39aaa6dabac50dca3dd859c5ce099c46b8265911df12d7dd30de89"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-003-0",
+        "fingerprint": "FP-CHR-c19ad58c",
+        "os": "FreeRTOS v10",
+        "mac_hash": "c35b1c8c0a4c9f7f9384ec2b44feacaed248a9a7ac1aa554c3c75611ffe3fa49"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-011-0",
+        "fingerprint": "FP-CHR-b495db4e",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "82456fb44ab7706eb77350caeec259dc7f95897c276aa6ced50755d9a5d04d53"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-012-0",
+        "fingerprint": "FP-CHR-ebff8d15",
+        "os": "VxWorks 7",
+        "mac_hash": "30cbd7556232b17a250741818d1fb54074eff5453e65260378e3654bfaf14ff0"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-008-0",
+        "fingerprint": "FP-CHR-445dcc38",
+        "os": "VxWorks 7",
+        "mac_hash": "341c64940d366dfcc28ebd7071299889a01ac9927f9d3e64c1a6423b9f64eeed"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-010-0",
+        "fingerprint": "FP-CHR-e9b5c5cf",
+        "os": "FreeRTOS v10",
+        "mac_hash": "d7665cdafe0490593985fb6217dc8eff687213f98d60593603802b708d03c91e"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-015-0",
+        "fingerprint": "FP-CHR-5260001e",
+        "os": "FreeRTOS v10",
+        "mac_hash": "eecf67d2749176f46090d6978b1e3b9dc34b9fbb8d4a75b8551ac8ea585a0afa"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-005-0",
+        "fingerprint": "FP-CHR-b194990b",
+        "os": "Embedded Linux 5.15",
+        "mac_hash": "6961929e546e035a292bd156db9465701ac70ec0ab8ddeb45230dfbd5553b2fe"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-018-0",
+        "fingerprint": "FP-CHR-74f93d17",
+        "os": "FreeRTOS v10",
+        "mac_hash": "e912b4bf86a4bae41986b4b270b7e868d85480f0dfcaf0b719b17e80dea4ae17"
+      },
+      {
+        "device_id": "CHR-DEV-EDG-002-0",
+        "fingerprint": "FP-CHR-40181c6e",
+        "os": "FreeRTOS v10",
+        "mac_hash": "9a8cfa3c5283aac7bc0a6a5d6e996e3ee3b137fc0a3450fc9918ee461497d658"
+      }
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      }
+    ],
+    "allowed_locations": [
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      },
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      },
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      },
+      {
+        "country": "United States",
+        "city": "Houston",
+        "lat": 29.7604,
+        "lon": -95.3698
+      },
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      },
+      {
+        "country": "India",
+        "city": "Chennai",
+        "lat": 13.0827,
+        "lon": 80.2707
+      },
+      {
+        "country": "United States",
+        "city": "Atlanta",
+        "lat": 33.749,
+        "lon": -84.388
+      }
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "profile_source": "observed_global"
+  },
+  "service_account": {
+    "entity_id": "GLOBAL-service_account",
+    "entity_type": "service_account",
+    "role": "Automation Pipeline",
+    "department": "IT",
+    "observation_count": 4785,
+    "login_hour_mean": 12.111731104144896,
+    "login_hour_std": 6.899256179350812,
+    "mean_bytes": 869206.1520063009,
+    "std_bytes": 705565.9734239797,
+    "mean_duration": 60.02512372082195,
+    "access_frequency_per_day": 683.8540123614246,
+    "allowed_auth_methods": [
+      "cert",
+      "ssh_key"
+    ],
+    "allowed_protocols": [
+      "HTTPS",
+      "SSH"
+    ],
+    "typical_actions": [
+      "execute",
+      "login",
+      "read",
+      "write"
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-SVC-001-0",
+        "fingerprint": "FP-CHR-7de31a51",
+        "os": "RHEL 9",
+        "mac_hash": "6694c34310ba58e3d2762bdc1d34d08e7a4c75d4dc99e04cf0e98b3b40a26c60"
+      },
+      {
+        "device_id": "CHR-DEV-SVC-000-0",
+        "fingerprint": "FP-CHR-48ca7651",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "92f5df7b0323d342df6a8f931a432f0a7daa39f0c0b6fce2de53790aa34b6cf6"
+      },
+      {
+        "device_id": "CHR-DEV-SVC-005-0",
+        "fingerprint": "FP-CHR-ec856f37",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "3bc1a987aff8754d1238d630743b65a2dc0f2fcfb3f6fe0d48603b32b4fb0eb9"
+      },
+      {
+        "device_id": "CHR-DEV-SVC-002-0",
+        "fingerprint": "FP-CHR-989bc4da",
+        "os": "Windows Server 2022",
+        "mac_hash": "9b37a22b6a8a616fc3b290d08edddfcd1e52d7703f897142fe716b1415ce6a66"
+      },
+      {
+        "device_id": "CHR-DEV-SVC-003-0",
+        "fingerprint": "FP-CHR-0f6b40d0",
+        "os": "Windows Server 2022",
+        "mac_hash": "9efba58b9191b3634e2d66456dc7cac7fd72b05096a9954fdc33e1f94c1f55ab"
+      },
+      {
+        "device_id": "CHR-DEV-SVC-004-0",
+        "fingerprint": "FP-CHR-00af5b3a",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "2812859a1337739e8d4f5d272c7f0b793d67cde92834e4c014c8b3b4a911d192"
+      }
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      }
+    ],
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      },
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      },
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      },
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      }
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "profile_source": "observed_global"
+  },
+  "user": {
+    "entity_id": "GLOBAL-user",
+    "entity_type": "user",
+    "role": "IT Specialist",
+    "department": "IT",
+    "observation_count": 472,
+    "login_hour_mean": 11.64117231638418,
+    "login_hour_std": 3.107793456768068,
+    "mean_bytes": 81261.7518221771,
+    "std_bytes": 92611.07764650366,
+    "mean_duration": 4412.974665041088,
+    "access_frequency_per_day": 70.67696383994677,
+    "allowed_auth_methods": [
+      "password_mfa",
+      "saml_sso"
+    ],
+    "allowed_protocols": [
+      "HTTPS"
+    ],
+    "typical_actions": [
+      "login",
+      "logout",
+      "read",
+      "write"
+    ],
+    "trusted_devices": [
+      {
+        "device_id": "CHR-DEV-USR-015-0",
+        "fingerprint": "FP-CHR-ee49f329",
+        "os": "macOS Sonoma",
+        "mac_hash": "c84a7b28550a1b46ecab3301bc8f7d292dea94930658663a698c206fe1a47e10"
+      },
+      {
+        "device_id": "CHR-DEV-USR-002-0",
+        "fingerprint": "FP-CHR-ece66fa2",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "fd5166e6451b4cf36123fdf77656af7229d4beef3eabedcbbaa80dd488bd6407"
+      },
+      {
+        "device_id": "CHR-DEV-USR-006-0",
+        "fingerprint": "FP-CHR-c1590f53",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "8a0f4efbedcd465e36386821f6e07cc06c52c49f9b49bd26df57c59a8715a103"
+      },
+      {
+        "device_id": "CHR-DEV-USR-024-0",
+        "fingerprint": "FP-CHR-f3b1025b",
+        "os": "macOS Sonoma",
+        "mac_hash": "fff9f5850d557b618a175dfebfc00dc804f64d867866076514f7ce8dd5bcb8d0"
+      },
+      {
+        "device_id": "CHR-DEV-USR-007-0",
+        "fingerprint": "FP-CHR-114125c6",
+        "os": "Windows 11",
+        "mac_hash": "3a9bedd40f1259e0a18ff6b6b535106e122c9a5601d7425638602ab696a402f2"
+      },
+      {
+        "device_id": "CHR-DEV-USR-018-0",
+        "fingerprint": "FP-CHR-aab97e49",
+        "os": "macOS Sonoma",
+        "mac_hash": "4f2d479681d2c7de4ce1eb90e6697833b841d0a01fe771d6d9178793a9d3c2e6"
+      },
+      {
+        "device_id": "CHR-DEV-USR-008-1",
+        "fingerprint": "FP-CHR-310c0c00",
+        "os": "Windows 11",
+        "mac_hash": "3fa7f1041bf90e27dc96925eccf3a17156dc8907ba6c34ab6712303a0f844fef"
+      },
+      {
+        "device_id": "CHR-DEV-USR-009-0",
+        "fingerprint": "FP-CHR-2a25a888",
+        "os": "macOS Sonoma",
+        "mac_hash": "0f02bad0e7067ef466aa9385dd59ba7136b824817b3a4e3e7c52fa17680ac07a"
+      },
+      {
+        "device_id": "CHR-DEV-USR-003-1",
+        "fingerprint": "FP-CHR-2369b584",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "ff5e9ff0ff50bde4382567b85cabcc97663f1c97956269f0e5d7b8756dadd6c7"
+      },
+      {
+        "device_id": "CHR-DEV-USR-003-0",
+        "fingerprint": "FP-CHR-bf3c4c06",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "434308bc89fa6a688fb5d27bbeb799193f22faf823bed01d43cf2fde24933b83"
+      },
+      {
+        "device_id": "CHR-DEV-USR-011-0",
+        "fingerprint": "FP-CHR-ef48e8d5",
+        "os": "macOS Sonoma",
+        "mac_hash": "50fd9d3f85d5169590b2b633956b8c0ca8499b926b5252e314fcdd549e8fc965"
+      },
+      {
+        "device_id": "CHR-DEV-USR-021-1",
+        "fingerprint": "FP-CHR-8573e793",
+        "os": "macOS Sonoma",
+        "mac_hash": "c715b2b9c40c5d9146fde062a33dc7afd701410d3f4b1a70c074718e425a609f"
+      },
+      {
+        "device_id": "CHR-DEV-USR-006-1",
+        "fingerprint": "FP-CHR-5f987c71",
+        "os": "macOS Sonoma",
+        "mac_hash": "a65e688eabf3ad39fec21bbe66245bfa4fcca39ab683d2e6337ea2dfb09b2a5c"
+      },
+      {
+        "device_id": "CHR-DEV-USR-012-0",
+        "fingerprint": "FP-CHR-286218b8",
+        "os": "macOS Sonoma",
+        "mac_hash": "48f4ef125e9953d23e896c64e117dac3119c4ea3e18050815958a499eeea163e"
+      },
+      {
+        "device_id": "CHR-DEV-USR-008-0",
+        "fingerprint": "FP-CHR-a56c0941",
+        "os": "Windows 11",
+        "mac_hash": "fbf24050a748dbcfac619e630dde29a6baa4b71add2467ac778eedb3693dffbc"
+      },
+      {
+        "device_id": "CHR-DEV-USR-023-1",
+        "fingerprint": "FP-CHR-88bc539c",
+        "os": "Windows 11",
+        "mac_hash": "9f4c3b79fb10987f20ac3703eb67146a77a6e17cd72b61082a405f12b963f37f"
+      },
+      {
+        "device_id": "CHR-DEV-USR-020-0",
+        "fingerprint": "FP-CHR-1b494e15",
+        "os": "macOS Sonoma",
+        "mac_hash": "e2add909c521bf2ddc45d539c03f3538e4855aa1016b6287b00805cca7f36ae9"
+      },
+      {
+        "device_id": "CHR-DEV-USR-025-0",
+        "fingerprint": "FP-CHR-f54ad0a2",
+        "os": "macOS Sonoma",
+        "mac_hash": "e87466d7ad66a1bd93676a024fdc6e1bedcb8cb60692dc639424aed51bac5c15"
+      },
+      {
+        "device_id": "CHR-DEV-USR-017-0",
+        "fingerprint": "FP-CHR-fbf6e16f",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "9b3080d56fb78271504d281fc9535b63ba81edd9587ef3446f3f920c98b8e4cc"
+      },
+      {
+        "device_id": "CHR-DEV-USR-000-0",
+        "fingerprint": "FP-CHR-47378190",
+        "os": "Windows 11",
+        "mac_hash": "96da1dac72ff5d2a386ecbe06b65a6a48b8148f6b38a088ca65ed389b74d0fb1"
+      },
+      {
+        "device_id": "CHR-DEV-USR-019-0",
+        "fingerprint": "FP-CHR-17e8392a",
+        "os": "Windows 11",
+        "mac_hash": "55cee5db9e87e04ca2086977a9f2533683f4a9a948a639d015b52908a8aa7158"
+      },
+      {
+        "device_id": "CHR-DEV-USR-016-1",
+        "fingerprint": "FP-CHR-3170f437",
+        "os": "macOS Sonoma",
+        "mac_hash": "a8f7ef5a060edf5b391184973a43b2badf0f06cbcb9bc326d20eac174e20fd1a"
+      },
+      {
+        "device_id": "CHR-DEV-USR-004-0",
+        "fingerprint": "FP-CHR-8da0365b",
+        "os": "Windows 11",
+        "mac_hash": "f89897b9405cacec877409a977d21e02ff01cf99988c24c961b1cd2262801c45"
+      },
+      {
+        "device_id": "CHR-DEV-USR-018-1",
+        "fingerprint": "FP-CHR-aa38d0a1",
+        "os": "macOS Sonoma",
+        "mac_hash": "6ba25efe311c6eb62095eef68dedf9fb4bb00f20b27c40266703b6365380b904"
+      },
+      {
+        "device_id": "CHR-DEV-USR-027-1",
+        "fingerprint": "FP-CHR-cc3ebdde",
+        "os": "macOS Sonoma",
+        "mac_hash": "5ad5cf06364d7c877cd0129d2e8d0e87533420e6d9d80b8d7e8adee70758e201"
+      },
+      {
+        "device_id": "CHR-DEV-USR-027-0",
+        "fingerprint": "FP-CHR-6105716b",
+        "os": "macOS Sonoma",
+        "mac_hash": "ab0e664e9c3eb2d591e1aa9676f72255c01f36bf3e6dd58b7367c28de1b294de"
+      },
+      {
+        "device_id": "CHR-DEV-USR-005-0",
+        "fingerprint": "FP-CHR-295b4715",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "c333e8615fb8d16c2720797d32ebd6899be578c781f631d4a39231a7d777a477"
+      },
+      {
+        "device_id": "CHR-DEV-USR-026-0",
+        "fingerprint": "FP-CHR-033d2bce",
+        "os": "macOS Sonoma",
+        "mac_hash": "575aed2ca5c5650c8186a57611a726095eddbbbfa95976636daa2e688861fe18"
+      },
+      {
+        "device_id": "CHR-DEV-USR-026-1",
+        "fingerprint": "FP-CHR-d4262982",
+        "os": "macOS Sonoma",
+        "mac_hash": "e43e4288a2b5b4985cb85aedf5f62c976efb63b11b0498637d7ddbedd284476c"
+      },
+      {
+        "device_id": "CHR-DEV-USR-016-0",
+        "fingerprint": "FP-CHR-75d66ed4",
+        "os": "macOS Sonoma",
+        "mac_hash": "eb1fa9f2d10bd1d03317347038f16a81787f2425dbccc47709e9db0adf465290"
+      },
+      {
+        "device_id": "CHR-DEV-USR-001-0",
+        "fingerprint": "FP-CHR-93cd59bf",
+        "os": "Windows 11",
+        "mac_hash": "5c941cf0dc98d2c1e2acf72f9e574f7aa0ee89aed453dd324b0dbb418d5288f1"
+      },
+      {
+        "device_id": "CHR-DEV-USR-025-1",
+        "fingerprint": "FP-CHR-a092f52a",
+        "os": "Windows 11",
+        "mac_hash": "d4a057a7b0cc1b3b9793b9b41374814632c5bd89b70b3420f1043785658b2523"
+      },
+      {
+        "device_id": "CHR-DEV-USR-014-0",
+        "fingerprint": "FP-CHR-26286bfb",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "e767dceab0e6a969e21342b0f1eedba313432e611ca3c4480279b6a68f9797b0"
+      },
+      {
+        "device_id": "CHR-DEV-USR-023-0",
+        "fingerprint": "FP-CHR-addc3e13",
+        "os": "macOS Sonoma",
+        "mac_hash": "ab3b4d37560c95ee638c254c076e2bba7c5308bf6f92f25e45df16b6382c043f"
+      },
+      {
+        "device_id": "CHR-DEV-USR-005-1",
+        "fingerprint": "FP-CHR-7d154385",
+        "os": "Windows 11",
+        "mac_hash": "52fbe43b99546eb400257ad1eb2263dd87c5421eec24a3c5c754108ff4188f3f"
+      },
+      {
+        "device_id": "CHR-DEV-USR-014-1",
+        "fingerprint": "FP-CHR-0ab54bde",
+        "os": "macOS Sonoma",
+        "mac_hash": "20a045026e06809725e979778d7248e2951f58d05e84f058d5a804eb093923de"
+      },
+      {
+        "device_id": "CHR-DEV-USR-022-0",
+        "fingerprint": "FP-CHR-b1a6b1f1",
+        "os": "Windows 11",
+        "mac_hash": "620e99d33b33f3d8269cd696236c7b8714a0bccb8a476a87e49d681d51d87c64"
+      },
+      {
+        "device_id": "CHR-DEV-USR-013-1",
+        "fingerprint": "FP-CHR-57c700aa",
+        "os": "Windows 11",
+        "mac_hash": "b7b56ea735ebd32d9ad620ab48212ddb45b89cd927cb6f2a8da01097be0f051b"
+      },
+      {
+        "device_id": "CHR-DEV-USR-024-1",
+        "fingerprint": "FP-CHR-07f194f9",
+        "os": "Windows 11",
+        "mac_hash": "c1156d6d0a4e5b70a6d964a3f510ab53c7fee39f1190f938a66fd7f739669fa7"
+      },
+      {
+        "device_id": "CHR-DEV-USR-021-0",
+        "fingerprint": "FP-CHR-79844388",
+        "os": "macOS Sonoma",
+        "mac_hash": "dc8aee30be6033f728be9288e5af6e39722764e68c41561be827a1b9d4a02e53"
+      },
+      {
+        "device_id": "CHR-DEV-USR-022-1",
+        "fingerprint": "FP-CHR-6a702e2f",
+        "os": "Windows 11",
+        "mac_hash": "7746d0ba8ae8905b54b4a48268586eba6a34c85410714d5136c59dacb4d7e28e"
+      },
+      {
+        "device_id": "CHR-DEV-USR-013-0",
+        "fingerprint": "FP-CHR-e3c43657",
+        "os": "Windows 11",
+        "mac_hash": "1d8cbbac43b409ef2260e70fe0ccedc5f05db76e1a84a51aa9d3d7c7ee87905e"
+      },
+      {
+        "device_id": "CHR-DEV-USR-028-0",
+        "fingerprint": "FP-CHR-5e781fd7",
+        "os": "macOS Sonoma",
+        "mac_hash": "94e0d3baa9f948b24e6384bb3e493f43b118f68d6786d50638ba8abc4b5305e5"
+      },
+      {
+        "device_id": "CHR-DEV-USR-010-1",
+        "fingerprint": "FP-CHR-0f9aea4b",
+        "os": "Ubuntu 22.04",
+        "mac_hash": "8acd4e10bc594585944528c00ef8c2d6f7fd564637bb3eec4bf50b52309d258c"
+      },
+      {
+        "device_id": "CHR-DEV-USR-029-0",
+        "fingerprint": "FP-CHR-98c7472a",
+        "os": "macOS Sonoma",
+        "mac_hash": "864e9a13c29cfc0cfa02eaec96ef2ad6b97e670346c8adfe7bf47042bd1531c8"
+      }
+    ],
+    "allowed_resources": [
+      {
+        "name": "chr-aws-s3-backup-bucket-011",
+        "type": "cloud_storage",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-database-dev-014",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-confluence-wiki-008",
+        "type": "documentation",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-hr-portal-backend-015",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-jira-board-007",
+        "type": "project_management",
+        "sensitivity": 1
+      },
+      {
+        "name": "chr-jenkins-build-server-006",
+        "type": "ci_cd",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-database-dev-002",
+        "type": "database",
+        "sensitivity": 2
+      },
+      {
+        "name": "chr-payroll-system-000",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-hr-portal-backend-003",
+        "type": "web_application",
+        "sensitivity": 3
+      },
+      {
+        "name": "chr-ot-edge-gateway-01-005",
+        "type": "edge_device",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-013",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-database-prod-customer-010",
+        "type": "database",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-payroll-system-012",
+        "type": "finance",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-git-repo-main-009",
+        "type": "source_control",
+        "sensitivity": 4
+      },
+      {
+        "name": "chr-ot-scada-hmi-001",
+        "type": "industrial_control",
+        "sensitivity": 5
+      },
+      {
+        "name": "chr-active-directory-controller-004",
+        "type": "directory_service",
+        "sensitivity": 5
+      }
+    ],
+    "allowed_locations": [
+      {
+        "country": "India",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lon": 72.8777
+      },
+      {
+        "country": "India",
+        "city": "Chennai",
+        "lat": 13.0827,
+        "lon": 80.2707
+      },
+      {
+        "country": "Germany",
+        "city": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      },
+      {
+        "country": "India",
+        "city": "Bengaluru",
+        "lat": 12.9716,
+        "lon": 77.5946
+      },
+      {
+        "country": "United States",
+        "city": "Atlanta",
+        "lat": 33.749,
+        "lon": -84.388
+      },
+      {
+        "country": "United States",
+        "city": "Houston",
+        "lat": 29.7604,
+        "lon": -95.3698
+      },
+      {
+        "country": "Singapore",
+        "city": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      {
+        "country": "United States",
+        "city": "Phoenix",
+        "lat": 33.4484,
+        "lon": -112.074
+      }
+    ],
+    "profile_maturity": "established",
+    "profile_confidence": 0.95,
+    "profile_source": "observed_global"
+  }
+}

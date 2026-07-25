@@ -1,0 +1,2 @@
+campaign_precision,campaign_recall,malicious_campaigns,malicious_campaigns_surfaced,alert_correlation_keys,duplicate_alert_reduction
+0.6211180124223602,0.7916666666666666,96,76,161,0.4370629370629371

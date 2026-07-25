@@ -264,3 +264,220 @@ PDF  eb383588e97ea478c493943f806bea14c855cbb41e70025541187bfa57ec2d00
 
 The eight-page Word rendering was exported through Microsoft Word and visually
 inspected page by page. The DOCX package integrity check passed.
+
+## Candidate 33 — single independent HLD evaluation
+
+Date: 2026-07-25
+
+Boundary:
+
+- Candidate 33 remained frozen.
+- HLD was scored exactly once.
+- Predictions were saved before any HLD label value was read.
+- No HLD-based tuning, thresholding, weighting, calibration, feature, model,
+  preprocessing, generator, or routing change was performed.
+
+Exact command sequence:
+
+```powershell
+$env:PYTHONPATH='src'
+python scripts/verify_frozen_candidate_33.py
+pytest -q tests --junitxml=artifacts/frozen_candidate_33/pre_hld_regression_tests.xml
+python scripts/evaluate_frozen_candidate_33_hld.py integrity
+python scripts/evaluate_frozen_candidate_33_hld.py features
+python scripts/evaluate_frozen_candidate_33_hld.py integrity
+python scripts/evaluate_frozen_candidate_33_hld.py score
+python scripts/evaluate_frozen_candidate_33_hld.py metrics
+python scripts/verify_frozen_candidate_33.py 2>&1 | Tee-Object -FilePath artifacts/frozen_candidate_33/hld_reproduction_output.txt
+pytest -q tests --junitxml=artifacts/frozen_candidate_33/post_hld_regression_tests.xml
+```
+
+Pre-score integrity:
+
+- Raw events, label IDs, and feature rows: 8,934 each.
+- Event IDs unique and one-to-one: PASS.
+- True identifier overlap with CHR/VLD/CLD: 0.
+- The shared `MAC-BF-UNKNOWN` and `MAC-STUFF-UNKNOWN` values were recorded as
+  non-identity sentinels, not device identities.
+- The pre-existing holdout feature file lacked 17 frozen-schema columns.
+- Raw HLD and labels were not regenerated. Features were rebuilt from the
+  unchanged raw events using only the frozen preprocessing pipeline and frozen
+  observed profile artifacts.
+- Final frozen feature-schema check: PASS with 0 missing and 0 extra columns.
+
+One-time prediction evidence:
+
+```text
+File:   artifacts/frozen_candidate_33/hld_raw_predictions.parquet
+Rows:   8,934
+SHA-256: 88017167113b121e211f0abc9b045bf474347cff2481635f68e9f15b6f15bff1
+Labels opened during scoring: false
+```
+
+Final HLD result:
+
+```text
+Precision             0.685000
+Recall                0.8782051282051282
+F1                    0.7696629213483147
+PR-AUC                0.8362180687520536
+ROC-AUC               0.9705177863072600
+FPR                   0.007177033492822967
+False-negative rate   0.12179487179487179
+Accuracy              0.9908215804790688
+Balanced accuracy     0.9355140473561526
+MCC                   0.7712064605123641
+TP / FP / TN / FN     137 / 63 / 8715 / 19
+Alerts per 10,000     223.8638907544213
+```
+
+Top-1%: 90 alerts, 86 true positives, 4 false positives, 95.56% precision,
+55.13% recall.
+
+Campaigns: 62 of 75 malicious campaigns surfaced; campaign recall 82.67%;
+campaign precision 65.47%; duplicate alert reduction 30.50%.
+
+Binary per-class recall:
+
+```text
+brute_force                    0.9615384615384616
+credential_misuse              1.0000000000000000
+credential_stuffing            1.0000000000000000
+device_spoofing                1.0000000000000000
+impossible_travel              0.3500000000000000
+lateral_movement               0.7916666666666666
+low_and_slow_exfiltration      1.0000000000000000
+```
+
+Unknown routing: the HLD has zero explicitly unknown-labelled attacks, so
+unknown recall and held-out structural-variant performance are not measurable.
+The false-unknown rate on normal events is 0.137%; 7 known attacks were routed
+unknown. No HLD-derived routing threshold was added.
+
+Generalization classification: **moderate degradation**. F1 is between 0.70
+and 0.80, and impossible-travel recall is below 50%. No severe-degradation rule
+was triggered because F1 is above 0.70, FPR is below 2%, and no major attack
+class has zero binary recall.
+
+Post-HLD verification:
+
+- Frozen VLD and CLD metrics reproduced exactly: PASS.
+- Regression suite: 37 passed, 0 failed, 0 errors, 2 warnings.
+- All 34 pre-existing frozen manifest entries matched Git `HEAD`.
+- No existing frozen artifact hash was replaced.
+
+## 2026-07-26 — Candidate 34 development acceptance and freeze
+
+Candidate 33 remained unchanged as the official predecessor. Candidate 34
+development used CHR, VLD, CLD, and identity-disjoint DEV-A through DEV-E.
+The existing HLD was not opened, tuned against, or rescored.
+
+Accepted configuration:
+
+- classifier: calibrated `rf_02`, random seed 340102;
+- training: CHR train only;
+- calibration: CHR validation only;
+- fusion: classifier probability plus causal lateral overlay;
+- threshold: 0.44999999999999996;
+- lateral cutoff: 0.38;
+- lateral scale: 1.1842105263157894;
+- legitimate-administrator context gate: below 0.5.
+
+Exact freeze and verification commands:
+
+```powershell
+$env:PYTHONPATH='src'
+python scripts/freeze_candidate_34.py
+python scripts/verify_frozen_candidate_34.py
+pytest -q tests --junitxml=artifacts/frozen_candidate_34/regression_tests.xml
+python scripts/verify_frozen_candidate_34.py
+```
+
+Results:
+
+- 32 current immutable frozen artifact hashes verified;
+- 46 dataset/input hashes verified;
+- VLD, CLD, and DEV-A through DEV-E reproduced at absolute tolerance 1e-12;
+- 40 tests passed, 0 failed, 2 warnings.
+
+Key SHA-256 values:
+
+```text
+manifest.json                 23358569ffd2c163439b62b097a948ffd0b9ffbe867a4126b487acd8221452d7
+attack_classifier.joblib      9d212c2afbb06a299a2fe1de495301f1d88358975ff4ee2bf4e74c92de75d647
+fusion_config.json            0be367a090c976ca7ae1c33c9ee2c52cc9093ef3ed674558da01849ba7e960e1
+feature_schema.json           34358d1b73180466f38e50cc7ab506c8de421aa423086f3fda84f124a002d6bf
+vld_raw_predictions.parquet   faa804b8aa0bc1aac3acd86f7f3452507b12331439499cde0c7e68f43fd1c04e
+cld_raw_predictions.parquet   268193d3e1d9f882e1653f1a7cd249fc4c3dcadc8dffdd45e71afec5a79497c6
+```
+
+The freeze gate passed. Candidate 34 is eligible for one-time HLD2 generation
+and evaluation. No HLD2 result existed when this configuration was selected.
+
+Before HLD2 feature generation or scoring, the unchanged development-time
+`config/thresholds.yaml` was copied into the freeze package as
+`rules_thresholds.yaml`. The manifest was corrected to exclude the verifier's
+mutable console-output copy, avoiding a circular self-hash. No model,
+calibration, feature, threshold value, fusion rule, or saved prediction
+changed. The post-correction verifier passed.
+
+## 2026-07-26 — Candidate 34 one-time HLD2 evaluation
+
+The HLD2 generation gate ran only after Candidate 34 passed freeze
+reproduction and all 40 tests.
+
+HLD2 properties:
+
+- namespace `HLD2`, seed 3499;
+- 17,707 events, 238 malicious events, 96 malicious campaigns;
+- 468 contextual hard-normal events;
+- zero true identifier overlap with CHR, VLD, CLD, DEV-A through DEV-E, and
+  the prior HLD;
+- raw and label files physically separate;
+- labels absent from feature generation and scoring.
+
+Exact one-time commands:
+
+```powershell
+$env:PYTHONPATH='src'
+python scripts/candidate_34_generate_hld2.py
+python scripts/candidate_34_evaluate_hld2.py features
+python scripts/candidate_34_evaluate_hld2.py score
+python scripts/candidate_34_evaluate_hld2.py metrics
+python scripts/finalize_candidate_34_hld2.py
+```
+
+HLD2 results:
+
+```text
+Precision                     69.9301%
+Recall                        84.0336%
+F1                            76.3359%
+PR-AUC                         0.7942148272
+ROC-AUC                        0.9716918710
+FPR                            0.492301%
+TP / FP / TN / FN             200 / 86 / 17383 / 38
+Top-1% precision              79.7753%
+Top-1% recall                 59.6639%
+Campaign recall               79.1667%
+Impossible-travel binary      60.0000%
+Impossible-travel category    46.6667%
+Lateral binary                80.6452%
+Lateral category              79.5699%
+Minimum class binary recall   60.0000%
+```
+
+HLD2 evidence SHA-256:
+
+```text
+raw_events.csv          9130d9a1d9818bdfa076121fff256295f2618fc666cb04e119a1b8994a5ecc68
+labels.csv              d6522a1d90fa8c0595d6f226f7c5d9a3603f5c00df9766e649e73e2550e23605
+features.parquet        99b7b275bc4fa06cfa638fc494a02653a195a93da6739231ed6d8413965c2d4c
+raw_predictions.parquet b3f3a021d555d977a0ca3935c71410bd2cee06d5daaac19953b983fea7564623
+metrics.json            4491944f140ef1d1856b57d57ac17d3a5ea47f91e981c05d5fd70214a5ac9cde
+artifact_manifest.json  00f56bf986aff89fe801d4525de284c495c4481f61e78198d92cb7755d002a8c
+```
+
+Candidate 34 was not tuned or modified after HLD2 scoring. It remains a frozen
+experimental candidate because the fresh holdout improved targeted geographic
+and lateral behavior but missed most aspirational overall targets.

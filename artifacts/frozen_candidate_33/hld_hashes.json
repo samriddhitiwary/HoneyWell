@@ -1,0 +1,94 @@
+{
+  "candidate": 33,
+  "evaluation": "single untouched independent HLD evaluation",
+  "hld_based_tuning_performed": false,
+  "core_manifest_unchanged_against_git_HEAD": true,
+  "core_artifact_count_verified": 34,
+  "files": {
+    "artifacts/frozen_candidate_33/hld_integrity_report.json": {
+      "bytes": 2742,
+      "sha256": "16730e5de8e588fd750b5c2153448bec5e4bced9c7d93dd60051aa7a9eee42f0"
+    },
+    "artifacts/frozen_candidate_33/hld_pre_score_hashes.json": {
+      "bytes": 3620,
+      "sha256": "dd8f3eb4370dedd226d7819a498c06eddbc36b93b79986472c5bf4e4105f6caa"
+    },
+    "artifacts/frozen_candidate_33/hld_features.parquet": {
+      "bytes": 1445112,
+      "sha256": "6dbdeab4a92a0105bfcc15f5f42c01537d9035a60bb0c01946be64e239fdc6ad"
+    },
+    "artifacts/frozen_candidate_33/hld_feature_generation_report.json": {
+      "bytes": 1187,
+      "sha256": "a5cd27408815a21687d66b25a94d181b5abd85131b4c44edd2925149cfb11117"
+    },
+    "artifacts/frozen_candidate_33/hld_scoring_report.json": {
+      "bytes": 453,
+      "sha256": "62f890d0f300a90ddcca101d291c72454381e066b5f1fd44a834bf9ecccb5630"
+    },
+    "artifacts/frozen_candidate_33/hld_raw_predictions.parquet": {
+      "bytes": 621771,
+      "sha256": "88017167113b121e211f0abc9b045bf474347cff2481635f68e9f15b6f15bff1"
+    },
+    "artifacts/frozen_candidate_33/hld_metrics.json": {
+      "bytes": 8857,
+      "sha256": "7ddc2372d6a1a9160d0dfcec73221250aedc0e51faf0577438ab4b4af052f02e"
+    },
+    "artifacts/frozen_candidate_33/hld_binary_metrics.csv": {
+      "bytes": 366,
+      "sha256": "60ca29ed1e4c0c2d6049597ad7254189a38d88c7c50e37396da9398b2dd2410d"
+    },
+    "artifacts/frozen_candidate_33/hld_per_class_metrics.csv": {
+      "bytes": 702,
+      "sha256": "d655b2ed17e99d70cfbe63cd2c7b1594eacfbe218e33cd8dae479e8071055eec"
+    },
+    "artifacts/frozen_candidate_33/hld_alert_budget.csv": {
+      "bytes": 260,
+      "sha256": "cc2a43a69e453ab692a08a5587217f47da8105c96da659833bd4bcfb0123c5ea"
+    },
+    "artifacts/frozen_candidate_33/hld_campaign_metrics.csv": {
+      "bytes": 400,
+      "sha256": "03b92e25d9f93fccb4de6c889c74fe2dae1cf128b26aa1a7c3892f4eb3f3e14f"
+    },
+    "artifacts/frozen_candidate_33/hld_profile_stage_metrics.csv": {
+      "bytes": 511,
+      "sha256": "48ce55f057ef2a552f01255c7a433bfc0b7428ebc777277e070ea9030710f55c"
+    },
+    "artifacts/frozen_candidate_33/hld_unknown_metrics.csv": {
+      "bytes": 401,
+      "sha256": "e3a19ca19638cfde0449451750df44d6e0f345ca43087f1a1022785dfa3cbc90"
+    },
+    "artifacts/frozen_candidate_33/hld_confusion_matrix.csv": {
+      "bytes": 111,
+      "sha256": "4e4c2bc03ebf11792ec3cdfdf886b90637bc6c219946911e9e43f17a4260ebfc"
+    },
+    "artifacts/frozen_candidate_33/hld_vld_cld_comparison.csv": {
+      "bytes": 685,
+      "sha256": "0239947e9ed0477eeb31ba71f0428944323a124885e266facb6bf63f55e529f9"
+    },
+    "artifacts/frozen_candidate_33/hld_reproduction_output.txt": {
+      "bytes": 3124,
+      "sha256": "f8cfc1c7a5c1005d4c6b8afd6d9024ce97540948e47c2bb9031e5a5ea8413af3"
+    },
+    "artifacts/frozen_candidate_33/pre_hld_regression_tests.xml": {
+      "bytes": 4764,
+      "sha256": "3321db00bd40075be4adb4b8fdc461b58efc156621de27657e6b350e2ced1e3b"
+    },
+    "artifacts/frozen_candidate_33/post_hld_regression_tests.xml": {
+      "bytes": 4764,
+      "sha256": "0262ae80f57adf18d4a8bbc998ded4e9595605d953c79612b004c2ad5fafee9c"
+    },
+    "artifacts/frozen_candidate_33/HLD_EVALUATION_SUMMARY.md": {
+      "bytes": 5274,
+      "sha256": "432f77cd1bcb7957ffa60ae9067335651ffac53fe02be6d5d58a8f9e3d8ac992"
+    },
+    "artifacts/EXPERIMENT_LOG.md": {
+      "bytes": 15080,
+      "sha256": "79538aa83c058eff1fa102a418e0c22170931bd0db47fe5cd7c06ab3cfcd944d"
+    },
+    "scripts/evaluate_frozen_candidate_33_hld.py": {
+      "bytes": 37988,
+      "sha256": "5703caef69ab5bbbec0e925c00a6788ab902c3ec36cadc0e7c6dd658d9db31e7"
+    }
+  },
+  "note": "This inventory intentionally does not self-hash and does not hash manifest.json."
+}

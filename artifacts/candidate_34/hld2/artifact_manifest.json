@@ -1,0 +1,93 @@
+{
+  "candidate": 34,
+  "population": "HLD2",
+  "status": "final",
+  "one_time_scoring": true,
+  "algorithm": "SHA-256",
+  "files": {
+    "alert_budget.csv": {
+      "bytes": 236,
+      "sha256": "3a31ae5da5c436e61a6a52b18c78ebc1f13e2caee9a75700906451fc366bf9c8"
+    },
+    "campaign_diversity.csv": {
+      "bytes": 7959,
+      "sha256": "aad8a8583fe4f5819bea0674ead4f76b2878f79c7cd9112b4f6fd92c81926422"
+    },
+    "campaign_metrics.csv": {
+      "bytes": 202,
+      "sha256": "9a80a2e01fbc48dd329fe17a9bcc92460f27d8e375c3720a0e65a1b6e25a2e2e"
+    },
+    "complete_pre_feature_hashes.json": {
+      "bytes": 3127,
+      "sha256": "fbb279d491dc578e1893e64622fc3e2ecbbb90a80ff42653d7537a1b4d62dc17"
+    },
+    "feature_generation_report.json": {
+      "bytes": 393,
+      "sha256": "5eb68001311a1e0a731ac60db816ddca7a31d25e1ce92f698ed3a93ba39a2a81"
+    },
+    "features.parquet": {
+      "bytes": 3497068,
+      "sha256": "99b7b275bc4fa06cfa638fc494a02653a195a93da6739231ed6d8413965c2d4c"
+    },
+    "generation_manifest.json": {
+      "bytes": 32533,
+      "sha256": "8c3626b4411e1886d2af4f0e93cbb3d5892aad96185368bf65cb11e0ec182296"
+    },
+    "hard_normal_metadata.csv": {
+      "bytes": 18859,
+      "sha256": "e889c167f2096aadc6318ef2c9c9290bb4b9f442ed0820daa83e17cae840416a"
+    },
+    "identifier_overlap.csv": {
+      "bytes": 2378,
+      "sha256": "2c02eb49bc5721eaf6f2952dd9f420e7e505d99ebcd0db34af78966579c04699"
+    },
+    "integrity_report.json": {
+      "bytes": 604,
+      "sha256": "e3655342607f92092a195bee31a0134a11583053b6e747df55eb1d3b8104ac53"
+    },
+    "labels.csv": {
+      "bytes": 611247,
+      "sha256": "d6522a1d90fa8c0595d6f226f7c5d9a3603f5c00df9766e649e73e2550e23605"
+    },
+    "metrics.json": {
+      "bytes": 4417,
+      "sha256": "4491944f140ef1d1856b57d57ac17d3a5ea47f91e981c05d5fd70214a5ac9cde"
+    },
+    "per_class_metrics.csv": {
+      "bytes": 703,
+      "sha256": "e40cd61a8d5f07bf112f8751f2b62709e48791dfa4e956b1eff60a9d2de63021"
+    },
+    "pre_score_hashes.json": {
+      "bytes": 3489,
+      "sha256": "7b8dcb243689be8ab9a224fc8ded3c1f1597a4c6c087b4e1fdd3c30dfb07e8b9"
+    },
+    "profile_stage_metrics.csv": {
+      "bytes": 358,
+      "sha256": "8627377634c1ad8de5179ab920a624eb12f2c327ac4953c50fbedbca6ec73adf"
+    },
+    "profiles.json": {
+      "bytes": 219599,
+      "sha256": "cc24367b2550ee94e218d3cc136038399bdba77c92ade6c6cff807275f7a04f1"
+    },
+    "raw_events.csv": {
+      "bytes": 8871791,
+      "sha256": "9130d9a1d9818bdfa076121fff256295f2618fc666cb04e119a1b8994a5ecc68"
+    },
+    "raw_predictions.parquet": {
+      "bytes": 1033981,
+      "sha256": "b3f3a021d555d977a0ca3935c71410bd2cee06d5daaac19953b983fea7564623"
+    },
+    "scoring_report.json": {
+      "bytes": 350,
+      "sha256": "e34154b0e9f40f115ce70f87c9513e9864c15d561d48582e7e5684c4d2ef618e"
+    },
+    "stats.json": {
+      "bytes": 26900,
+      "sha256": "17ffc00f975a45d2a3b097be9ab0261842163878ed2fc8ee30213a90c61ecccf"
+    },
+    "unknown_metrics.csv": {
+      "bytes": 136,
+      "sha256": "efdd4c16c68ced3da03f99a518da9394daa1f4a3b5731d12ac94495a2e2fed51"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# Rules and detection threshold configuration
+rules:
+  brute_force:
+    max_failures_window_sec: 60
+    failures_threshold: 5
+    consecutive_failures_before_success: 3
+  impossible_travel:
+    max_plausible_speed_kmh: 900.0  # Speed in km/h
+    min_time_gap_sec: 10
+  credential_stuffing:
+    window_sec: 300
+    distinct_accounts_threshold: 5
+    failed_attempts_threshold: 10
+  credential_misuse:
+    off_hours_start: 20  # 8 PM
+    off_hours_end: 6     # 6 AM
+  lateral_movement:
+    unusual_sequence_transition_rarity: 0.05
+    rolling_distinct_resources_window_sec: 3600
+    resource_count_threshold: 6
+  device_spoofing:
+    fingerprint_mismatch: true
+    os_mismatch: true
+    mac_mismatch: true
+  low_and_slow_exfiltration:
+    bytes_window_sec: 86400  # 24 hours
+    cumulative_bytes_threshold: 100000000  # 100 MB
+
+drift:
+  min_quarantine_events: 100
+  observation_period_days: 7
+  quarantine_trust_ratio: 0.95
+  adaptive_learning_rate: 0.1

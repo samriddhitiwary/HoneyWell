@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "one_time_score_completed": true,
+  "labels_opened": false,
+  "rows": 8934,
+  "duration_seconds": 18.831685499986634,
+  "prediction_file": {
+    "path": "artifacts/frozen_candidate_33/hld_raw_predictions.parquet",
+    "bytes": 621771,
+    "sha256": "88017167113b121e211f0abc9b045bf474347cff2481635f68e9f15b6f15bff1"
+  },
+  "command": "$env:PYTHONPATH='src'; python scripts/evaluate_frozen_candidate_33_hld.py score"
+}

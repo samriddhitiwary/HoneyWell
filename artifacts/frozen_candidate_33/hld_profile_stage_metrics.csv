@@ -1,0 +1,7 @@
+dimension,group,support,positive_support,precision,recall,f1,fpr,tp,fp,tn,fn
+profile_stage,new,8934,156,0.685,0.8782051282051282,0.7696629213483147,0.007177033492822967,137,63,8715,19
+profile_stage,probationary,0,0,,,,,0,0,0,0
+profile_stage,established,0,0,,,,,0,0,0,0
+profile_source,entity,0,0,,,,,0,0,0,0
+profile_source,peer,8833,128,0.6440677966101694,0.890625,0.7475409836065573,0.007237219988512349,114,63,8642,14
+profile_source,global,101,28,1.0,0.8214285714285714,0.9019607843137255,0.0,23,0,73,5

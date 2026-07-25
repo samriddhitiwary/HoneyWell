@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "label_access_boundary": "Only the event_id column was read before scoring.",
+  "hld_files_exist": true,
+  "event_counts": {
+    "raw": 8934,
+    "label_ids": 8934,
+    "existing_features": 8934
+  },
+  "event_id_checks": {
+    "raw_event_ids_unique": true,
+    "label_event_ids_unique": true,
+    "feature_event_ids_unique": true,
+    "raw_label_event_ids_match": true,
+    "raw_feature_event_ids_match": true
+  },
+  "identifier_overlap_counts": {
+    "CHR": {
+      "event_id": 0,
+      "session_id": 0,
+      "entity_id": 0,
+      "device_id": 0,
+      "device_fingerprint": 0,
+      "mac_hash": 0,
+      "source_ip": 0
+    },
+    "VLD": {
+      "event_id": 0,
+      "session_id": 0,
+      "entity_id": 0,
+      "device_id": 0,
+      "device_fingerprint": 0,
+      "mac_hash": 0,
+      "source_ip": 0
+    },
+    "CLD": {
+      "event_id": 0,
+      "session_id": 0,
+      "entity_id": 0,
+      "device_id": 0,
+      "device_fingerprint": 0,
+      "mac_hash": 0,
+      "source_ip": 0
+    }
+  },
+  "ignored_nonidentity_sentinel_overlaps": {
+    "CHR": {
+      "event_id": [],
+      "session_id": [],
+      "entity_id": [],
+      "device_id": [],
+      "device_fingerprint": [],
+      "mac_hash": [
+        "MAC-BF-UNKNOWN",
+        "MAC-STUFF-UNKNOWN"
+      ],
+      "source_ip": []
+    },
+    "VLD": {
+      "event_id": [],
+      "session_id": [],
+      "entity_id": [],
+      "device_id": [],
+      "device_fingerprint": [],
+      "mac_hash": [
+        "MAC-BF-UNKNOWN",
+        "MAC-STUFF-UNKNOWN"
+      ],
+      "source_ip": []
+    },
+    "CLD": {
+      "event_id": [],
+      "session_id": [],
+      "entity_id": [],
+      "device_id": [],
+      "device_fingerprint": [],
+      "mac_hash": [
+        "MAC-BF-UNKNOWN",
+        "MAC-STUFF-UNKNOWN"
+      ],
+      "source_ip": []
+    }
+  },
+  "all_identifier_overlaps_zero": true,
+  "label_separation": {
+    "raw_contains_no_label_columns": true,
+    "features_contain_no_label_columns": true,
+    "labels_physically_separate": true
+  },
+  "existing_feature_schema": {
+    "exact_column_order_match": true,
+    "exact_dtype_match": true,
+    "schema_match": true,
+    "missing_columns": [],
+    "extra_columns": [],
+    "dtype_mismatches": {},
+    "forbidden_label_columns": []
+  },
+  "feature_file_checked": "artifacts/frozen_candidate_33/hld_features.parquet",
+  "chronological_causality_checks": {
+    "raw_timestamp_parse_failures": 0,
+    "feature_timestamp_parse_failures": 0,
+    "previous_after_current_count": 0,
+    "features_sorted_by_timestamp_event_id": true
+  },
+  "pre_score_hash_file": "artifacts/frozen_candidate_33/hld_pre_score_hashes.json"
+}

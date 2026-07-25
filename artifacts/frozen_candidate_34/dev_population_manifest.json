@@ -1,0 +1,3966 @@
+{
+  "candidate": 34,
+  "purpose": "development-only populations; not final holdouts",
+  "existing_hld_opened": false,
+  "population_specs": {
+    "DEV-A": {
+      "seed": 3401,
+      "ip_octet": 141,
+      "users": 34,
+      "services": 8,
+      "devices": 22,
+      "resources": 22,
+      "campaign_overrides": {},
+      "scenario_multiplier": 1,
+      "start": "2026-09-01T00:00:00"
+    },
+    "DEV-B": {
+      "seed": 3402,
+      "ip_octet": 142,
+      "users": 32,
+      "services": 7,
+      "devices": 20,
+      "resources": 22,
+      "campaign_overrides": {
+        "impossible_travel": 40,
+        "lateral_movement": 6
+      },
+      "scenario_multiplier": 2,
+      "start": "2026-09-15T00:00:00"
+    },
+    "DEV-C": {
+      "seed": 3403,
+      "ip_octet": 143,
+      "users": 32,
+      "services": 10,
+      "devices": 20,
+      "resources": 26,
+      "campaign_overrides": {
+        "lateral_movement": 20
+      },
+      "scenario_multiplier": 2,
+      "start": "2026-10-01T00:00:00"
+    },
+    "DEV-D": {
+      "seed": 3404,
+      "ip_octet": 144,
+      "users": 38,
+      "services": 10,
+      "devices": 26,
+      "resources": 24,
+      "campaign_overrides": {},
+      "scenario_multiplier": 2,
+      "start": "2026-10-15T00:00:00"
+    },
+    "DEV-E": {
+      "seed": 3405,
+      "ip_octet": 145,
+      "users": 44,
+      "services": 12,
+      "devices": 28,
+      "resources": 28,
+      "campaign_overrides": {
+        "impossible_travel": 25,
+        "lateral_movement": 10
+      },
+      "scenario_multiplier": 3,
+      "start": "2026-11-01T00:00:00"
+    }
+  },
+  "populations": {
+    "DEV-A": {
+      "stats": {
+        "namespace": "DEV-A",
+        "seed": 3401,
+        "event_count": 12543,
+        "normal_count": 12378,
+        "malicious_count": 165,
+        "hard_normal_count": 156,
+        "per_class_event_count": {
+          "normal": 12358,
+          "brute_force": 29,
+          "credential_stuffing": 27,
+          "lateral_movement": 25,
+          "low_and_slow_exfiltration": 24,
+          "device_spoofing": 20,
+          "impossible_travel": 20,
+          "credential_misuse": 20,
+          "insider_drift": 20
+        },
+        "campaign_count": 75,
+        "per_class_campaign_count": {
+          "credential_misuse": 20,
+          "device_spoofing": 20,
+          "impossible_travel": 20,
+          "credential_stuffing": 4,
+          "lateral_movement": 4,
+          "low_and_slow_exfiltration": 4,
+          "brute_force": 3
+        },
+        "campaigns": [
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0001",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 11,
+            "start_time": "2026-09-01T11:33:03.134737",
+            "end_time": "2026-09-01T11:33:39.134737"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0002",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 9,
+            "start_time": "2026-09-01T04:29:52.497803",
+            "end_time": "2026-09-01T04:30:29.497803"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0003",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 9,
+            "start_time": "2026-09-01T13:49:51.340628",
+            "end_time": "2026-09-01T13:50:24.340628"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0004",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T05:04:40.072486",
+            "end_time": "2026-09-01T05:04:40.072486"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0005",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T17:26:54.564704",
+            "end_time": "2026-09-01T17:26:54.564704"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0006",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T15:03:26.309407",
+            "end_time": "2026-09-01T15:03:26.309407"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0007",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T18:45:44.436486",
+            "end_time": "2026-09-01T18:45:44.436486"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0008",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T05:14:14.073122",
+            "end_time": "2026-09-01T05:14:14.073122"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0009",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T15:22:03.901965",
+            "end_time": "2026-09-01T15:22:03.901965"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0010",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T14:32:08.995686",
+            "end_time": "2026-09-01T14:32:08.995686"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0011",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T19:16:02.955001",
+            "end_time": "2026-09-01T19:16:02.955001"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0012",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T05:29:58.201918",
+            "end_time": "2026-09-01T05:29:58.201918"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0013",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T12:24:00.314164",
+            "end_time": "2026-09-01T12:24:00.314164"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0014",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T16:28:12.928257",
+            "end_time": "2026-09-01T16:28:12.928257"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0015",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T10:14:18.341142",
+            "end_time": "2026-09-01T10:14:18.341142"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0016",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T06:48:47.602077",
+            "end_time": "2026-09-01T06:48:47.602077"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0017",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T15:30:46.085221",
+            "end_time": "2026-09-01T15:30:46.085221"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0018",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T13:15:12.799491",
+            "end_time": "2026-09-01T13:15:12.799491"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0019",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T07:28:26.484834",
+            "end_time": "2026-09-01T07:28:26.484834"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0020",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T09:51:50.064447",
+            "end_time": "2026-09-01T09:51:50.064447"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0021",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T10:41:04.663881",
+            "end_time": "2026-09-01T10:41:04.663881"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0022",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T13:50:30.638662",
+            "end_time": "2026-09-01T13:50:30.638662"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0023",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-01T06:51:12.497909",
+            "end_time": "2026-09-01T06:51:12.497909"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0024",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 6,
+            "start_time": "2026-09-01T05:20:25.673414",
+            "end_time": "2026-09-01T05:21:23.673414"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0025",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 8,
+            "start_time": "2026-09-01T02:42:23.789598",
+            "end_time": "2026-09-01T02:43:32.789598"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0026",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 6,
+            "start_time": "2026-09-01T03:02:40.981606",
+            "end_time": "2026-09-01T03:03:25.981606"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0027",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 7,
+            "start_time": "2026-09-01T02:57:13.702804",
+            "end_time": "2026-09-01T02:58:16.702804"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0028",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:05",
+            "end_time": "2026-09-02T02:30:05"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0029",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:40",
+            "end_time": "2026-09-02T02:30:40"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0030",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:27",
+            "end_time": "2026-09-02T02:30:27"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0031",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:11",
+            "end_time": "2026-09-02T02:30:11"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0032",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:27",
+            "end_time": "2026-09-02T02:30:27"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0033",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:06",
+            "end_time": "2026-09-02T02:30:06"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0034",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:51",
+            "end_time": "2026-09-02T02:30:51"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0035",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:37",
+            "end_time": "2026-09-02T02:30:37"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0036",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:50",
+            "end_time": "2026-09-02T02:30:50"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0037",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:42",
+            "end_time": "2026-09-02T02:30:42"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0038",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:33",
+            "end_time": "2026-09-02T02:30:33"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0039",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:19",
+            "end_time": "2026-09-02T02:30:19"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0040",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:28",
+            "end_time": "2026-09-02T02:30:28"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0041",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:59",
+            "end_time": "2026-09-02T02:30:59"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0042",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:59",
+            "end_time": "2026-09-02T02:30:59"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0043",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:18",
+            "end_time": "2026-09-02T02:30:18"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0044",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:37",
+            "end_time": "2026-09-02T02:30:37"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0045",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:48",
+            "end_time": "2026-09-02T02:30:48"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0046",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:49",
+            "end_time": "2026-09-02T02:30:49"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0047",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-02T02:30:13",
+            "end_time": "2026-09-02T02:30:13"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0048",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-09-01T05:11:12.961987",
+            "end_time": "2026-09-01T05:13:25.961987"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0049",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-09-01T13:21:19.592762",
+            "end_time": "2026-09-01T13:23:21.592762"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0050",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-09-01T07:36:59.358859",
+            "end_time": "2026-09-01T07:37:52.358859"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0051",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-09-01T18:08:16.957221",
+            "end_time": "2026-09-01T18:09:20.957221"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0052",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T04:53:07.356274",
+            "end_time": "2026-09-01T04:53:07.356274"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0053",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T11:23:56.981219",
+            "end_time": "2026-09-01T11:23:56.981219"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0054",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T18:06:59.741570",
+            "end_time": "2026-09-01T18:06:59.741570"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0055",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T06:19:11.010682",
+            "end_time": "2026-09-01T06:19:11.010682"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0056",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T10:24:59.745045",
+            "end_time": "2026-09-01T10:24:59.745045"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0057",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T13:14:24.459442",
+            "end_time": "2026-09-01T13:14:24.459442"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0058",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T08:47:11.409689",
+            "end_time": "2026-09-01T08:47:11.409689"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0059",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T11:27:50.348634",
+            "end_time": "2026-09-01T11:27:50.348634"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0060",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T03:17:01.565454",
+            "end_time": "2026-09-01T03:17:01.565454"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0061",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T10:37:28.789270",
+            "end_time": "2026-09-01T10:37:28.789270"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0062",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T04:48:04.566473",
+            "end_time": "2026-09-01T04:48:04.566473"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0063",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T11:52:07.680692",
+            "end_time": "2026-09-01T11:52:07.680692"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0064",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T04:49:40.436989",
+            "end_time": "2026-09-01T04:49:40.436989"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0065",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T09:57:44.877327",
+            "end_time": "2026-09-01T09:57:44.877327"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0066",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T14:13:52.894051",
+            "end_time": "2026-09-01T14:13:52.894051"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0067",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T06:43:38.920669",
+            "end_time": "2026-09-01T06:43:38.920669"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0068",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T08:31:09.142541",
+            "end_time": "2026-09-01T08:31:09.142541"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0069",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T14:41:58.474954",
+            "end_time": "2026-09-01T14:41:58.474954"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0070",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T17:55:11.566777",
+            "end_time": "2026-09-01T17:55:11.566777"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0071",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-01T10:21:06.105956",
+            "end_time": "2026-09-01T10:21:06.105956"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0072",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-09-01T01:44:26",
+            "end_time": "2026-09-06T01:52:20"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0073",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-09-01T21:34:04",
+            "end_time": "2026-09-05T15:57:37"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0074",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-09-01T23:34:39",
+            "end_time": "2026-09-05T17:00:52"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0075",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-09-01T00:06:13",
+            "end_time": "2026-09-06T00:34:21"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0076",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-09-02T17:15:39",
+            "end_time": "2026-09-06T21:15:45"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0077",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-09-02T17:15:02",
+            "end_time": "2026-09-06T21:15:19"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0078",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-09-02T17:15:55",
+            "end_time": "2026-09-06T21:15:48"
+          },
+          {
+            "campaign_id": "CAMP-DEV-A-DEVELOPMENT-0079",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-09-02T17:15:05",
+            "end_time": "2026-09-06T21:15:41"
+          }
+        ]
+      },
+      "files": {
+        "artifacts/candidate_34/dev_populations/dev_a/raw_events.csv": {
+          "bytes": 6353236,
+          "sha256": "2adec2fecb6200366f87d151eb301793992c0edd7160d6d7350620ee915c0f9e"
+        },
+        "artifacts/candidate_34/dev_populations/dev_a/labels.csv": {
+          "bytes": 445845,
+          "sha256": "1872d437a68071ee26cb3fcf8476c947f6dbb8d94770560d9749d8fa7a8d7677"
+        },
+        "artifacts/candidate_34/dev_populations/dev_a/profiles.json": {
+          "bytes": 141097,
+          "sha256": "b25408929df3518a8a86a5eca75f7df0e8d1644fdc2f7587657a74baa9b93ce9"
+        },
+        "artifacts/candidate_34/dev_populations/dev_a/stats.json": {
+          "bytes": 21403,
+          "sha256": "7d61d4ea9a53c86191e17cc0062518d70d653db46bad79dd16e9b37d0e8ede4f"
+        },
+        "artifacts/candidate_34/dev_populations/dev_a/hard_normal_metadata.csv": {
+          "bytes": 6463,
+          "sha256": "23f48517f01a942076a1dcab5d572c1a1b2614c9b0a7b9954ab6894c0c3bf227"
+        },
+        "artifacts/candidate_34/dev_populations/dev_a/campaign_diversity.csv": {
+          "bytes": 6279,
+          "sha256": "fb17487eae157d744660a59cf138de3354b27e76539876e95d7ee3150be2b09c"
+        }
+      }
+    },
+    "DEV-B": {
+      "stats": {
+        "namespace": "DEV-B",
+        "seed": 3402,
+        "event_count": 9544,
+        "normal_count": 9348,
+        "malicious_count": 196,
+        "hard_normal_count": 372,
+        "per_class_event_count": {
+          "normal": 9328,
+          "impossible_travel": 40,
+          "lateral_movement": 35,
+          "brute_force": 31,
+          "credential_stuffing": 27,
+          "low_and_slow_exfiltration": 23,
+          "credential_misuse": 20,
+          "device_spoofing": 20,
+          "insider_drift": 20
+        },
+        "campaign_count": 97,
+        "per_class_campaign_count": {
+          "impossible_travel": 40,
+          "credential_misuse": 20,
+          "device_spoofing": 20,
+          "lateral_movement": 6,
+          "credential_stuffing": 4,
+          "low_and_slow_exfiltration": 4,
+          "brute_force": 3
+        },
+        "campaigns": [
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0001",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 9,
+            "start_time": "2026-09-15T05:39:36.955060",
+            "end_time": "2026-09-15T05:40:09.955060"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0002",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 11,
+            "start_time": "2026-09-15T13:01:31.207360",
+            "end_time": "2026-09-15T13:02:16.207360"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0003",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 11,
+            "start_time": "2026-09-15T04:14:40.160992",
+            "end_time": "2026-09-15T04:15:29.160992"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0004",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T18:30:09.837304",
+            "end_time": "2026-09-15T18:30:09.837304"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0005",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T07:30:46.918187",
+            "end_time": "2026-09-15T07:30:46.918187"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0006",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T05:01:37.937281",
+            "end_time": "2026-09-15T05:01:37.937281"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0007",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T17:34:12.419459",
+            "end_time": "2026-09-15T17:34:12.419459"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0008",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T18:22:19.569572",
+            "end_time": "2026-09-15T18:22:19.569572"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0009",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T12:43:31.563414",
+            "end_time": "2026-09-15T12:43:31.563414"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0010",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T10:53:00.596949",
+            "end_time": "2026-09-15T10:53:00.596949"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0011",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T17:43:54.933183",
+            "end_time": "2026-09-15T17:43:54.933183"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0012",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T03:44:58.312806",
+            "end_time": "2026-09-15T03:44:58.312806"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0013",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T06:45:27.274190",
+            "end_time": "2026-09-15T06:45:27.274190"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0014",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T12:33:48.239165",
+            "end_time": "2026-09-15T12:33:48.239165"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0015",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T14:29:43.456146",
+            "end_time": "2026-09-15T14:29:43.456146"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0016",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T10:01:36.942760",
+            "end_time": "2026-09-15T10:01:36.942760"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0017",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T06:41:45.866998",
+            "end_time": "2026-09-15T06:41:45.866998"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0018",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T14:27:24.216088",
+            "end_time": "2026-09-15T14:27:24.216088"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0019",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T16:46:16.002651",
+            "end_time": "2026-09-15T16:46:16.002651"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0020",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T12:53:46.891447",
+            "end_time": "2026-09-15T12:53:46.891447"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0021",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T16:30:48.433958",
+            "end_time": "2026-09-15T16:30:48.433958"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0022",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T11:18:04.814326",
+            "end_time": "2026-09-15T11:18:04.814326"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0023",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T11:51:21.988641",
+            "end_time": "2026-09-15T11:51:21.988641"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0024",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T08:04:35.376976",
+            "end_time": "2026-09-15T08:04:35.376976"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0025",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T02:53:02.480381",
+            "end_time": "2026-09-15T02:53:02.480381"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0026",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T09:10:06.347983",
+            "end_time": "2026-09-15T09:10:06.347983"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0027",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T11:57:47.393391",
+            "end_time": "2026-09-15T11:57:47.393391"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0028",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T06:22:39.908922",
+            "end_time": "2026-09-15T06:22:39.908922"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0029",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T08:54:26.743747",
+            "end_time": "2026-09-15T08:54:26.743747"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0030",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T15:56:49.505411",
+            "end_time": "2026-09-15T15:56:49.505411"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0031",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T14:30:49.047650",
+            "end_time": "2026-09-15T14:30:49.047650"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0032",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T14:04:58.467057",
+            "end_time": "2026-09-15T14:04:58.467057"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0033",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T16:56:06.727407",
+            "end_time": "2026-09-15T16:56:06.727407"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0034",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T07:08:20.491438",
+            "end_time": "2026-09-15T07:08:20.491438"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0035",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T03:33:28.284640",
+            "end_time": "2026-09-15T03:33:28.284640"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0036",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T12:30:04.682531",
+            "end_time": "2026-09-15T12:30:04.682531"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0037",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T03:21:41.167643",
+            "end_time": "2026-09-15T03:21:41.167643"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0038",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T08:12:26.630091",
+            "end_time": "2026-09-15T08:12:26.630091"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0039",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T10:20:49.837095",
+            "end_time": "2026-09-15T10:20:49.837095"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0040",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T10:09:57.980694",
+            "end_time": "2026-09-15T10:09:57.980694"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0041",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T13:32:09.840589",
+            "end_time": "2026-09-15T13:32:09.840589"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0042",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T16:56:50.780487",
+            "end_time": "2026-09-15T16:56:50.780487"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0043",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-09-15T10:43:59.049334",
+            "end_time": "2026-09-15T10:43:59.049334"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0044",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 6,
+            "start_time": "2026-09-15T07:41:13.428131",
+            "end_time": "2026-09-15T07:42:11.428131"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0045",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 6,
+            "start_time": "2026-09-15T09:24:35.705079",
+            "end_time": "2026-09-15T09:25:31.705079"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0046",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 8,
+            "start_time": "2026-09-15T04:17:26.342036",
+            "end_time": "2026-09-15T04:18:48.342036"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0047",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 7,
+            "start_time": "2026-09-15T10:24:09.684098",
+            "end_time": "2026-09-15T10:25:01.684098"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0048",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:34",
+            "end_time": "2026-09-16T02:30:34"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0049",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:11",
+            "end_time": "2026-09-16T02:30:11"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0050",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:10",
+            "end_time": "2026-09-16T02:30:10"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0051",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:01",
+            "end_time": "2026-09-16T02:30:01"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0052",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-15T02:30:13",
+            "end_time": "2026-09-15T02:30:13"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0053",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:19",
+            "end_time": "2026-09-16T02:30:19"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0054",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:29",
+            "end_time": "2026-09-16T02:30:29"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0055",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:37",
+            "end_time": "2026-09-16T02:30:37"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0056",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:32",
+            "end_time": "2026-09-16T02:30:32"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0057",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:33",
+            "end_time": "2026-09-16T02:30:33"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0058",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:01",
+            "end_time": "2026-09-16T02:30:01"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0059",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:11",
+            "end_time": "2026-09-16T02:30:11"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0060",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:40",
+            "end_time": "2026-09-16T02:30:40"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0061",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:24",
+            "end_time": "2026-09-16T02:30:24"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0062",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:02",
+            "end_time": "2026-09-16T02:30:02"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0063",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:29",
+            "end_time": "2026-09-16T02:30:29"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0064",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:46",
+            "end_time": "2026-09-16T02:30:46"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0065",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:34",
+            "end_time": "2026-09-16T02:30:34"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0066",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:41",
+            "end_time": "2026-09-16T02:30:41"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0067",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-09-16T02:30:08",
+            "end_time": "2026-09-16T02:30:08"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0068",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 7,
+            "start_time": "2026-09-15T05:41:48.610122",
+            "end_time": "2026-09-15T05:44:14.610122"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0069",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-09-15T02:41:55.464765",
+            "end_time": "2026-09-15T02:43:23.464765"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0070",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-09-15T03:38:48.011809",
+            "end_time": "2026-09-15T03:40:05.011809"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0071",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-09-15T09:29:49.370439",
+            "end_time": "2026-09-15T09:30:58.370439"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0072",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-09-15T18:09:44.720216",
+            "end_time": "2026-09-15T18:11:36.720216"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0073",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 6,
+            "start_time": "2026-09-15T04:55:17.940408",
+            "end_time": "2026-09-15T04:56:55.940408"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0074",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T09:59:10.689819",
+            "end_time": "2026-09-15T09:59:10.689819"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0075",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T13:07:51.573822",
+            "end_time": "2026-09-15T13:07:51.573822"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0076",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T04:01:02.900224",
+            "end_time": "2026-09-15T04:01:02.900224"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0077",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T16:27:29.648405",
+            "end_time": "2026-09-15T16:27:29.648405"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0078",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T08:42:27.196791",
+            "end_time": "2026-09-15T08:42:27.196791"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0079",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T17:22:33.864852",
+            "end_time": "2026-09-15T17:22:33.864852"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0080",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T11:10:18.696883",
+            "end_time": "2026-09-15T11:10:18.696883"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0081",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T04:01:03.244317",
+            "end_time": "2026-09-15T04:01:03.244317"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0082",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T13:33:36.663350",
+            "end_time": "2026-09-15T13:33:36.663350"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0083",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T14:44:42.858077",
+            "end_time": "2026-09-15T14:44:42.858077"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0084",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T11:26:49.245371",
+            "end_time": "2026-09-15T11:26:49.245371"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0085",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T07:38:41.649753",
+            "end_time": "2026-09-15T07:38:41.649753"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0086",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T06:33:53.723058",
+            "end_time": "2026-09-15T06:33:53.723058"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0087",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T09:57:23.729549",
+            "end_time": "2026-09-15T09:57:23.729549"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0088",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T16:49:36.555367",
+            "end_time": "2026-09-15T16:49:36.555367"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0089",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T17:55:42.208012",
+            "end_time": "2026-09-15T17:55:42.208012"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0090",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T14:26:08.499003",
+            "end_time": "2026-09-15T14:26:08.499003"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0091",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T16:29:45.124542",
+            "end_time": "2026-09-15T16:29:45.124542"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0092",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T03:09:18.081007",
+            "end_time": "2026-09-15T03:09:18.081007"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0093",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-09-15T03:23:52.826626",
+            "end_time": "2026-09-15T03:23:52.826626"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0094",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-09-15T23:57:30",
+            "end_time": "2026-09-20T23:40:44"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0095",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-09-15T22:18:12",
+            "end_time": "2026-09-19T22:25:47"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0096",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-09-15T02:59:39",
+            "end_time": "2026-09-20T02:30:24"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0097",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-09-15T23:20:51",
+            "end_time": "2026-09-19T17:27:42"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0098",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-09-16T17:15:25",
+            "end_time": "2026-09-20T21:15:56"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0099",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-09-16T17:15:24",
+            "end_time": "2026-09-20T21:15:51"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0100",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-09-16T17:15:19",
+            "end_time": "2026-09-20T21:15:35"
+          },
+          {
+            "campaign_id": "CAMP-DEV-B-DEVELOPMENT-0101",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-09-16T17:15:27",
+            "end_time": "2026-09-20T21:15:25"
+          }
+        ]
+      },
+      "files": {
+        "artifacts/candidate_34/dev_populations/dev_b/raw_events.csv": {
+          "bytes": 4828038,
+          "sha256": "13ebf3c8795b98b1d20162e2831c37c0943b07ecfce29311d08d2419135915de"
+        },
+        "artifacts/candidate_34/dev_populations/dev_b/labels.csv": {
+          "bytes": 341997,
+          "sha256": "9467ca0034f30c6d61f9383881ab768f124eb5a3c93e7153dd93c2dcedb3de92"
+        },
+        "artifacts/candidate_34/dev_populations/dev_b/profiles.json": {
+          "bytes": 126005,
+          "sha256": "35afc9d6310a7912bdbd6dbd09712d58df4b65317bb870741a5ca04aef681d68"
+        },
+        "artifacts/candidate_34/dev_populations/dev_b/stats.json": {
+          "bytes": 27273,
+          "sha256": "dae8f9626f350d993d3ac9ef3a2870683a9758b10d11f776965860345493bde8"
+        },
+        "artifacts/candidate_34/dev_populations/dev_b/hard_normal_metadata.csv": {
+          "bytes": 15127,
+          "sha256": "0f44f456be8dba1a63a07ab3bd7daa7ac67dfc9781e072f6062a2286b8fd4f25"
+        },
+        "artifacts/candidate_34/dev_populations/dev_b/campaign_diversity.csv": {
+          "bytes": 8060,
+          "sha256": "eb9884b0282ce854cee9dddd9a3815719d6660e86bead45d19c21b6a184e1c96"
+        }
+      }
+    },
+    "DEV-C": {
+      "stats": {
+        "namespace": "DEV-C",
+        "seed": 3403,
+        "event_count": 14310,
+        "normal_count": 14043,
+        "malicious_count": 267,
+        "hard_normal_count": 348,
+        "per_class_event_count": {
+          "normal": 14023,
+          "lateral_movement": 125,
+          "brute_force": 31,
+          "credential_stuffing": 29,
+          "low_and_slow_exfiltration": 22,
+          "impossible_travel": 20,
+          "device_spoofing": 20,
+          "credential_misuse": 20,
+          "insider_drift": 20
+        },
+        "campaign_count": 91,
+        "per_class_campaign_count": {
+          "credential_misuse": 20,
+          "device_spoofing": 20,
+          "impossible_travel": 20,
+          "lateral_movement": 20,
+          "credential_stuffing": 4,
+          "low_and_slow_exfiltration": 4,
+          "brute_force": 3
+        },
+        "campaigns": [
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0001",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 12,
+            "start_time": "2026-10-01T03:02:16.012069",
+            "end_time": "2026-10-01T03:02:52.012069"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0002",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 8,
+            "start_time": "2026-10-01T16:54:38.259959",
+            "end_time": "2026-10-01T16:55:07.259959"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0003",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 11,
+            "start_time": "2026-10-01T10:45:47.077592",
+            "end_time": "2026-10-01T10:46:34.077592"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0004",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T05:30:34.045470",
+            "end_time": "2026-10-01T05:30:34.045470"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0005",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T19:05:57.237008",
+            "end_time": "2026-10-01T19:05:57.237008"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0006",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T07:11:54.094434",
+            "end_time": "2026-10-01T07:11:54.094434"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0007",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T17:37:58.972833",
+            "end_time": "2026-10-01T17:37:58.972833"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0008",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T12:49:50.187951",
+            "end_time": "2026-10-01T12:49:50.187951"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0009",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T09:36:01.566638",
+            "end_time": "2026-10-01T09:36:01.566638"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0010",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T09:49:50.733268",
+            "end_time": "2026-10-01T09:49:50.733268"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0011",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T05:54:02.722876",
+            "end_time": "2026-10-01T05:54:02.722876"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0012",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T11:22:37.856452",
+            "end_time": "2026-10-01T11:22:37.856452"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0013",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T03:19:58.704279",
+            "end_time": "2026-10-01T03:19:58.704279"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0014",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T10:59:22.248534",
+            "end_time": "2026-10-01T10:59:22.248534"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0015",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T05:27:07.454842",
+            "end_time": "2026-10-01T05:27:07.454842"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0016",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T05:15:54.272491",
+            "end_time": "2026-10-01T05:15:54.272491"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0017",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T06:25:52.559439",
+            "end_time": "2026-10-01T06:25:52.559439"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0018",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T04:29:11.552207",
+            "end_time": "2026-10-01T04:29:11.552207"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0019",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T07:25:06.570188",
+            "end_time": "2026-10-01T07:25:06.570188"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0020",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T09:59:07.491295",
+            "end_time": "2026-10-01T09:59:07.491295"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0021",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T04:40:46.285507",
+            "end_time": "2026-10-01T04:40:46.285507"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0022",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T03:33:06.916279",
+            "end_time": "2026-10-01T03:33:06.916279"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0023",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-01T14:34:49.671167",
+            "end_time": "2026-10-01T14:34:49.671167"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0024",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 7,
+            "start_time": "2026-10-01T08:06:37.291121",
+            "end_time": "2026-10-01T08:07:43.291121"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0025",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 8,
+            "start_time": "2026-10-01T08:42:29.353202",
+            "end_time": "2026-10-01T08:43:36.353202"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0026",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 8,
+            "start_time": "2026-10-01T16:57:17.827684",
+            "end_time": "2026-10-01T16:58:19.827684"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0027",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 6,
+            "start_time": "2026-10-01T16:22:35.404650",
+            "end_time": "2026-10-01T16:23:23.404650"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0028",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:58",
+            "end_time": "2026-10-02T02:30:58"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0029",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:28",
+            "end_time": "2026-10-02T02:30:28"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0030",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:27",
+            "end_time": "2026-10-02T02:30:27"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0031",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:49",
+            "end_time": "2026-10-02T02:30:49"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0032",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:01",
+            "end_time": "2026-10-02T02:30:01"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0033",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:24",
+            "end_time": "2026-10-02T02:30:24"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0034",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:03",
+            "end_time": "2026-10-02T02:30:03"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0035",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:35",
+            "end_time": "2026-10-02T02:30:35"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0036",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:00",
+            "end_time": "2026-10-02T02:30:00"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0037",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:47",
+            "end_time": "2026-10-02T02:30:47"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0038",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:00",
+            "end_time": "2026-10-02T02:30:00"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0039",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:51",
+            "end_time": "2026-10-02T02:30:51"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0040",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:44",
+            "end_time": "2026-10-02T02:30:44"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0041",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:59",
+            "end_time": "2026-10-02T02:30:59"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0042",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:03",
+            "end_time": "2026-10-02T02:30:03"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0043",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:44",
+            "end_time": "2026-10-02T02:30:44"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0044",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:47",
+            "end_time": "2026-10-02T02:30:47"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0045",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:54",
+            "end_time": "2026-10-02T02:30:54"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0046",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:33",
+            "end_time": "2026-10-02T02:30:33"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0047",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-02T02:30:17",
+            "end_time": "2026-10-02T02:30:17"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0048",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-10-01T12:40:37.801208",
+            "end_time": "2026-10-01T12:41:46.801208"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0049",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-10-01T03:43:23.575369",
+            "end_time": "2026-10-01T03:45:21.575369"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0050",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 7,
+            "start_time": "2026-10-01T04:55:50.014149",
+            "end_time": "2026-10-01T04:57:37.014149"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0051",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-10-01T07:59:45.791450",
+            "end_time": "2026-10-01T08:01:22.791450"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0052",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-10-01T02:20:25.736462",
+            "end_time": "2026-10-01T02:21:56.736462"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0053",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-10-01T09:58:19.025392",
+            "end_time": "2026-10-01T10:00:51.025392"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0054",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-10-01T11:59:02.760755",
+            "end_time": "2026-10-01T12:00:01.760755"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0055",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-10-01T08:16:07.587645",
+            "end_time": "2026-10-01T08:17:35.587645"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0056",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-10-01T04:57:39.540169",
+            "end_time": "2026-10-01T04:59:48.540169"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0057",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-10-01T09:52:28.914758",
+            "end_time": "2026-10-01T09:53:19.914758"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0058",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-10-01T15:40:06.322618",
+            "end_time": "2026-10-01T15:42:21.322618"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0059",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 6,
+            "start_time": "2026-10-01T08:01:08.031750",
+            "end_time": "2026-10-01T08:02:50.031750"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0060",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 6,
+            "start_time": "2026-10-01T10:29:46.654963",
+            "end_time": "2026-10-01T10:31:20.654963"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0061",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 7,
+            "start_time": "2026-10-01T02:46:03.066018",
+            "end_time": "2026-10-01T02:48:01.066018"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0062",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-10-01T15:59:19.741778",
+            "end_time": "2026-10-01T16:00:10.741778"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0063",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 7,
+            "start_time": "2026-10-01T11:48:37.963847",
+            "end_time": "2026-10-01T11:50:04.963847"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0064",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-10-01T18:24:13.353506",
+            "end_time": "2026-10-01T18:26:19.353506"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0065",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-10-01T17:04:35.360837",
+            "end_time": "2026-10-01T17:07:08.360837"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0066",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 6,
+            "start_time": "2026-10-01T16:26:11.884303",
+            "end_time": "2026-10-01T16:27:37.884303"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0067",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-10-01T10:30:19.304713",
+            "end_time": "2026-10-01T10:31:32.304713"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0068",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T07:56:41.507829",
+            "end_time": "2026-10-01T07:56:41.507829"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0069",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T10:11:00.064626",
+            "end_time": "2026-10-01T10:11:00.064626"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0070",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T12:18:00.018478",
+            "end_time": "2026-10-01T12:18:00.018478"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0071",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T17:39:05.712275",
+            "end_time": "2026-10-01T17:39:05.712275"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0072",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T13:48:08.282120",
+            "end_time": "2026-10-01T13:48:08.282120"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0073",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T17:46:15.242621",
+            "end_time": "2026-10-01T17:46:15.242621"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0074",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T10:00:27.570639",
+            "end_time": "2026-10-01T10:00:27.570639"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0075",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T16:39:02.943139",
+            "end_time": "2026-10-01T16:39:02.943139"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0076",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T12:19:03.530471",
+            "end_time": "2026-10-01T12:19:03.530471"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0077",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T11:11:36.282447",
+            "end_time": "2026-10-01T11:11:36.282447"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0078",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T07:21:01.984565",
+            "end_time": "2026-10-01T07:21:01.984565"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0079",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T12:08:13.220296",
+            "end_time": "2026-10-01T12:08:13.220296"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0080",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T03:59:46.081094",
+            "end_time": "2026-10-01T03:59:46.081094"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0081",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T14:20:50.454226",
+            "end_time": "2026-10-01T14:20:50.454226"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0082",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T11:13:15.421709",
+            "end_time": "2026-10-01T11:13:15.421709"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0083",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T06:41:50.535336",
+            "end_time": "2026-10-01T06:41:50.535336"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0084",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T04:09:39.645278",
+            "end_time": "2026-10-01T04:09:39.645278"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0085",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T17:30:07.159214",
+            "end_time": "2026-10-01T17:30:07.159214"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0086",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T12:04:59.942938",
+            "end_time": "2026-10-01T12:04:59.942938"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0087",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-01T06:50:14.122246",
+            "end_time": "2026-10-01T06:50:14.122246"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0088",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-10-01T23:57:48",
+            "end_time": "2026-10-04T23:02:45"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0089",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-10-01T01:49:43",
+            "end_time": "2026-10-04T19:15:36"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0090",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-10-01T21:10:06",
+            "end_time": "2026-10-05T21:43:57"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0091",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-10-01T23:31:41",
+            "end_time": "2026-10-06T23:40:57"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0092",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-10-02T17:15:00",
+            "end_time": "2026-10-06T21:15:36"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0093",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-10-02T17:15:08",
+            "end_time": "2026-10-06T21:15:27"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0094",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-10-02T17:15:33",
+            "end_time": "2026-10-06T21:15:02"
+          },
+          {
+            "campaign_id": "CAMP-DEV-C-DEVELOPMENT-0095",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-10-02T17:15:25",
+            "end_time": "2026-10-06T21:15:14"
+          }
+        ]
+      },
+      "files": {
+        "artifacts/candidate_34/dev_populations/dev_c/raw_events.csv": {
+          "bytes": 7285235,
+          "sha256": "9fb85691a0b0280987e633e92b3680c5869506d459bb7e88892707a9bd03d19b"
+        },
+        "artifacts/candidate_34/dev_populations/dev_c/labels.csv": {
+          "bytes": 511340,
+          "sha256": "dae06db45e3aa3fe5a210253a7fdbe1ea72275071a25d9782a0487c8f09b57c6"
+        },
+        "artifacts/candidate_34/dev_populations/dev_c/profiles.json": {
+          "bytes": 141653,
+          "sha256": "4213643053b291efc1a6c947f90689fa460154a45465c1c353b8eaf3a00dc556"
+        },
+        "artifacts/candidate_34/dev_populations/dev_c/stats.json": {
+          "bytes": 25662,
+          "sha256": "022c4d9e29a28ba13a7369470968ecde8754d3186d99eb18380ef2fa50c8c530"
+        },
+        "artifacts/candidate_34/dev_populations/dev_c/hard_normal_metadata.csv": {
+          "bytes": 14503,
+          "sha256": "7c073eac35674fcd07cec0ecb2ea950d7204f3ca60e8899c55083664456fe964"
+        },
+        "artifacts/candidate_34/dev_populations/dev_c/campaign_diversity.csv": {
+          "bytes": 7716,
+          "sha256": "bd156bfa089c2f90c3f41199ba3c2b60be18951123329b3f29cb3c95b4d58d06"
+        }
+      }
+    },
+    "DEV-D": {
+      "stats": {
+        "namespace": "DEV-D",
+        "seed": 3404,
+        "event_count": 15506,
+        "normal_count": 15348,
+        "malicious_count": 158,
+        "hard_normal_count": 312,
+        "per_class_event_count": {
+          "normal": 15328,
+          "brute_force": 28,
+          "credential_stuffing": 26,
+          "lateral_movement": 23,
+          "low_and_slow_exfiltration": 21,
+          "impossible_travel": 20,
+          "device_spoofing": 20,
+          "credential_misuse": 20,
+          "insider_drift": 20
+        },
+        "campaign_count": 75,
+        "per_class_campaign_count": {
+          "credential_misuse": 20,
+          "device_spoofing": 20,
+          "impossible_travel": 20,
+          "credential_stuffing": 4,
+          "lateral_movement": 4,
+          "low_and_slow_exfiltration": 4,
+          "brute_force": 3
+        },
+        "campaigns": [
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0001",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 9,
+            "start_time": "2026-10-15T03:19:21.521528",
+            "end_time": "2026-10-15T03:19:58.521528"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0002",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 10,
+            "start_time": "2026-10-15T18:05:45.915333",
+            "end_time": "2026-10-15T18:06:31.915333"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0003",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 9,
+            "start_time": "2026-10-15T11:21:01.037362",
+            "end_time": "2026-10-15T11:21:30.037362"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0004",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T06:27:35.309388",
+            "end_time": "2026-10-15T06:27:35.309388"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0005",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T14:29:50.012546",
+            "end_time": "2026-10-15T14:29:50.012546"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0006",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T13:37:10.221176",
+            "end_time": "2026-10-15T13:37:10.221176"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0007",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T04:19:46.582634",
+            "end_time": "2026-10-15T04:19:46.582634"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0008",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T13:52:44.605509",
+            "end_time": "2026-10-15T13:52:44.605509"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0009",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T13:23:24.117193",
+            "end_time": "2026-10-15T13:23:24.117193"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0010",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T18:15:44.674725",
+            "end_time": "2026-10-15T18:15:44.674725"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0011",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T15:35:07.393616",
+            "end_time": "2026-10-15T15:35:07.393616"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0012",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T05:44:41.693047",
+            "end_time": "2026-10-15T05:44:41.693047"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0013",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T07:22:35.048780",
+            "end_time": "2026-10-15T07:22:35.048780"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0014",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T13:33:48.757440",
+            "end_time": "2026-10-15T13:33:48.757440"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0015",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T14:55:36.877064",
+            "end_time": "2026-10-15T14:55:36.877064"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0016",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T06:06:37.841987",
+            "end_time": "2026-10-15T06:06:37.841987"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0017",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T18:11:09.195052",
+            "end_time": "2026-10-15T18:11:09.195052"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0018",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T14:24:33.325338",
+            "end_time": "2026-10-15T14:24:33.325338"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0019",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T11:12:24.311471",
+            "end_time": "2026-10-15T11:12:24.311471"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0020",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T13:28:22.148443",
+            "end_time": "2026-10-15T13:28:22.148443"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0021",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T11:51:31.214221",
+            "end_time": "2026-10-15T11:51:31.214221"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0022",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T14:01:57.366574",
+            "end_time": "2026-10-15T14:01:57.366574"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0023",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-10-15T14:41:25.601462",
+            "end_time": "2026-10-15T14:41:25.601462"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0024",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 7,
+            "start_time": "2026-10-15T03:25:15.947925",
+            "end_time": "2026-10-15T03:26:22.947925"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0025",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 7,
+            "start_time": "2026-10-15T13:58:40.291959",
+            "end_time": "2026-10-15T13:59:42.291959"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0026",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 6,
+            "start_time": "2026-10-15T17:09:49.884125",
+            "end_time": "2026-10-15T17:10:43.884125"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0027",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 6,
+            "start_time": "2026-10-15T10:29:19.596157",
+            "end_time": "2026-10-15T10:30:26.596157"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0028",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:06",
+            "end_time": "2026-10-16T02:30:06"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0029",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:16",
+            "end_time": "2026-10-16T02:30:16"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0030",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:01",
+            "end_time": "2026-10-16T02:30:01"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0031",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:42",
+            "end_time": "2026-10-16T02:30:42"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0032",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:30",
+            "end_time": "2026-10-16T02:30:30"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0033",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:50",
+            "end_time": "2026-10-16T02:30:50"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0034",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:26",
+            "end_time": "2026-10-16T02:30:26"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0035",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:58",
+            "end_time": "2026-10-16T02:30:58"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0036",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:35",
+            "end_time": "2026-10-16T02:30:35"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0037",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:12",
+            "end_time": "2026-10-16T02:30:12"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0038",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:58",
+            "end_time": "2026-10-16T02:30:58"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0039",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:35",
+            "end_time": "2026-10-16T02:30:35"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0040",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:24",
+            "end_time": "2026-10-16T02:30:24"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0041",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:20",
+            "end_time": "2026-10-16T02:30:20"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0042",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:53",
+            "end_time": "2026-10-16T02:30:53"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0043",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:28",
+            "end_time": "2026-10-16T02:30:28"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0044",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:59",
+            "end_time": "2026-10-16T02:30:59"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0045",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:26",
+            "end_time": "2026-10-16T02:30:26"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0046",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:20",
+            "end_time": "2026-10-16T02:30:20"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0047",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-10-16T02:30:23",
+            "end_time": "2026-10-16T02:30:23"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0048",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 6,
+            "start_time": "2026-10-15T03:22:53.514510",
+            "end_time": "2026-10-15T03:24:38.514510"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0049",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-10-15T11:50:03.608566",
+            "end_time": "2026-10-15T11:52:31.608566"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0050",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-10-15T15:26:33.533425",
+            "end_time": "2026-10-15T15:28:05.533425"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0051",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-10-15T16:35:43.832787",
+            "end_time": "2026-10-15T16:36:53.832787"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0052",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T10:16:23.385941",
+            "end_time": "2026-10-15T10:16:23.385941"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0053",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T18:30:36.466513",
+            "end_time": "2026-10-15T18:30:36.466513"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0054",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T15:18:17.035364",
+            "end_time": "2026-10-15T15:18:17.035364"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0055",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T08:02:45.350557",
+            "end_time": "2026-10-15T08:02:45.350557"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0056",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T06:53:15.436773",
+            "end_time": "2026-10-15T06:53:15.436773"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0057",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T14:15:02.950528",
+            "end_time": "2026-10-15T14:15:02.950528"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0058",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T12:11:57.576164",
+            "end_time": "2026-10-15T12:11:57.576164"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0059",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T04:31:39.165209",
+            "end_time": "2026-10-15T04:31:39.165209"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0060",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T14:00:19.114712",
+            "end_time": "2026-10-15T14:00:19.114712"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0061",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T14:12:58.228639",
+            "end_time": "2026-10-15T14:12:58.228639"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0062",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T16:29:11.873206",
+            "end_time": "2026-10-15T16:29:11.873206"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0063",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T16:44:41.212916",
+            "end_time": "2026-10-15T16:44:41.212916"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0064",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T06:11:23.678359",
+            "end_time": "2026-10-15T06:11:23.678359"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0065",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T17:25:25.035072",
+            "end_time": "2026-10-15T17:25:25.035072"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0066",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T06:54:59.673476",
+            "end_time": "2026-10-15T06:54:59.673476"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0067",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T06:42:14.308579",
+            "end_time": "2026-10-15T06:42:14.308579"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0068",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T16:10:29.594034",
+            "end_time": "2026-10-15T16:10:29.594034"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0069",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T18:33:31.575522",
+            "end_time": "2026-10-15T18:33:31.575522"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0070",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T15:50:08.585948",
+            "end_time": "2026-10-15T15:50:08.585948"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0071",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-10-15T12:39:13.558268",
+            "end_time": "2026-10-15T12:39:13.558268"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0072",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-10-15T23:51:16",
+            "end_time": "2026-10-19T17:07:49"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0073",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-10-15T22:36:38",
+            "end_time": "2026-10-18T22:46:23"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0074",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-10-15T02:24:17",
+            "end_time": "2026-10-19T02:22:28"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0075",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-10-15T23:46:01",
+            "end_time": "2026-10-18T23:52:17"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0076",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-10-16T17:15:33",
+            "end_time": "2026-10-20T21:15:24"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0077",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-10-16T17:15:44",
+            "end_time": "2026-10-20T21:15:19"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0078",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-10-16T17:15:35",
+            "end_time": "2026-10-20T21:15:57"
+          },
+          {
+            "campaign_id": "CAMP-DEV-D-DEVELOPMENT-0079",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-10-16T17:15:58",
+            "end_time": "2026-10-20T21:15:41"
+          }
+        ]
+      },
+      "files": {
+        "artifacts/candidate_34/dev_populations/dev_d/raw_events.csv": {
+          "bytes": 7870845,
+          "sha256": "228e58846fed68930dd6223f6e88deba62011ed7952e1325776a54f98c432b0b"
+        },
+        "artifacts/candidate_34/dev_populations/dev_d/labels.csv": {
+          "bytes": 549273,
+          "sha256": "394160724a8767c9cbfd54e13a87b95010becdcefec84aefd2a4a05e99b16dc8"
+        },
+        "artifacts/candidate_34/dev_populations/dev_d/profiles.json": {
+          "bytes": 169307,
+          "sha256": "7624d3b9f6d796883c527ad5973cc2fd3e1886c4ff8f8fcc5bb3cfcf4336ba09"
+        },
+        "artifacts/candidate_34/dev_populations/dev_d/stats.json": {
+          "bytes": 21403,
+          "sha256": "44c0a8018c701488ef0867881c7c8bcb7f92989b7ef4efc0aaeec7a689504245"
+        },
+        "artifacts/candidate_34/dev_populations/dev_d/hard_normal_metadata.csv": {
+          "bytes": 12895,
+          "sha256": "0d46e11ee192c40b7b3aed3851cecd3b67c1c4afad1a36ae2cd4057b31d167df"
+        },
+        "artifacts/candidate_34/dev_populations/dev_d/campaign_diversity.csv": {
+          "bytes": 6260,
+          "sha256": "087aef89c9dad3619594ccaa8b6f331fb001101852b81d0075dba93fc8c95de2"
+        }
+      }
+    },
+    "DEV-E": {
+      "stats": {
+        "namespace": "DEV-E",
+        "seed": 3405,
+        "event_count": 18364,
+        "normal_count": 18169,
+        "malicious_count": 195,
+        "hard_normal_count": 588,
+        "per_class_event_count": {
+          "normal": 18149,
+          "lateral_movement": 53,
+          "credential_stuffing": 28,
+          "brute_force": 28,
+          "impossible_travel": 25,
+          "low_and_slow_exfiltration": 21,
+          "device_spoofing": 20,
+          "credential_misuse": 20,
+          "insider_drift": 20
+        },
+        "campaign_count": 86,
+        "per_class_campaign_count": {
+          "impossible_travel": 25,
+          "credential_misuse": 20,
+          "device_spoofing": 20,
+          "lateral_movement": 10,
+          "credential_stuffing": 4,
+          "low_and_slow_exfiltration": 4,
+          "brute_force": 3
+        },
+        "campaigns": [
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0001",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 6,
+            "start_time": "2026-11-01T15:00:39.395753",
+            "end_time": "2026-11-01T15:00:56.395753"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0002",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 10,
+            "start_time": "2026-11-01T15:43:37.115616",
+            "end_time": "2026-11-01T15:44:06.115616"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0003",
+            "split": "development",
+            "anomaly_type": "brute_force",
+            "event_count": 12,
+            "start_time": "2026-11-01T07:21:33.942946",
+            "end_time": "2026-11-01T07:22:16.942946"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0004",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T06:54:32.495174",
+            "end_time": "2026-11-01T06:54:32.495174"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0005",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T16:42:25.345985",
+            "end_time": "2026-11-01T16:42:25.345985"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0006",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T15:01:17.837906",
+            "end_time": "2026-11-01T15:01:17.837906"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0007",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T15:38:58.039779",
+            "end_time": "2026-11-01T15:38:58.039779"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0008",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T17:19:18.816357",
+            "end_time": "2026-11-01T17:19:18.816357"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0009",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T07:52:26.847388",
+            "end_time": "2026-11-01T07:52:26.847388"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0010",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T12:35:51.406078",
+            "end_time": "2026-11-01T12:35:51.406078"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0011",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T15:14:37.769652",
+            "end_time": "2026-11-01T15:14:37.769652"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0012",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T16:39:18.845040",
+            "end_time": "2026-11-01T16:39:18.845040"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0013",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T18:09:41.732359",
+            "end_time": "2026-11-01T18:09:41.732359"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0014",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T16:11:00.316600",
+            "end_time": "2026-11-01T16:11:00.316600"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0015",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T06:41:36.754138",
+            "end_time": "2026-11-01T06:41:36.754138"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0016",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T16:23:32.542127",
+            "end_time": "2026-11-01T16:23:32.542127"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0017",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T06:44:27.085562",
+            "end_time": "2026-11-01T06:44:27.085562"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0018",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T16:25:16.658641",
+            "end_time": "2026-11-01T16:25:16.658641"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0019",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T03:37:35.745651",
+            "end_time": "2026-11-01T03:37:35.745651"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0020",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T08:01:22.442742",
+            "end_time": "2026-11-01T08:01:22.442742"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0021",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T17:25:42.028933",
+            "end_time": "2026-11-01T17:25:42.028933"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0022",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T16:59:26.415162",
+            "end_time": "2026-11-01T16:59:26.415162"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0023",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T14:07:52.371430",
+            "end_time": "2026-11-01T14:07:52.371430"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0024",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T15:47:42.245008",
+            "end_time": "2026-11-01T15:47:42.245008"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0025",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T09:02:22.061017",
+            "end_time": "2026-11-01T09:02:22.061017"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0026",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T05:44:46.517513",
+            "end_time": "2026-11-01T05:44:46.517513"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0027",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T19:23:56.734764",
+            "end_time": "2026-11-01T19:23:56.734764"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0028",
+            "split": "development",
+            "anomaly_type": "impossible_travel",
+            "event_count": 1,
+            "start_time": "2026-11-01T09:14:13.420586",
+            "end_time": "2026-11-01T09:14:13.420586"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0029",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 7,
+            "start_time": "2026-11-01T14:16:01.875656",
+            "end_time": "2026-11-01T14:17:09.875656"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0030",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 8,
+            "start_time": "2026-11-01T04:33:57.149586",
+            "end_time": "2026-11-01T04:35:02.149586"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0031",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 6,
+            "start_time": "2026-11-01T13:56:52.833164",
+            "end_time": "2026-11-01T13:57:41.833164"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0032",
+            "split": "development",
+            "anomaly_type": "credential_stuffing",
+            "event_count": 7,
+            "start_time": "2026-11-01T04:02:06.279879",
+            "end_time": "2026-11-01T04:03:17.279879"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0033",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:44",
+            "end_time": "2026-11-02T02:30:44"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0034",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:45",
+            "end_time": "2026-11-02T02:30:45"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0035",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:18",
+            "end_time": "2026-11-02T02:30:18"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0036",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:01",
+            "end_time": "2026-11-02T02:30:01"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0037",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:10",
+            "end_time": "2026-11-02T02:30:10"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0038",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:52",
+            "end_time": "2026-11-02T02:30:52"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0039",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:24",
+            "end_time": "2026-11-02T02:30:24"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0040",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:22",
+            "end_time": "2026-11-02T02:30:22"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0041",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:17",
+            "end_time": "2026-11-02T02:30:17"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0042",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:17",
+            "end_time": "2026-11-02T02:30:17"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0043",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:53",
+            "end_time": "2026-11-02T02:30:53"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0044",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:07",
+            "end_time": "2026-11-02T02:30:07"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0045",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:45",
+            "end_time": "2026-11-02T02:30:45"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0046",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:54",
+            "end_time": "2026-11-02T02:30:54"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0047",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:03",
+            "end_time": "2026-11-02T02:30:03"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0048",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:50",
+            "end_time": "2026-11-02T02:30:50"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0049",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:05",
+            "end_time": "2026-11-02T02:30:05"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0050",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:59",
+            "end_time": "2026-11-02T02:30:59"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0051",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:13",
+            "end_time": "2026-11-02T02:30:13"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0052",
+            "split": "development",
+            "anomaly_type": "credential_misuse",
+            "event_count": 1,
+            "start_time": "2026-11-02T02:30:27",
+            "end_time": "2026-11-02T02:30:27"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0053",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-11-01T08:55:20.339808",
+            "end_time": "2026-11-01T08:56:37.339808"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0054",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-11-01T07:22:30.068570",
+            "end_time": "2026-11-01T07:25:02.068570"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0055",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-11-01T02:44:02.911014",
+            "end_time": "2026-11-01T02:45:09.911014"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0056",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-11-01T16:38:51.099645",
+            "end_time": "2026-11-01T16:39:59.099645"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0057",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-11-01T04:31:10.800095",
+            "end_time": "2026-11-01T04:31:54.800095"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0058",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 4,
+            "start_time": "2026-11-01T16:27:02.097872",
+            "end_time": "2026-11-01T16:27:53.097872"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0059",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-11-01T08:29:45.909799",
+            "end_time": "2026-11-01T08:31:27.909799"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0060",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 5,
+            "start_time": "2026-11-01T05:09:10.512047",
+            "end_time": "2026-11-01T05:10:24.512047"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0061",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 6,
+            "start_time": "2026-11-01T13:53:08.979302",
+            "end_time": "2026-11-01T13:55:01.979302"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0062",
+            "split": "development",
+            "anomaly_type": "lateral_movement",
+            "event_count": 8,
+            "start_time": "2026-11-01T17:13:40.492921",
+            "end_time": "2026-11-01T17:16:09.492921"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0063",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T18:24:08.467334",
+            "end_time": "2026-11-01T18:24:08.467334"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0064",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T05:48:55.030145",
+            "end_time": "2026-11-01T05:48:55.030145"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0065",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T07:08:54.025480",
+            "end_time": "2026-11-01T07:08:54.025480"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0066",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T05:38:26.892811",
+            "end_time": "2026-11-01T05:38:26.892811"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0067",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T09:48:42.557978",
+            "end_time": "2026-11-01T09:48:42.557978"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0068",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T08:44:34.338122",
+            "end_time": "2026-11-01T08:44:34.338122"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0069",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T18:20:10.879391",
+            "end_time": "2026-11-01T18:20:10.879391"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0070",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T14:55:28.242658",
+            "end_time": "2026-11-01T14:55:28.242658"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0071",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T14:24:56.234157",
+            "end_time": "2026-11-01T14:24:56.234157"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0072",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T06:14:24.701427",
+            "end_time": "2026-11-01T06:14:24.701427"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0073",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T09:01:05.311832",
+            "end_time": "2026-11-01T09:01:05.311832"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0074",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T14:47:31.704232",
+            "end_time": "2026-11-01T14:47:31.704232"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0075",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T09:47:47.234359",
+            "end_time": "2026-11-01T09:47:47.234359"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0076",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T12:10:15.710261",
+            "end_time": "2026-11-01T12:10:15.710261"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0077",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T04:13:16.954735",
+            "end_time": "2026-11-01T04:13:16.954735"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0078",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T04:56:32.559452",
+            "end_time": "2026-11-01T04:56:32.559452"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0079",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T17:38:18.176572",
+            "end_time": "2026-11-01T17:38:18.176572"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0080",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T14:49:32.022137",
+            "end_time": "2026-11-01T14:49:32.022137"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0081",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T14:02:57.733595",
+            "end_time": "2026-11-01T14:02:57.733595"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0082",
+            "split": "development",
+            "anomaly_type": "device_spoofing",
+            "event_count": 1,
+            "start_time": "2026-11-01T07:48:32.812642",
+            "end_time": "2026-11-01T07:48:32.812642"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0083",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-11-01T22:51:33",
+            "end_time": "2026-11-04T22:00:43"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0084",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-11-01T23:29:43",
+            "end_time": "2026-11-04T23:35:27"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0085",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 6,
+            "start_time": "2026-11-01T01:12:52",
+            "end_time": "2026-11-04T19:07:02"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0086",
+            "split": "development",
+            "anomaly_type": "low_and_slow_exfiltration",
+            "event_count": 5,
+            "start_time": "2026-11-01T02:06:27",
+            "end_time": "2026-11-04T02:45:13"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0087",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-11-02T17:15:35",
+            "end_time": "2026-11-06T21:15:28"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0088",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-11-02T17:15:22",
+            "end_time": "2026-11-06T21:15:38"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0089",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-11-02T17:15:00",
+            "end_time": "2026-11-06T21:15:07"
+          },
+          {
+            "campaign_id": "CAMP-DEV-E-DEVELOPMENT-0090",
+            "split": "development",
+            "anomaly_type": "insider_drift",
+            "event_count": 5,
+            "start_time": "2026-11-02T17:15:11",
+            "end_time": "2026-11-06T21:15:00"
+          }
+        ]
+      },
+      "files": {
+        "artifacts/candidate_34/dev_populations/dev_e/raw_events.csv": {
+          "bytes": 9356282,
+          "sha256": "652ccf5421bb63b724b20b00e33550bd55c75a723c54ebb0012a8304c147d708"
+        },
+        "artifacts/candidate_34/dev_populations/dev_e/labels.csv": {
+          "bytes": 650646,
+          "sha256": "ce6c3a60b3bb18b70ca09805fa94f035f6e6cd5064d2fefdcd4b9dcad16d0078"
+        },
+        "artifacts/candidate_34/dev_populations/dev_e/profiles.json": {
+          "bytes": 204094,
+          "sha256": "85f4e130b234404048cec775bcf3481cf1244b2ac903cfd4f792bc351272b698"
+        },
+        "artifacts/candidate_34/dev_populations/dev_e/stats.json": {
+          "bytes": 24336,
+          "sha256": "326752d91b74cd24cd11da57b21b834a2217b6afba8e67317b02c3d240da420c"
+        },
+        "artifacts/candidate_34/dev_populations/dev_e/hard_normal_metadata.csv": {
+          "bytes": 24511,
+          "sha256": "0059527aa16b75a5350bed26931e0b54cb3246405629cb6866aa961fa73508f3"
+        },
+        "artifacts/candidate_34/dev_populations/dev_e/campaign_diversity.csv": {
+          "bytes": 7193,
+          "sha256": "ae7b24b598cf8dccff1f9160195c81d3310bac49a615660133e15cbe0b8c5e03"
+        }
+      }
+    }
+  },
+  "integrity": {
+    "status": "PASS",
+    "existing_hld_opened": false,
+    "population_checks": {
+      "DEV-A": {
+        "event_ids_unique": true,
+        "label_event_ids_unique": true,
+        "raw_label_event_ids_match": true,
+        "labels_absent_from_raw": true,
+        "campaign_ids_namespaced": true
+      },
+      "DEV-B": {
+        "event_ids_unique": true,
+        "label_event_ids_unique": true,
+        "raw_label_event_ids_match": true,
+        "labels_absent_from_raw": true,
+        "campaign_ids_namespaced": true
+      },
+      "DEV-C": {
+        "event_ids_unique": true,
+        "label_event_ids_unique": true,
+        "raw_label_event_ids_match": true,
+        "labels_absent_from_raw": true,
+        "campaign_ids_namespaced": true
+      },
+      "DEV-D": {
+        "event_ids_unique": true,
+        "label_event_ids_unique": true,
+        "raw_label_event_ids_match": true,
+        "labels_absent_from_raw": true,
+        "campaign_ids_namespaced": true
+      },
+      "DEV-E": {
+        "event_ids_unique": true,
+        "label_event_ids_unique": true,
+        "raw_label_event_ids_match": true,
+        "labels_absent_from_raw": true,
+        "campaign_ids_namespaced": true
+      }
+    },
+    "maximum_true_identifier_overlap": 0,
+    "overlap_evidence": "artifacts/candidate_34/dev_identifier_overlap.csv",
+    "overlap_evidence_hash": {
+      "bytes": 5816,
+      "sha256": "891423f378d6902ac75e9b111b5be1219cd8b3b11e2da77fb885e12ece5b2c70"
+    }
+  }
+}

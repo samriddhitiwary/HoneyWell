@@ -1,40 +1,136 @@
-# Python compilation
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+config/local*.yaml
+config/*.local.yaml
+credentials*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Python bytecode and tool caches
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+.ipynb_checkpoints/
 
-# Environments
+# Coverage output
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Python environments
 .venv/
 venv/
 ENV/
 env/
 
-# Databases & local stores
-*.db
-*.sqlite
-data/processed/
-data/ground_truth/
-data/raw/*.csv
-data/raw/*.json
-!data/raw/entity_profiles.json
-!data/raw/dataset_stats.json
-
-# Model Stores
-models_store/*.joblib
-models_store/*.pth
-
-# OS
-.DS_Store
-
-# Distribution package
+# Distribution and package output
 dist/
 build/
 *.egg-info/
+*.whl
+*.zip
 
-node_modules/
-venv/
-__pycache__/
-*.pyc
-.env
+# Databases and local state
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# Generated datasets and label stores
+data/processed/
+data/ground_truth/
+data/interim/
+data/external/
+data/raw/*.csv
+data/raw/*.json
+data/raw/*.jsonl
+data/raw/*.parquet
+data/raw/*.arrow
+data/raw/*.feather
+data/raw/*.gz
+data/raw/*.zip
+!data/raw/entity_profiles.json
+!data/raw/dataset_stats.json
+
+# Runtime model stores (accepted frozen evidence under artifacts/ is retained)
+models_store/*.joblib
+models_store/*.pth
+models_store/*.pt
+models_store/*.ckpt
+models_store/*.onnx
+models_store/*.pkl
+models_store/*.pickle
+models_store/*.skops
+models_store/candidate_34/
+
+# Transient experiment and rendering output
+artifacts/model_experiments/
+artifacts/frozen_candidate_33/report_render/
+artifacts/test_run.txt
+*.out
+*.err
+*.log
+*.pid
+*.pid.lock
+
+# Candidate 34 generated data and prediction caches. Compact manifests,
+# metrics, reports, and the accepted frozen package remain eligible for Git.
+artifacts/candidate_34/dev_populations/
+artifacts/candidate_34/features/
+artifacts/candidate_34/baseline_predictions/
+artifacts/candidate_34/classifier_predictions/
+artifacts/candidate_34/fusion_predictions/
+artifacts/candidate_34/hld2/raw_events.csv
+artifacts/candidate_34/hld2/labels.csv
+artifacts/candidate_34/hld2/profiles.json
+artifacts/candidate_34/hld2/features.parquet
+artifacts/candidate_34/hld2/raw_predictions.parquet
+artifacts/candidate_34/hld2/hard_normal_metadata.csv
+artifacts/candidate_34/hld2/campaign_diversity.csv
+
+# Large regenerated Candidate 33 holdout artifacts
+artifacts/frozen_candidate_33/hld_features.parquet
+artifacts/frozen_candidate_33/hld_raw_predictions.parquet
+
+# Temporary and backup files
 tmp/
+temp/
+.cache/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+~$*
 
+# JavaScript dependencies and caches
+node_modules/
+.npm/
+.yarn/cache/
+.pnpm-store/
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

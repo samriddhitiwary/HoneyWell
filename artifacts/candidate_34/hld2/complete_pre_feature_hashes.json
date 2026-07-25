@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "recorded_before_feature_generation_and_scoring": true,
+  "packaging_completion_note": "The unchanged development-time rules thresholds were copied into the freeze package after HLD2 generation but before feature generation or scoring; no algorithm value changed.",
+  "files": {
+    "artifacts/candidate_34/hld2/raw_events.csv": {
+      "bytes": 8871791,
+      "sha256": "9130d9a1d9818bdfa076121fff256295f2618fc666cb04e119a1b8994a5ecc68"
+    },
+    "artifacts/candidate_34/hld2/labels.csv": {
+      "bytes": 611247,
+      "sha256": "d6522a1d90fa8c0595d6f226f7c5d9a3603f5c00df9766e649e73e2550e23605"
+    },
+    "artifacts/candidate_34/hld2/generation_manifest.json": {
+      "bytes": 32533,
+      "sha256": "8c3626b4411e1886d2af4f0e93cbb3d5892aad96185368bf65cb11e0ec182296"
+    },
+    "artifacts/candidate_34/hld2/integrity_report.json": {
+      "bytes": 604,
+      "sha256": "e3655342607f92092a195bee31a0134a11583053b6e747df55eb1d3b8104ac53"
+    },
+    "artifacts/frozen_candidate_34/manifest.json": {
+      "bytes": 5070,
+      "sha256": "a4218d0fca73a10320a0c134832526de2b20f34c3cfe5820770d29b3f56de732"
+    },
+    "artifacts/frozen_candidate_34/attack_classifier.joblib": {
+      "bytes": 5951336,
+      "sha256": "9d212c2afbb06a299a2fe1de495301f1d88358975ff4ee2bf4e74c92de75d647"
+    },
+    "artifacts/frozen_candidate_34/isolation_forest.joblib": {
+      "bytes": 2326581,
+      "sha256": "b50fb76bb1b21979cba6c22cf992c771b6c5f64d2e8aeb3bff2b36e91dd7310e"
+    },
+    "artifacts/frozen_candidate_34/gru_sequence.pth": {
+      "bytes": 24977,
+      "sha256": "0986f075dac9337c91158097124e784bc2c20b5bba6b80da502a8de9dd4888a0"
+    },
+    "artifacts/frozen_candidate_34/gru_config.json": {
+      "bytes": 509,
+      "sha256": "4c3177e93ecafe2f28b7d32a6cd94293e1ecae193356236957abb466323496fc"
+    },
+    "artifacts/frozen_candidate_34/fusion_config.json": {
+      "bytes": 9146,
+      "sha256": "0be367a090c976ca7ae1c33c9ee2c52cc9093ef3ed674558da01849ba7e960e1"
+    },
+    "artifacts/frozen_candidate_34/feature_schema.json": {
+      "bytes": 16435,
+      "sha256": "34358d1b73180466f38e50cc7ab506c8de421aa423086f3fda84f124a002d6bf"
+    },
+    "artifacts/frozen_candidate_34/classifier_features.json": {
+      "bytes": 2724,
+      "sha256": "24070384739262fa8fca789a3efd403b26b3dfefa075b8a8e463430505c0a17f"
+    },
+    "artifacts/frozen_candidate_34/rules_thresholds.yaml": {
+      "bytes": 952,
+      "sha256": "d8c6db060ae804704c42dc1d26fbdf6c1a08b1348b47d49f7338f0f4541a0724"
+    },
+    "artifacts/frozen_candidate_34/observed_entity_profiles.json": {
+      "bytes": 108205,
+      "sha256": "63e3ef28acb2e0aaa1e81a7e6d6181a99a7dfee99aace4857f8dd362568e3ed3"
+    },
+    "artifacts/frozen_candidate_34/observed_peer_profiles.json": {
+      "bytes": 47949,
+      "sha256": "1f63ad2cba38a9cc830d201c666c21e00e6e1490142b9464f6ef57b1d233512d"
+    },
+    "artifacts/frozen_candidate_34/observed_global_profiles.json": {
+      "bytes": 24581,
+      "sha256": "39fad527a42d6c8134382a8ee600681c6c3eb010f14ba93cf8b397666cd6127d"
+    }
+  }
+}

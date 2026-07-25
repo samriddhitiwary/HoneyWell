@@ -1,0 +1,10 @@
+Candidate 34 freeze and reproducibility commands
+
+$env:PYTHONPATH='src'
+python scripts/freeze_candidate_34.py
+python scripts/verify_frozen_candidate_34.py
+pytest -q tests --junitxml=artifacts/frozen_candidate_34/regression_tests.xml
+python scripts/verify_frozen_candidate_34.py
+
+Candidate 34 development and selection did not access or rescore the existing
+HLD. HLD2 must be generated only after the commands above pass.

@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "candidate": 34,
+  "population": "HLD2",
+  "one_time_scoring": true,
+  "candidate_changed_after_scoring": false,
+  "binary": {
+    "precision": 0.6993006993006993,
+    "recall": 0.8403361344537815,
+    "f1": 0.7633587786259541,
+    "pr_auc": 0.7942148271632568,
+    "roc_auc": 0.9716918709781697,
+    "fpr": 0.004923006468601523,
+    "false_negative_rate": 0.15966386554621848,
+    "accuracy": 0.9929971197831367,
+    "balanced_accuracy": 0.91770656399259,
+    "mcc": 0.7631400385511498,
+    "tp": 200,
+    "fp": 86,
+    "tn": 17383,
+    "fn": 38,
+    "alerts_per_10000": 161.5180437115265
+  },
+  "alert_budget": [
+    {
+      "budget_fraction": 0.005,
+      "alerts": 89,
+      "true_positives": 84,
+      "false_positives": 5,
+      "precision": 0.9438202247191011,
+      "recall": 0.35294117647058826
+    },
+    {
+      "budget_fraction": 0.01,
+      "alerts": 178,
+      "true_positives": 142,
+      "false_positives": 36,
+      "precision": 0.797752808988764,
+      "recall": 0.5966386554621849
+    },
+    {
+      "budget_fraction": 0.02,
+      "alerts": 355,
+      "true_positives": 208,
+      "false_positives": 147,
+      "precision": 0.5859154929577465,
+      "recall": 0.8739495798319328
+    }
+  ],
+  "campaign": {
+    "campaign_precision": 0.6211180124223602,
+    "campaign_recall": 0.7916666666666666,
+    "malicious_campaigns": 96,
+    "malicious_campaigns_surfaced": 76,
+    "alert_correlation_keys": 161,
+    "duplicate_alert_reduction": 0.4370629370629371
+  },
+  "per_class": [
+    {
+      "attack_class": "brute_force",
+      "support": 27,
+      "binary_detected": 27,
+      "binary_recall": 1.0,
+      "category_tp": 26,
+      "category_fp": 0,
+      "category_fn": 1,
+      "category_precision": 1.0,
+      "category_recall": 0.9629629629629629,
+      "category_f1": 0.9811320754716981
+    },
+    {
+      "attack_class": "credential_misuse",
+      "support": 20,
+      "binary_detected": 15,
+      "binary_recall": 0.75,
+      "category_tp": 12,
+      "category_fp": 0,
+      "category_fn": 8,
+      "category_precision": 1.0,
+      "category_recall": 0.6,
+      "category_f1": 0.7499999999999999
+    },
+    {
+      "attack_class": "credential_stuffing",
+      "support": 26,
+      "binary_detected": 26,
+      "binary_recall": 1.0,
+      "category_tp": 26,
+      "category_fp": 2,
+      "category_fn": 0,
+      "category_precision": 0.9285714285714286,
+      "category_recall": 1.0,
+      "category_f1": 0.962962962962963
+    },
+    {
+      "attack_class": "device_spoofing",
+      "support": 20,
+      "binary_detected": 17,
+      "binary_recall": 0.85,
+      "category_tp": 12,
+      "category_fp": 8,
+      "category_fn": 8,
+      "category_precision": 0.6,
+      "category_recall": 0.6,
+      "category_f1": 0.6
+    },
+    {
+      "attack_class": "impossible_travel",
+      "support": 30,
+      "binary_detected": 18,
+      "binary_recall": 0.6,
+      "category_tp": 14,
+      "category_fp": 57,
+      "category_fn": 16,
+      "category_precision": 0.19718309859154928,
+      "category_recall": 0.4666666666666667,
+      "category_f1": 0.2772277227722772
+    },
+    {
+      "attack_class": "lateral_movement",
+      "support": 93,
+      "binary_detected": 75,
+      "binary_recall": 0.8064516129032258,
+      "category_tp": 74,
+      "category_fp": 12,
+      "category_fn": 19,
+      "category_precision": 0.8604651162790697,
+      "category_recall": 0.7956989247311828,
+      "category_f1": 0.8268156424581005
+    },
+    {
+      "attack_class": "low_and_slow_exfiltration",
+      "support": 22,
+      "binary_detected": 22,
+      "binary_recall": 1.0,
+      "category_tp": 21,
+      "category_fp": 2,
+      "category_fn": 1,
+      "category_precision": 0.9130434782608695,
+      "category_recall": 0.9545454545454546,
+      "category_f1": 0.9333333333333332
+    }
+  ],
+  "unknown": {
+    "explicit_unknown_support": 0,
+    "unknown_routed_alerts": 20,
+    "false_unknown_rate_on_normal": 0.0008014196576793176,
+    "known_attacks_routed_unknown": 6
+  },
+  "prediction_file": {
+    "bytes": 1033981,
+    "sha256": "b3f3a021d555d977a0ca3935c71410bd2cee06d5daaac19953b983fea7564623"
+  },
+  "label_file": {
+    "bytes": 611247,
+    "sha256": "d6522a1d90fa8c0595d6f226f7c5d9a3603f5c00df9766e649e73e2550e23605"
+  }
+}

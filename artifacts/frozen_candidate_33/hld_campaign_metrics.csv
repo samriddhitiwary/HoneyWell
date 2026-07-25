@@ -1,0 +1,2 @@
+campaign_precision,campaign_recall,malicious_campaigns_total,malicious_campaigns_surfaced,raw_alert_count,correlated_alert_group_count,duplicate_alert_reduction_count,duplicate_alert_reduction,campaign_precision_definition
+0.6546762589928058,0.8266666666666667,75,62,200,139,61,0.305,Predicted correlation groups containing at least one malicious event divided by all predicted correlation groups.

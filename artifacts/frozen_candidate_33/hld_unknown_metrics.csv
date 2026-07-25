@@ -1,0 +1,2 @@
+unknown_support,unknown_precision,unknown_recall,unknown_f1,false_unknown_rate_on_normal_events,known_attacks_routed_unknown,known_attack_routed_unknown_rate,tp,fp,tn,fn,routing_definition
+0,0.0,0.0,0.0,0.001367053998632946,7,0.04487179487179487,0,19,8915,0,A binary alert whose frozen calibrated classifier predicts normal is routed as suspicious_unknown; no HLD-derived routing threshold is used.

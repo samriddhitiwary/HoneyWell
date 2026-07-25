@@ -1,0 +1,80 @@
+{
+  "created_before_scoring": true,
+  "files": {
+    "data/raw/holdout_events.csv": {
+      "path": "data/raw/holdout_events.csv",
+      "bytes": 3856828,
+      "sha256": "277415c008841b0ae59ff731d32016b0ff220de28f8d67fb83b1634f60b4e515"
+    },
+    "data/ground_truth/holdout_labels.csv": {
+      "path": "data/ground_truth/holdout_labels.csv",
+      "bytes": 300258,
+      "sha256": "e85ad97a37742002364ff706a803d697213dc0934b5ab09faf0a10a2ef789730"
+    },
+    "data/processed/holdout_features.parquet": {
+      "path": "data/processed/holdout_features.parquet",
+      "bytes": 997854,
+      "sha256": "868a0fd9cabe56c72575c737e52c344c07117daf3a51b9236df58e559b30e4a2"
+    },
+    "data/raw/holdout_profiles.json": {
+      "path": "data/raw/holdout_profiles.json",
+      "bytes": 120543,
+      "sha256": "e0c60008bb0b62e321b72335fb287abf759c071699452bacf735140815accaba"
+    },
+    "data/raw/holdout_stats.json": {
+      "path": "data/raw/holdout_stats.json",
+      "bytes": 20470,
+      "sha256": "644cf421417826615f34b85033fe9c55a06991dde748e699bea612180d23ad16"
+    },
+    "artifacts/frozen_candidate_33/feature_schema.json": {
+      "path": "artifacts/frozen_candidate_33/feature_schema.json",
+      "bytes": 11375,
+      "sha256": "29bb29f3af0fadc0a092032804fc0366992b30ca131fa9b0b7c4e9a75073f268"
+    },
+    "artifacts/frozen_candidate_33/final_configuration.json": {
+      "path": "artifacts/frozen_candidate_33/final_configuration.json",
+      "bytes": 1803,
+      "sha256": "22d6abd1282f3392a181708c5a5a34c650443661551d18ecaef967ffc6dcfd10"
+    },
+    "artifacts/frozen_candidate_33/fusion_config.json": {
+      "path": "artifacts/frozen_candidate_33/fusion_config.json",
+      "bytes": 1234,
+      "sha256": "7c1e8400c82b093b7826489e976aac2178c0d1974db2fcc3e302af836166e34b"
+    },
+    "artifacts/frozen_candidate_33/isolation_forest.joblib": {
+      "path": "artifacts/frozen_candidate_33/isolation_forest.joblib",
+      "bytes": 2326581,
+      "sha256": "b50fb76bb1b21979cba6c22cf992c771b6c5f64d2e8aeb3bff2b36e91dd7310e"
+    },
+    "artifacts/frozen_candidate_33/gru_sequence.pth": {
+      "path": "artifacts/frozen_candidate_33/gru_sequence.pth",
+      "bytes": 24977,
+      "sha256": "0986f075dac9337c91158097124e784bc2c20b5bba6b80da502a8de9dd4888a0"
+    },
+    "artifacts/frozen_candidate_33/anomaly_classifier.joblib": {
+      "path": "artifacts/frozen_candidate_33/anomaly_classifier.joblib",
+      "bytes": 4064085,
+      "sha256": "3bfb2b89256c3682d3fefbe5e3c874d7307a78a5f488d8049d6d53752c2809f2"
+    },
+    "artifacts/frozen_candidate_33/observed_entity_profiles.json": {
+      "path": "artifacts/frozen_candidate_33/observed_entity_profiles.json",
+      "bytes": 108205,
+      "sha256": "63e3ef28acb2e0aaa1e81a7e6d6181a99a7dfee99aace4857f8dd362568e3ed3"
+    },
+    "artifacts/frozen_candidate_33/observed_peer_profiles.json": {
+      "path": "artifacts/frozen_candidate_33/observed_peer_profiles.json",
+      "bytes": 47949,
+      "sha256": "1f63ad2cba38a9cc830d201c666c21e00e6e1490142b9464f6ef57b1d233512d"
+    },
+    "artifacts/frozen_candidate_33/observed_global_profiles.json": {
+      "path": "artifacts/frozen_candidate_33/observed_global_profiles.json",
+      "bytes": 24581,
+      "sha256": "39fad527a42d6c8134382a8ee600681c6c3eb010f14ba93cf8b397666cd6127d"
+    },
+    "artifacts/frozen_candidate_33/hld_features.parquet": {
+      "path": "artifacts/frozen_candidate_33/hld_features.parquet",
+      "bytes": 1445112,
+      "sha256": "6dbdeab4a92a0105bfcc15f5f42c01537d9035a60bb0c01946be64e239fdc6ad"
+    }
+  }
+}

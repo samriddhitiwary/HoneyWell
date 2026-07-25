@@ -1,0 +1,186 @@
+{
+  "artifacts/candidate_34/features/chr_features.parquet": {
+    "bytes": 5385137,
+    "sha256": "b679c4aa596686c77a6e49395424217dfc73477d2418247158eb3047fda5b7d6"
+  },
+  "artifacts/candidate_34/features/vld_features.parquet": {
+    "bytes": 1860626,
+    "sha256": "b185103c4001e9c91b4dd8afbed5dafad7d3893c02c9d8565c589ed16770a966"
+  },
+  "artifacts/candidate_34/features/cld_features.parquet": {
+    "bytes": 1185695,
+    "sha256": "edda610acca24c8d52db74e1f1e79db4ac114e4c03abe9868a3858e2aee62550"
+  },
+  "artifacts/candidate_34/features/dev_a_features.parquet": {
+    "bytes": 2441558,
+    "sha256": "5e69b8fba8fdcc2bd126d74693e08e07f53d7e97216187029246c4f4d9069bb7"
+  },
+  "artifacts/candidate_34/features/dev_b_features.parquet": {
+    "bytes": 1889571,
+    "sha256": "2bb26e92e5c8fa1839ec728f72e67c66c1020fa6fe772ab72842cd5a6f875022"
+  },
+  "artifacts/candidate_34/features/dev_c_features.parquet": {
+    "bytes": 2808995,
+    "sha256": "a847fead068f5ae36605fbc728a48e28bae55c9c6eeb31aba43d1b807ef74d2c"
+  },
+  "artifacts/candidate_34/features/dev_d_features.parquet": {
+    "bytes": 3012252,
+    "sha256": "c32ee8b05796fda1a0f0e80509275a70faca417537494b0cb77bf3ff62b243c0"
+  },
+  "artifacts/candidate_34/features/dev_e_features.parquet": {
+    "bytes": 3667019,
+    "sha256": "4da56e7ef50c4248a7165fbfd3bc02e4ba19c36c62303391894256349dd2c445"
+  },
+  "artifacts/candidate_34/baseline_predictions/chr_predictions.parquet": {
+    "bytes": 1663752,
+    "sha256": "8f16a18f4328282a00bc7178b326034dd12480aceac0239a31c31a5e199d3f35"
+  },
+  "artifacts/candidate_34/baseline_predictions/vld_predictions.parquet": {
+    "bytes": 659038,
+    "sha256": "753965abeca0a0b8bec191c392c47904b0028879776113adfe851ad8ae07e422"
+  },
+  "artifacts/candidate_34/baseline_predictions/cld_predictions.parquet": {
+    "bytes": 340489,
+    "sha256": "6fa9ce4d36f9df294b22718ec9f39973d9e1546f0e0a463589ad25b941d27994"
+  },
+  "artifacts/candidate_34/baseline_predictions/dev_a_predictions.parquet": {
+    "bytes": 825712,
+    "sha256": "3703c1502f54d3ee6a4e226b72e299ad08a7ca4b3fa58994435043c8e127c169"
+  },
+  "artifacts/candidate_34/baseline_predictions/dev_b_predictions.parquet": {
+    "bytes": 646383,
+    "sha256": "29b7804ad6645365ccd8e0f70648997e36216aad86752ff22023b7c7a00a88a6"
+  },
+  "artifacts/candidate_34/baseline_predictions/dev_c_predictions.parquet": {
+    "bytes": 959773,
+    "sha256": "c7ec04d43c4963071bb2bf50971e087b2b1ed33ab1012d7b8319e0ea1dc2ff5c"
+  },
+  "artifacts/candidate_34/baseline_predictions/dev_d_predictions.parquet": {
+    "bytes": 1036181,
+    "sha256": "968d1bda156f6ca26f8b084922d96846f9244272322723ed4b1ea5767e9a6fbc"
+  },
+  "artifacts/candidate_34/baseline_predictions/dev_e_predictions.parquet": {
+    "bytes": 1271205,
+    "sha256": "6d7f5cb0e4ed9aa1afe7b932196ffe2909e3fa384dec56cff570745d666a8a5e"
+  },
+  "artifacts/candidate_34/dev_populations/dev_a/raw_events.csv": {
+    "bytes": 6353236,
+    "sha256": "2adec2fecb6200366f87d151eb301793992c0edd7160d6d7350620ee915c0f9e"
+  },
+  "artifacts/candidate_34/dev_populations/dev_a/labels.csv": {
+    "bytes": 445845,
+    "sha256": "1872d437a68071ee26cb3fcf8476c947f6dbb8d94770560d9749d8fa7a8d7677"
+  },
+  "artifacts/candidate_34/dev_populations/dev_a/profiles.json": {
+    "bytes": 141097,
+    "sha256": "b25408929df3518a8a86a5eca75f7df0e8d1644fdc2f7587657a74baa9b93ce9"
+  },
+  "artifacts/candidate_34/dev_populations/dev_a/stats.json": {
+    "bytes": 21403,
+    "sha256": "7d61d4ea9a53c86191e17cc0062518d70d653db46bad79dd16e9b37d0e8ede4f"
+  },
+  "artifacts/candidate_34/dev_populations/dev_a/hard_normal_metadata.csv": {
+    "bytes": 6463,
+    "sha256": "23f48517f01a942076a1dcab5d572c1a1b2614c9b0a7b9954ab6894c0c3bf227"
+  },
+  "artifacts/candidate_34/dev_populations/dev_a/campaign_diversity.csv": {
+    "bytes": 6279,
+    "sha256": "fb17487eae157d744660a59cf138de3354b27e76539876e95d7ee3150be2b09c"
+  },
+  "artifacts/candidate_34/dev_populations/dev_b/raw_events.csv": {
+    "bytes": 4828038,
+    "sha256": "13ebf3c8795b98b1d20162e2831c37c0943b07ecfce29311d08d2419135915de"
+  },
+  "artifacts/candidate_34/dev_populations/dev_b/labels.csv": {
+    "bytes": 341997,
+    "sha256": "9467ca0034f30c6d61f9383881ab768f124eb5a3c93e7153dd93c2dcedb3de92"
+  },
+  "artifacts/candidate_34/dev_populations/dev_b/profiles.json": {
+    "bytes": 126005,
+    "sha256": "35afc9d6310a7912bdbd6dbd09712d58df4b65317bb870741a5ca04aef681d68"
+  },
+  "artifacts/candidate_34/dev_populations/dev_b/stats.json": {
+    "bytes": 27273,
+    "sha256": "dae8f9626f350d993d3ac9ef3a2870683a9758b10d11f776965860345493bde8"
+  },
+  "artifacts/candidate_34/dev_populations/dev_b/hard_normal_metadata.csv": {
+    "bytes": 15127,
+    "sha256": "0f44f456be8dba1a63a07ab3bd7daa7ac67dfc9781e072f6062a2286b8fd4f25"
+  },
+  "artifacts/candidate_34/dev_populations/dev_b/campaign_diversity.csv": {
+    "bytes": 8060,
+    "sha256": "eb9884b0282ce854cee9dddd9a3815719d6660e86bead45d19c21b6a184e1c96"
+  },
+  "artifacts/candidate_34/dev_populations/dev_c/raw_events.csv": {
+    "bytes": 7285235,
+    "sha256": "9fb85691a0b0280987e633e92b3680c5869506d459bb7e88892707a9bd03d19b"
+  },
+  "artifacts/candidate_34/dev_populations/dev_c/labels.csv": {
+    "bytes": 511340,
+    "sha256": "dae06db45e3aa3fe5a210253a7fdbe1ea72275071a25d9782a0487c8f09b57c6"
+  },
+  "artifacts/candidate_34/dev_populations/dev_c/profiles.json": {
+    "bytes": 141653,
+    "sha256": "4213643053b291efc1a6c947f90689fa460154a45465c1c353b8eaf3a00dc556"
+  },
+  "artifacts/candidate_34/dev_populations/dev_c/stats.json": {
+    "bytes": 25662,
+    "sha256": "022c4d9e29a28ba13a7369470968ecde8754d3186d99eb18380ef2fa50c8c530"
+  },
+  "artifacts/candidate_34/dev_populations/dev_c/hard_normal_metadata.csv": {
+    "bytes": 14503,
+    "sha256": "7c073eac35674fcd07cec0ecb2ea950d7204f3ca60e8899c55083664456fe964"
+  },
+  "artifacts/candidate_34/dev_populations/dev_c/campaign_diversity.csv": {
+    "bytes": 7716,
+    "sha256": "bd156bfa089c2f90c3f41199ba3c2b60be18951123329b3f29cb3c95b4d58d06"
+  },
+  "artifacts/candidate_34/dev_populations/dev_d/raw_events.csv": {
+    "bytes": 7870845,
+    "sha256": "228e58846fed68930dd6223f6e88deba62011ed7952e1325776a54f98c432b0b"
+  },
+  "artifacts/candidate_34/dev_populations/dev_d/labels.csv": {
+    "bytes": 549273,
+    "sha256": "394160724a8767c9cbfd54e13a87b95010becdcefec84aefd2a4a05e99b16dc8"
+  },
+  "artifacts/candidate_34/dev_populations/dev_d/profiles.json": {
+    "bytes": 169307,
+    "sha256": "7624d3b9f6d796883c527ad5973cc2fd3e1886c4ff8f8fcc5bb3cfcf4336ba09"
+  },
+  "artifacts/candidate_34/dev_populations/dev_d/stats.json": {
+    "bytes": 21403,
+    "sha256": "44c0a8018c701488ef0867881c7c8bcb7f92989b7ef4efc0aaeec7a689504245"
+  },
+  "artifacts/candidate_34/dev_populations/dev_d/hard_normal_metadata.csv": {
+    "bytes": 12895,
+    "sha256": "0d46e11ee192c40b7b3aed3851cecd3b67c1c4afad1a36ae2cd4057b31d167df"
+  },
+  "artifacts/candidate_34/dev_populations/dev_d/campaign_diversity.csv": {
+    "bytes": 6260,
+    "sha256": "087aef89c9dad3619594ccaa8b6f331fb001101852b81d0075dba93fc8c95de2"
+  },
+  "artifacts/candidate_34/dev_populations/dev_e/raw_events.csv": {
+    "bytes": 9356282,
+    "sha256": "652ccf5421bb63b724b20b00e33550bd55c75a723c54ebb0012a8304c147d708"
+  },
+  "artifacts/candidate_34/dev_populations/dev_e/labels.csv": {
+    "bytes": 650646,
+    "sha256": "ce6c3a60b3bb18b70ca09805fa94f035f6e6cd5064d2fefdcd4b9dcad16d0078"
+  },
+  "artifacts/candidate_34/dev_populations/dev_e/profiles.json": {
+    "bytes": 204094,
+    "sha256": "85f4e130b234404048cec775bcf3481cf1244b2ac903cfd4f792bc351272b698"
+  },
+  "artifacts/candidate_34/dev_populations/dev_e/stats.json": {
+    "bytes": 24336,
+    "sha256": "326752d91b74cd24cd11da57b21b834a2217b6afba8e67317b02c3d240da420c"
+  },
+  "artifacts/candidate_34/dev_populations/dev_e/hard_normal_metadata.csv": {
+    "bytes": 24511,
+    "sha256": "0059527aa16b75a5350bed26931e0b54cb3246405629cb6866aa961fa73508f3"
+  },
+  "artifacts/candidate_34/dev_populations/dev_e/campaign_diversity.csv": {
+    "bytes": 7193,
+    "sha256": "ae7b24b598cf8dccff1f9160195c81d3310bac49a615660133e15cbe0b8c5e03"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "candidate": 34,
+  "status": "frozen",
+  "frozen_at_utc": "2026-07-25T18:57:31.678579+00:00",
+  "official_predecessor": "candidate-33-frozen",
+  "selected_family": "classifier_causal_overlay",
+  "classifier": {
+    "family": "random_forest",
+    "n_estimators": 500,
+    "max_depth": 18,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample",
+    "random_state": 340102
+  },
+  "classifier_training_population": "CHR train only",
+  "classifier_calibration_population": "CHR val only",
+  "feature_count": 95,
+  "fusion_policy": {
+    "family": "classifier_causal_overlay",
+    "threshold": 0.44999999999999996,
+    "lateral_cutoff": 0.38,
+    "geo_cutoff": null,
+    "lateral_scale": 1.1842105263157894,
+    "fixed_frozen_baseline": false,
+    "eligible": true,
+    "objective": 0.8097772133349656
+  },
+  "profile_baselines": "Candidate 33 observed entity/peer/global profiles",
+  "selection_populations": [
+    "VLD",
+    "DEV-A",
+    "DEV-B",
+    "DEV-C",
+    "DEV-D",
+    "DEV-E"
+  ],
+  "selection_uses_existing_hld": false,
+  "existing_hld_accessed_during_development": false,
+  "random_seeds": {
+    "classifier": 340102,
+    "meta_fusion": 340201,
+    "DEV-A": 3401,
+    "DEV-B": 3402,
+    "DEV-C": 3403,
+    "DEV-D": 3404,
+    "DEV-E": 3405
+  }
+}

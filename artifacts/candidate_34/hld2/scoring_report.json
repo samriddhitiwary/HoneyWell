@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "rows": 17707,
+  "labels_opened_during_scoring": false,
+  "selected_family": "classifier_causal_overlay",
+  "threshold": 0.44999999999999996,
+  "duration_seconds": 31.908034799969755,
+  "prediction_file": {
+    "bytes": 1033981,
+    "sha256": "b3f3a021d555d977a0ca3935c71410bd2cee06d5daaac19953b983fea7564623"
+  }
+}

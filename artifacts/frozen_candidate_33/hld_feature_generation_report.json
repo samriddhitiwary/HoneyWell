@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "processing_command": "$env:PYTHONPATH='src'; python scripts/evaluate_frozen_candidate_33_hld.py features",
+  "processing_duration_seconds": 130.32284010003787,
+  "raw_event_count": 8934,
+  "feature_row_count": 8934,
+  "schema": {
+    "exact_column_order_match": true,
+    "exact_dtype_match": true,
+    "schema_match": true,
+    "missing_columns": [],
+    "extra_columns": [],
+    "dtype_mismatches": {},
+    "forbidden_label_columns": []
+  },
+  "nan_counts": {
+    "all_columns": 56,
+    "numeric_columns": 0
+  },
+  "profile_source_distribution": {
+    "peer": 8833,
+    "global": 101
+  },
+  "profile_maturity_distribution": {
+    "new": 8934
+  },
+  "matches_preexisting_hld_features_exactly": false,
+  "preexisting_comparison_note": "DataFrame are different",
+  "feature_file": {
+    "path": "artifacts/frozen_candidate_33/hld_features.parquet",
+    "bytes": 1445112,
+    "sha256": "6dbdeab4a92a0105bfcc15f5f42c01537d9035a60bb0c01946be64e239fdc6ad"
+  },
+  "labels_opened": false,
+  "frozen_profiles_used": [
+    "observed_entity_profiles.json",
+    "observed_peer_profiles.json",
+    "observed_global_profiles.json"
+  ]
+}

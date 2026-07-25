@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "namespace": "HLD2",
+  "seed": 3499,
+  "event_ids_unique": true,
+  "label_event_ids_unique": true,
+  "raw_label_event_ids_match": true,
+  "labels_physically_separate": true,
+  "labels_absent_from_raw": true,
+  "maximum_true_identifier_overlap": 0,
+  "references_checked": [
+    "CHR",
+    "VLD",
+    "CLD",
+    "DEV-A",
+    "DEV-B",
+    "DEV-C",
+    "DEV-D",
+    "DEV-E",
+    "existing_HLD"
+  ],
+  "existing_hld_used_for_tuning": false,
+  "existing_hld_identifier_check_after_candidate_freeze": true,
+  "candidate_34_changed_after_hld2_generation": false
+}

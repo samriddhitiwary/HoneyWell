@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "rows": 17707,
+  "columns": 133,
+  "schema_match": true,
+  "numeric_nan_count": 0,
+  "labels_used": false,
+  "profile_source_distribution": {
+    "peer": 17438,
+    "global": 269
+  },
+  "duration_seconds": 520.6155844000168,
+  "feature_file": {
+    "bytes": 3497068,
+    "sha256": "99b7b275bc4fa06cfa638fc494a02653a195a93da6739231ed6d8413965c2d4c"
+  }
+}

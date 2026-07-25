@@ -1,0 +1,64 @@
+{
+  "selected": "rf_02",
+  "selection_populations": [
+    "VLD",
+    "DEV-A",
+    "DEV-B",
+    "DEV-C",
+    "DEV-D",
+    "DEV-E"
+  ],
+  "selection_uses_existing_hld": false,
+  "ranking": [
+    {
+      "candidate": "rf_02",
+      "mean_macro_f1": 0.8023543830117671,
+      "worst_macro_f1": 0.7523759280442621,
+      "mean_impossible_travel_recall": 0.7066666666666667,
+      "mean_lateral_movement_recall": 0.5619920167336082,
+      "mean_normal_misclassification_rate": 0.00282064937319622,
+      "zero_recall_population_classes": 0,
+      "objective": 0.7469050014830575
+    },
+    {
+      "candidate": "rf_01",
+      "mean_macro_f1": 0.7633061233147629,
+      "worst_macro_f1": 0.723925299417784,
+      "mean_impossible_travel_recall": 0.6241666666666666,
+      "mean_lateral_movement_recall": 0.5047168248759717,
+      "mean_normal_misclassification_rate": 0.004295038118448458,
+      "zero_recall_population_classes": 0,
+      "objective": 0.7027856368958894
+    },
+    {
+      "candidate": "rf_04",
+      "mean_macro_f1": 0.547886188326059,
+      "worst_macro_f1": 0.45923933400569844,
+      "mean_impossible_travel_recall": 0.4133333333333334,
+      "mean_lateral_movement_recall": 0.43365657749414926,
+      "mean_normal_misclassification_rate": 0.3250022033307353,
+      "zero_recall_population_classes": 1,
+      "objective": 0.472383675648423
+    },
+    {
+      "candidate": "hgb_01",
+      "mean_macro_f1": 0.6772470018632463,
+      "worst_macro_f1": 0.619476417124974,
+      "mean_impossible_travel_recall": 0.3383333333333334,
+      "mean_lateral_movement_recall": 0.5718892499351892,
+      "mean_normal_misclassification_rate": 0.0013576164809006158,
+      "zero_recall_population_classes": 2,
+      "objective": 0.5717610843452703
+    },
+    {
+      "candidate": "rf_03",
+      "mean_macro_f1": 0.5657361536451571,
+      "worst_macro_f1": 0.5293104331635604,
+      "mean_impossible_travel_recall": 0.39833333333333343,
+      "mean_lateral_movement_recall": 0.18558645401631457,
+      "mean_normal_misclassification_rate": 0.015718175129802774,
+      "zero_recall_population_classes": 5,
+      "objective": 0.39573938034569167
+    }
+  ]
+}
